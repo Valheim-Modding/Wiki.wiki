@@ -2793,7 +2793,6 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 ! Localized Name
 ! Max Stack Size
 ! Damage (Phys + Ele = Total)
-! Per Quality
 ! Knockback
 |-
 
@@ -2801,107 +2800,83 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | ArrowBronze
 | Bronzehead arrow
 | 100
-| 1
 | 32 + 0 = 32
-| 0 + 0 = 0
 | 10
 |-
 | 18
 | ArrowFire
 | Fire arrow
 | 100
-| 1
 | 11 + 22 = 33
-| 0 + 0 = 0
 | 10
 |-
 | 19
 | ArrowFlint
 | Flinthead arrow
 | 100
-| 1
 | 27 + 0 = 27
-| 0 + 0 = 0
 | 10
 |-
 | 20
 | ArrowFrost
 | Frost arrow
 | 100
-| 1
 | 26 + 52 = 78
-| 0 + 0 = 0
 | 10
 |-
 | 21
 | ArrowIron
 | Ironhead arrow
 | 100
-| 1
 | 42 + 0 = 42
-| 0 + 0 = 0
 | 10
 |-
 | 22
 | ArrowNeedle
 | Needle arrow
 | 100
-| 1
 | 62 + 0 = 62
-| 0 + 0 = 0
 | 15
 |-
 | 23
 | ArrowObsidian
 | Obsidian arrow
 | 100
-| 1
 | 52 + 0 = 52
-| 0 + 0 = 0
 | 10
 |-
 | 24
 | ArrowPoison
 | Poison arrow
 | 100
-| 1
 | 26 + 0 = 78
-| 0 + 0 = 0
 | 10
 |-
 | 25
 | ArrowSilver
 | Silver arrow
 | 100
-| 1
 | 52 + 0 = 72
-| 0 + 0 = 0
 | 10
 |-
 | 26
 | ArrowWood
 | Wood arrow
 | 100
-| 1
 | 22 + 0 = 22
-| 5 + 0 = 5
 | 10
 |-
 | 109
 | draugr_arrow
 | Ironhead arrow
 | 20
-| 1
 | 15 + 0 = 15
-| 0 + 0 = 0
 | 35
 |-
 | 126
 | FishingBait
 | Fishing bait
 | 100
-| 1
-| 0 + 0 = 0
 | 0 + 0 = 0
 | 50
 |-
