@@ -1,13 +1,16 @@
+== ObjectDB  ==
+
 ObjectDB is a component initialized at game startup (FedjStartup class) that contains a list of item prefabs, recipes, and status effects.
 
-Below is a list of all items prefabs and various info about them.
-
-To update this page, here is a script that automate the whole process : 
-https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
-
+== Raw JSON Dump ==
 Raw full dump of the item drops data and recipes with a .json format, made by balu92 : 
 
 https://gist.github.com/balu92/4f8781746ef496b884037628d82ec973
+
+== Table Format ==
+To update this page, here is a script that automate the whole process : 
+
+https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 
 {| class="wikitable"
 |+ Consumables
