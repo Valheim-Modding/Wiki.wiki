@@ -1,0 +1,4298 @@
+To update this page, here is a script that automate the whole process : 
+
+https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
+
+
+
+{| class="wikitable"
+|+ Consumables
+! Index
+! Prefab Name
+! Localized Name
+! Max Stack Size
+! Food
+! Food Stamina
+! Food Duration
+! Food Regen
+|-
+
+| 37
+| BarleyWine
+| Fire resistance barley wine
+| 10
+|-
+| 58
+| BloodPudding
+| Blood pudding
+| 10
+| 90
+| 50
+| 2400
+| 4
+|-
+| 59
+| Blueberries
+| Blueberries
+| 50
+| 15
+| 20
+| 600
+| 1
+|-
+| 71
+| Bread
+| Bread
+| 20
+| 40
+| 70
+| 1800
+| 2
+|-
+| 81
+| Carrot
+| Carrot
+| 50
+| 15
+| 15
+| 600
+| 1
+|-
+| 83
+| CarrotSoup
+| Carrot soup
+| 10
+| 20
+| 60
+| 1500
+| 2
+|-
+| 86
+| Cloudberry
+| Cloudberries
+| 50
+| 15
+| 25
+| 800
+| 1
+|-
+| 90
+| CookedLoxMeat
+| Cooked lox meat
+| 20
+| 70
+| 40
+| 2000
+| 3
+|-
+| 91
+| CookedMeat
+| Cooked meat
+| 20
+| 40
+| 30
+| 1200
+| 2
+|-
+| 125
+| FishCooked
+| Cooked fish
+| 20
+| 45
+| 25
+| 1200
+| 2
+|-
+| 129
+| FishWraps
+| Fish wraps
+| 10
+| 60
+| 90
+| 2400
+| 4
+|-
+| 197
+| HealthUpgrade_Bonemass
+| Bonemass heart
+| 1
+|-
+| 198
+| HealthUpgrade_GDKing
+| Elder heart
+| 1
+|-
+| 209
+| Honey
+| Honey
+| 50
+| 20
+| 20
+| 300
+| 5
+|-
+| 226
+| LoxPie
+| Lox meat pie
+| 10
+| 80
+| 80
+| 2400
+| 4
+|-
+| 238
+| MeadFrostResist
+| Frost resistance mead
+| 10
+|-
+| 239
+| MeadHealthMedium
+| Medium healing mead
+| 10
+|-
+| 240
+| MeadHealthMinor
+| Minor healing mead
+| 10
+|-
+| 241
+| MeadPoisonResist
+| Poison resistance mead
+| 10
+|-
+| 242
+| MeadStaminaMedium
+| Medium stamina mead
+| 10
+|-
+| 243
+| MeadStaminaMinor
+| Minor stamina mead
+| 10
+|-
+| 244
+| MeadTasty
+| Tasty mead
+| 10
+|-
+| 245
+| Mushroom
+| Mushroom
+| 50
+| 15
+| 20
+| 600
+| 1
+|-
+| 246
+| MushroomBlue
+| Blue mushroom
+| 50
+| 20
+| 20
+| 600
+| 1
+|-
+| 247
+| MushroomYellow
+| Yellow mushroom
+| 50
+| 20
+| 20
+| 600
+| 1
+|-
+| 250
+| NeckTailGrilled
+| Grilled Neck tail
+| 20
+| 35
+| 20
+| 1000
+| 2
+|-
+| 261
+| QueensJam
+| Queens jam
+| 10
+| 30
+| 40
+| 1200
+| 2
+|-
+| 262
+| Raspberry
+| Raspberries
+| 50
+| 10
+| 20
+| 600
+| 1
+|-
+| 267
+| Sausages
+| Sausages
+| 20
+| 60
+| 40
+| 1600
+| 3
+|-
+| 271
+| SerpentMeatCooked
+| Cooked serpent meat
+| 50
+| 70
+| 40
+| 2000
+| 3
+|-
+| 273
+| SerpentStew
+| Serpent stew
+| 10
+| 80
+| 80
+| 2400
+| 4
+|-
+| 299
+| StaminaUpgrade_Greydwarf
+| Stamina Greydwarf
+| 1
+|-
+| 300
+| StaminaUpgrade_Troll
+| Stamina Troll
+| 1
+|-
+| 301
+| StaminaUpgrade_Wraith
+| Stamina Wraith
+| 1
+|-
+| 365
+| TurnipStew
+| Turnip stew
+| 10
+| 50
+| 50
+| 1600
+| 2
+|-
+|}
+
+{| class="wikitable"
+|+ Weapons
+! Index
+! Prefab Name
+! Localized Name
+! Max Stack Size
+! Max Quality
+! Max Durability
+! Damage (Phys + Ele = Total)
+! Per Quality
+! Knockback
+! Backstab Bonus
+! Block Power
+! Deflection Force
+! Per Quality
+! Timed Parry Bonus
+! Ammo Type
+|-
+
+| 27
+| AtgeirBlackmetal
+| Blackmetal atgeir
+| 1
+| 4
+| 175
+| 105 + 0 = 105
+| 6 + 0 = 6
+| 30
+| 3
+| 10
+| 40
+| 5
+| 3
+|
+|-
+| 28
+| AtgeirBronze
+| Bronze atgeir
+| 1
+| 4
+| 125
+| 45 + 0 = 45
+| 6 + 0 = 6
+| 30
+| 3
+| 10
+| 40
+| 5
+| 3
+|
+|-
+| 29
+| AtgeirIron
+| Iron atgeir
+| 1
+| 4
+| 175
+| 65 + 0 = 65
+| 6 + 0 = 6
+| 30
+| 3
+| 10
+| 40
+| 5
+| 3
+|
+|-
+| 30
+| AxeBlackMetal
+| Blackmetal axe
+| 1
+| 4
+| 175
+| 95 + 0 = 155
+| 5 + 0 = 8
+| 60
+| 3
+| 20
+| 0
+| 0
+| 2
+|
+|-
+| 31
+| AxeBronze
+| Bronze axe
+| 1
+| 4
+| 125
+| 35 + 0 = 75
+| 5 + 0 = 8
+| 50
+| 3
+| 10
+| 20
+| 5
+| 2
+|
+|-
+| 32
+| AxeFlint
+| Flint axe
+| 1
+| 4
+| 100
+| 20 + 0 = 50
+| 5 + 0 = 8
+| 50
+| 3
+| 10
+| 20
+| 5
+| 2
+|
+|-
+| 33
+| AxeIron
+| Iron axe
+| 1
+| 4
+| 175
+| 55 + 0 = 105
+| 5 + 0 = 8
+| 50
+| 3
+| 10
+| 20
+| 5
+| 2
+|
+|-
+| 34
+| AxeStone
+| Stone axe
+| 1
+| 4
+| 100
+| 15 + 0 = 35
+| 5 + 0 = 8
+| 50
+| 3
+| 10
+| 20
+| 5
+| 2
+|
+|-
+| 39
+| Battleaxe
+| Battleaxe
+| 1
+| 4
+| 200
+| 75 + 0 = 115
+| 6 + 0 = 8,5
+| 70
+| 3
+| 20
+| 70
+| 5
+| 2
+|
+|-
+| 55
+| blob_attack_aoe
+| fart
+| 1
+| 1
+| 100
+| 0 + 0 = 70
+| 0 + 0 = 0
+| 0
+| 4
+| 10
+| 0
+| 0
+| 1,5
+|
+|-
+| 56
+| blobelite_attack_aoe
+| fart
+| 1
+| 1
+| 100
+| 0 + 0 = 90
+| 0 + 0 = 0
+| 0
+| 4
+| 10
+| 0
+| 0
+| 1,5
+|
+|-
+| 60
+| boar_base_attack
+| boar attack1
+| 1
+| 1
+| 100
+| 10 + 0 = 10
+| 0 + 0 = 0
+| 40
+| 4
+| 10
+| 0
+| 0
+| 1,5
+|
+|-
+| 61
+| BombOoze
+| Ooze bomb
+| 50
+| 1
+| 100
+| 5 + 0 = 5
+| 0 + 0 = 0
+| 40
+| 3
+| 4
+| 0
+| 0
+| 1,5
+|
+|-
+| 63
+| bonemass_attack_aoe
+| heal
+| 1
+| 1
+| 100
+| 0 + 0 = 100
+| 0 + 0 = 0
+| 0
+| 4
+| 10
+| 0
+| 0
+| 1,5
+|
+|-
+| 64
+| bonemass_attack_punch
+| slap
+| 1
+| 1
+| 100
+| 80 + 0 = 2110
+| 0 + 0 = 0
+| 100
+| 4
+| 10
+| 0
+| 0
+| 1,5
+|
+|-
+| 65
+| bonemass_attack_spawn
+| heal
+| 1
+| 1
+| 100
+| 0 + 0 = 0
+| 0 + 0 = 0
+| 0
+| 4
+| 10
+| 0
+| 0
+| 1,5
+|
+|-
+| 66
+| bonemass_attack_throw
+| slime throw
+| 1
+| 1
+| 100
+| 0 + 0 = 0
+| 0 + 0 = 0
+| 30
+| 4
+| 10
+| 0
+| 0
+| 1,5
+|
+|-
+| 67
+| Bow
+| Crude bow
+| 1
+| 4
+| 50
+| 22 + 0 = 22
+| 3 + 0 = 3
+| 0
+| 3
+| 5
+| 0
+| 0
+| 1,5
+| arrow
+|-
+| 68
+| BowDraugrFang
+| Draugr fang
+| 1
+| 4
+| 100
+| 47 + 0 = 52
+| 3 + 0 = 8
+| 20
+| 3
+| 5
+| 0
+| 0
+| 1,5
+| arrow
+|-
+| 69
+| BowFineWood
+| Finewood bow
+| 1
+| 4
+| 100
+| 32 + 0 = 32
+| 3 + 0 = 3
+| 5
+| 3
+| 5
+| 0
+| 0
+| 1,5
+| arrow
+|-
+| 70
+| BowHuntsman
+| Huntsman bow
+| 1
+| 4
+| 100
+| 42 + 0 = 42
+| 3 + 0 = 3
+| 10
+| 3
+| 5
+| 0
+| 0
+| 1,5
+| arrow
+|-
+| 87
+| Club
+| Club
+| 1
+| 4
+| 100
+| 12 + 0 = 12
+| 6 + 0 = 6
+| 25
+| 3
+| 10
+| 20
+| 5
+| 2
+|
+|-
+| 98
+| Deathsquito_sting
+| Wraith melee
+| 1
+| 1
+| 100
+| 90 + 0 = 90
+| 0 + 0 = 0
+| 20
+| 4
+| 10
+| 0
+| 0
+| 1,5
+|
+|-
+| 100
+| dragon_bite
+| Dragon claw left
+| 1
+| 1
+| 100
+| 120 + 0 = 2120
+| 0 + 0 = 0
+| 50
+| 4
+| 10
+| 0
+| 0
+| 1,5
+|
+|-
+| 101
+| dragon_claw_left
+| Dragon claw left
+| 1
+| 1
+| 100
+| 110 + 0 = 2110
+| 0 + 0 = 0
+| 120
+| 4
+| 10
+| 0
+| 0
+| 1,5
+|
+|-
+| 102
+| dragon_claw_right
+| Dragon claw left
+| 1
+| 1
+| 100
+| 110 + 0 = 2110
+| 0 + 0 = 0
+| 120
+| 4
+| 10
+| 0
+| 0
+| 1,5
+|
+|-
+| 103
+| dragon_coldbreath
+| dragon breath
+| 1
+| 1
+| 100
+| 0 + 200 = 600
+| 0 + 0 = 0
+| 40
+| 4
+| 10
+| 0
+| 0
+| 1,5
+|
+|-
+| 104
+| dragon_coldbreath_OLD
+| dragon breath
+| 1
+| 1
+| 100
+| 0 + 150 = 150
+| 0 + 0 = 0
+| 20
+| 4
+| 10
+| 0
+| 0
+| 1,5
+|
+|-
+| 105
+| dragon_spit_shotgun
+| cold ball
+| 1
+| 1
+| 100
+| 30 + 200 = 630
+| 0 + 0 = 0
+| 30
+| 4
+| 10
+| 0
+| 0
+| 1,5
+|
+|-
+| 106
+| dragon_taunt
+| scream
+| 1
+| 1
+| 100
+| 0 + 0 = 0
+| 0 + 0 = 0
+| 30
+| 4
+| 10
+| 0
+| 0
+| 1,5
+|
+|-
+| 110
+| draugr_axe
+| Dragur axe
+| 1
+| 1
+| 100
+| 48 + 0 = 63
+| 0 + 0 = 0
+| 60
+| 4
+| 10
+| 0
+| 0
+| 1,5
+|
+|-
+| 111
+| draugr_bow
+| Bow
+| 1
+| 1
+| 100
+| 48 + 0 = 48
+| 0 + 0 = 0
+| 18
+| 4
+| 10
+| 0
+| 0
+| 1,5
+|
+|-
+| 112
+| draugr_sword
+| Dragur axe
+| 1
+| 1
+| 100
+| 58 + 0 = 58
+| 0 + 0 = 0
+| 60
+| 4
+| 10
+| 0
+| 0
+| 1,5
+|
+|-
+| 113
+| Eikthyr_antler
+| StagAttack1
+| 1
+| 1
+| 100
+| 20 + 0 = 2020
+| 0 + 0 = 0
+| 100
+| 4
+| 10
+| 0
+| 0
+| 1,5
+|
+|-
+| 114
+| Eikthyr_charge
+| StagAttack2
+| 1
+| 1
+| 100
+| 0 + 15 = 15
+| 0 + 0 = 0
+| 200
+| 4
+| 10
+| 0
+| 0
+| 1,5
+|
+|-
+| 115
+| Eikthyr_flegs_OLD
+| StagAttack1
+| 1
+| 1
+| 100
+| 20 + 0 = 2020
+| 0 + 0 = 0
+| 80
+| 4
+| 10
+| 0
+| 0
+| 1,5
+|
+|-
+| 116
+| Eikthyr_stomp
+| slap
+| 1
+| 1
+| 100
+| 0 + 15 = 15
+| 0 + 0 = 0
+| 100
+| 4
+| 10
+| 0
+| 0
+| 1,5
+|
+|-
+| 120
+| Fenring_attack_claw
+| claw
+| 1
+| 1
+| 100
+| 85 + 0 = 85
+| 0 + 0 = 0
+| 60
+| 4
+| 10
+| 0
+| 0
+| 1,5
+|
+|-
+| 121
+| Fenring_attack_jump
+| claw
+| 1
+| 1
+| 100
+| 95 + 0 = 95
+| 0 + 0 = 0
+| 100
+| 4
+| 10
+| 0
+| 0
+| 1,5
+|
+|-
+| 122
+| Fenring_taunt
+| scream
+| 1
+| 1
+| 100
+| 0 + 0 = 0
+| 0 + 0 = 0
+| 30
+| 4
+| 10
+| 0
+| 0
+| 1,5
+|
+|-
+| 127
+| FishingRod
+| Fishing rod
+| 1
+| 1
+| 100
+| 5 + 0 = 5
+| 2 + 0 = 2
+| 5
+| 1
+| 5
+| 0
+| 0
+| 1,5
+| fishingbait
+|-
+| 135
+| gd_king_punch
+| jaws
+| 1
+| 1
+| 100
+| 50 + 0 = 50
+| 0 + 0 = 0
+| 30
+| 4
+| 10
+| 0
+| 0
+| 1,5
+|
+|-
+| 136
+| gd_king_rootspawn
+| spawn
+| 1
+| 1
+| 100
+| 0 + 0 = 0
+| 0 + 0 = 0
+| 0
+| 4
+| 10
+| 0
+| 0
+| 1,5
+|
+|-
+| 137
+| gd_king_scream
+| scream
+| 1
+| 1
+| 100
+| 0 + 0 = 0
+| 0 + 0 = 0
+| 30
+| 4
+| 10
+| 0
+| 0
+| 1,5
+|
+|-
+| 138
+| gd_king_shoot
+| shaman attack
+| 1
+| 1
+| 100
+| 35 + 0 = 75
+| 0 + 0 = 0
+| 0
+| 4
+| 10
+| 0
+| 0
+| 1,5
+|
+|-
+| 139
+| gd_king_stomp
+| jaws
+| 1
+| 1
+| 100
+| 60 + 0 = 2060
+| 0 + 0 = 0
+| 30
+| 4
+| 10
+| 0
+| 0
+| 1,5
+|
+|-
+| 140
+| Ghost_attack
+| jaws
+| 1
+| 1
+| 100
+| 25 + 0 = 25
+| 0 + 0 = 0
+| 40
+| 4
+| 10
+| 0
+| 0
+| 1,5
+|
+|-
+| 143
+| GoblinBrute_Attack
+| Brute sword
+| 1
+| 7
+| 100
+| 130 + 0 = 270
+| 0 + 0 = 0
+| 50
+| 4
+| 25
+| 0
+| 0
+| 1,5
+|
+|-
+| 148
+| GoblinBrute_RageAttack
+| Brute sword
+| 1
+| 7
+| 100
+| 130 + 0 = 270
+| 2 + 0 = 3
+| 70
+| 4
+| 25
+| 0
+| 0
+| 1,5
+|
+|-
+| 150
+| GoblinBrute_Taunt
+| Brute taunt
+| 1
+| 7
+| 100
+| 80 + 0 = 90
+| 2 + 0 = 3
+| 50
+| 4
+| 25
+| 0
+| 0
+| 1,5
+|
+|-
+| 151
+| GoblinClub
+| Club
+| 1
+| 1
+| 100
+| 110 + 0 = 110
+| 0 + 0 = 0
+| 50
+| 4
+| 10
+| 0
+| 0
+| 1,5
+|
+|-
+| 153
+| GoblinKing_Beam
+| dragon breath
+| 1
+| 1
+| 100
+| 50 + 60 = 210
+| 0 + 0 = 0
+| 10
+| 1
+| 10
+| 0
+| 0
+| 1,5
+|
+|-
+| 154
+| GoblinKing_Meteors
+| spawn
+| 1
+| 1
+| 100
+| 0 + 0 = 0
+| 0 + 0 = 0
+| 0
+| 4
+| 10
+| 0
+| 0
+| 1,5
+|
+|-
+| 155
+| GoblinKing_Nova
+| slap
+| 1
+| 1
+| 100
+| 130 + 0 = 330
+| 0 + 0 = 0
+| 100
+| 4
+| 10
+| 0
+| 0
+| 1,5
+|
+|-
+| 156
+| GoblinKing_Taunt
+| scream
+| 1
+| 1
+| 100
+| 0 + 0 = 0
+| 0 + 0 = 0
+| 30
+| 4
+| 10
+| 0
+| 0
+| 1,5
+|
+|-
+| 159
+| GoblinShaman_attack_fireball
+| fireballattack
+| 1
+| 1
+| 100
+| 20 + 100 = 120
+| 0 + 0 = 0
+| 80
+| 4
+| 10
+| 0
+| 0
+| 1,5
+|
+|-
+| 160
+| GoblinShaman_attack_poke
+| Club
+| 1
+| 1
+| 100
+| 100 + 0 = 100
+| 0 + 0 = 0
+| 50
+| 4
+| 10
+| 0
+| 0
+| 1,5
+|
+|-
+| 161
+| GoblinShaman_attack_protect
+| heal
+| 1
+| 1
+| 100
+| 0 + 0 = 0
+| 0 + 0 = 0
+| 0
+| 4
+| 10
+| 0
+| 0
+| 1,5
+|
+|-
+| 167
+| GoblinSpear
+| Flint spear
+| 10
+| 1
+| 100
+| 110 + 0 = 110
+| 2 + 0 = 2
+| 20
+| 4
+| 10
+| 0
+| 0
+| 1,5
+|
+|-
+| 168
+| GoblinSword
+| Bronze sword
+| 1
+| 7
+| 100
+| 110 + 0 = 110
+| 2 + 0 = 3
+| 50
+| 4
+| 25
+| 0
+| 0
+| 1,5
+|
+|-
+| 169
+| GoblinTorch
+| Torch
+| 1
+| 1
+| 100
+| 55 + 55 = 110
+| 0 + 0 = 0
+| 30
+| 4
+| 5
+| 0
+| 0
+| 1,5
+|
+|-
+| 171
+| Greydwarf_attack
+| jaws
+| 1
+| 1
+| 100
+| 14 + 0 = 14
+| 0 + 0 = 0
+| 30
+| 4
+| 10
+| 0
+| 0
+| 1,5
+|
+|-
+| 172
+| Greydwarf_elite_attack
+| jaws
+| 1
+| 1
+| 100
+| 30 + 0 = 30
+| 0 + 0 = 0
+| 60
+| 4
+| 10
+| 0
+| 0
+| 1,5
+|
+|-
+| 173
+| Greydwarf_shaman_attack
+| shaman attack
+| 1
+| 1
+| 100
+| 0 + 0 = 25
+| 0 + 0 = 0
+| 0
+| 4
+| 10
+| 0
+| 0
+| 1,5
+|
+|-
+| 174
+| Greydwarf_shaman_heal
+| heal
+| 1
+| 1
+| 100
+| 0 + 0 = 0
+| 0 + 0 = 0
+| 0
+| 4
+| 10
+| 0
+| 0
+| 1,5
+|
+|-
+| 175
+| Greydwarf_throw
+| throw stone
+| 1
+| 1
+| 100
+| 10 + 0 = 10
+| 0 + 0 = 0
+| 30
+| 4
+| 10
+| 0
+| 0
+| 1,5
+|
+|-
+| 177
+| Greyling_attack
+| jaws
+| 1
+| 1
+| 100
+| 5 + 0 = 5
+| 0 + 0 = 0
+| 20
+| 4
+| 10
+| 0
+| 0
+| 1,5
+|
+|-
+| 196
+| hatchling_spit_cold
+| cold ball
+| 1
+| 1
+| 100
+| 0 + 90 = 90
+| 0 + 0 = 0
+| 30
+| 4
+| 10
+| 0
+| 0
+| 1,5
+|
+|-
+| 210
+| imp_fireball_attack
+| fireballattack
+| 1
+| 1
+| 100
+| 10 + 40 = 50
+| 0 + 0 = 0
+| 30
+| 4
+| 10
+| 0
+| 0
+| 1,5
+|
+|-
+| 215
+| KnifeBlackMetal
+| Blackmetal knife
+| 1
+| 4
+| 100
+| 36 + 0 = 36
+| 2 + 0 = 2
+| 10
+| 10
+| 15
+| 10
+| 5
+| 4
+|
+|-
+| 216
+| KnifeChitin
+| Abyssal razor
+| 1
+| 4
+| 100
+| 24 + 0 = 24
+| 2 + 0 = 2
+| 10
+| 10
+| 10
+| 10
+| 5
+| 4
+|
+|-
+| 217
+| KnifeCopper
+| Copper knife
+| 1
+| 4
+| 100
+| 18 + 0 = 18
+| 2 + 0 = 2
+| 10
+| 10
+| 8
+| 10
+| 5
+| 4
+|
+|-
+| 218
+| KnifeFlint
+| Flint knife
+| 1
+| 4
+| 100
+| 12 + 0 = 12
+| 2 + 0 = 2
+| 10
+| 10
+| 5
+| 10
+| 5
+| 4
+|
+|-
+| 220
+| Leech_BiteAttack
+| jaws
+| 1
+| 1
+| 100
+| 20 + 0 = 80
+| 0 + 0 = 0
+| 30
+| 4
+| 10
+| 0
+| 0
+| 1,5
+|
+|-
+| 222
+| lox_bite
+| lox bite
+| 1
+| 1
+| 100
+| 130 + 0 = 130
+| 0 + 0 = 0
+| 150
+| 4
+| 10
+| 0
+| 0
+| 1,5
+|
+|-
+| 223
+| lox_stomp
+| slap
+| 1
+| 1
+| 100
+| 120 + 0 = 320
+| 0 + 0 = 0
+| 100
+| 4
+| 10
+| 0
+| 0
+| 1,5
+|
+|-
+| 227
+| MaceBronze
+| Bronze mace
+| 1
+| 4
+| 200
+| 35 + 0 = 35
+| 6 + 0 = 6
+| 80
+| 3
+| 10
+| 30
+| 5
+| 2
+|
+|-
+| 228
+| MaceIron
+| Iron mace
+| 1
+| 4
+| 200
+| 55 + 0 = 55
+| 6 + 0 = 6
+| 90
+| 3
+| 10
+| 30
+| 5
+| 2
+|
+|-
+| 229
+| MaceNeedle
+| Porcupine
+| 1
+| 4
+| 150
+| 95 + 0 = 95
+| 6 + 0 = 6
+| 90
+| 3
+| 20
+| 30
+| 5
+| 2
+|
+|-
+| 230
+| MaceSilver
+| Frostner
+| 1
+| 4
+| 200
+| 35 + 40 = 95
+| 0 + 6 = 6
+| 120
+| 3
+| 10
+| 30
+| 5
+| 2
+|
+|-
+| 248
+| Neck_BiteAttack
+| jaws
+| 1
+| 1
+| 100
+| 6 + 0 = 6
+| 0 + 0 = 0
+| 30
+| 4
+| 10
+| 0
+| 0
+| 1,5
+|
+|-
+| 254
+| PickaxeAntler
+| Antler pickaxe
+| 1
+| 1
+| 100
+| 18 + 0 = 36
+| 0 + 0 = 0
+| 50
+| 3
+| 10
+| 20
+| 5
+| 2
+|
+|-
+| 255
+| PickaxeBronze
+| Bronze pickaxe
+| 1
+| 4
+| 120
+| 25 + 0 = 50
+| 5 + 0 = 9
+| 50
+| 3
+| 10
+| 20
+| 5
+| 2
+|
+|-
+| 256
+| PickaxeIron
+| Iron pickaxe
+| 1
+| 4
+| 150
+| 33 + 0 = 66
+| 5 + 0 = 10
+| 50
+| 3
+| 10
+| 20
+| 5
+| 2
+|
+|-
+| 257
+| PickaxeStone
+| Stone pickaxe
+| 1
+| 1
+| 100
+| 15 + 0 = 30
+| 0 + 0 = 0
+| 50
+| 3
+| 10
+| 0
+| 0
+| 2
+|
+|-
+| 259
+| PlayerUnarmed
+| Unarmed
+| 1
+| 1
+| 100
+| 5 + 0 = 5
+| 0 + 0 = 0
+| 40
+| 4
+| 5
+| 0
+| 0
+| 1,5
+|
+|-
+| 268
+| Serpent_attack
+| Serpent bite
+| 1
+| 1
+| 100
+| 70 + 0 = 70
+| 0 + 0 = 0
+| 100
+| 4
+| 10
+| 0
+| 0
+| 1,5
+|
+|-
+| 269
+| Serpent_taunt
+| Serpent Taunt
+| 1
+| 1
+| 100
+| 40 + 0 = 45
+| 0 + 0 = 0
+| 30
+| 4
+| 10
+| 0
+| 0
+| 1,5
+|
+|-
+| 289
+| skeleton_bow
+| Bow
+| 1
+| 1
+| 100
+| 20 + 0 = 20
+| 0 + 0 = 0
+| 15
+| 4
+| 10
+| 0
+| 0
+| 1,5
+|
+|-
+| 290
+| skeleton_mace
+| Dragur axe
+| 1
+| 1
+| 100
+| 20 + 0 = 40
+| 0 + 0 = 0
+| 80
+| 4
+| 10
+| 0
+| 0
+| 1,5
+|
+|-
+| 291
+| skeleton_sword
+| Dragur axe
+| 1
+| 1
+| 100
+| 25 + 0 = 25
+| 0 + 0 = 0
+| 40
+| 4
+| 10
+| 0
+| 0
+| 1,5
+|
+|-
+| 292
+| SledgeIron
+| Iron sledge
+| 1
+| 4
+| 100
+| 55 + 0 = 55
+| 6 + 0 = 6
+| 200
+| 2
+| 15
+| 50
+| 10
+| 2
+|
+|-
+| 293
+| SledgeStagbreaker
+| Stagbreaker
+| 1
+| 4
+| 100
+| 25 + 0 = 25
+| 6 + 0 = 6
+| 150
+| 2
+| 15
+| 50
+| 10
+| 2
+|
+|-
+| 294
+| SpearBronze
+| Bronze spear
+| 1
+| 4
+| 100
+| 35 + 0 = 35
+| 6 + 0 = 6
+| 20
+| 3
+| 10
+| 0
+| 0
+| 2
+|
+|-
+| 295
+| SpearChitin
+| Abyssal harpoon
+| 1
+| 1
+| 50
+| 10 + 0 = 10
+| 0 + 0 = 0
+| 20
+| 1
+| 10
+| 0
+| 0
+| 2
+|
+|-
+| 296
+| SpearElderbark
+| Ancient bark spear
+| 1
+| 4
+| 100
+| 55 + 0 = 55
+| 6 + 0 = 6
+| 20
+| 3
+| 10
+| 0
+| 0
+| 2
+|
+|-
+| 297
+| SpearFlint
+| Flint spear
+| 1
+| 4
+| 100
+| 20 + 0 = 20
+| 6 + 0 = 6
+| 20
+| 3
+| 10
+| 0
+| 0
+| 2
+|
+|-
+| 298
+| SpearWolfFang
+| Fang spear
+| 1
+| 4
+| 100
+| 70 + 0 = 70
+| 6 + 0 = 6
+| 20
+| 3
+| 10
+| 0
+| 0
+| 2
+|
+|-
+| 303
+| stonegolem_attack_doublesmash
+| slap
+| 1
+| 1
+| 100
+| 110 + 0 = 310
+| 0 + 0 = 0
+| 120
+| 4
+| 10
+| 0
+| 0
+| 1,5
+|
+|-
+| 304
+| stonegolem_attack_sonicboom_NOTUSED
+| slap
+| 1
+| 1
+| 100
+| 50 + 0 = 250
+| 0 + 0 = 0
+| 80
+| 4
+| 10
+| 0
+| 0
+| 1,5
+|
+|-
+| 305
+| stonegolem_attack1_spike
+| Spike attack
+| 1
+| 1
+| 100
+| 110 + 0 = 310
+| 0 + 0 = 0
+| 130
+| 4
+| 10
+| 0
+| 0
+| 1,5
+|
+|-
+| 306
+| stonegolem_attack2_left_groundslam
+| One hand ground slam
+| 1
+| 1
+| 100
+| 110 + 0 = 310
+| 0 + 0 = 0
+| 130
+| 4
+| 10
+| 0
+| 0
+| 1,5
+|
+|-
+| 307
+| stonegolem_attack3_spikesweep
+| Spike sweep
+| 1
+| 1
+| 100
+| 110 + 0 = 310
+| 0 + 0 = 0
+| 130
+| 4
+| 10
+| 0
+| 0
+| 1,5
+|
+|-
+| 312
+| SwordBlackmetal
+| Blackmetal sword
+| 1
+| 4
+| 200
+| 95 + 0 = 95
+| 6 + 0 = 6
+| 40
+| 3
+| 10
+| 20
+| 5
+| 2
+|
+|-
+| 313
+| SwordBronze
+| Bronze sword
+| 1
+| 4
+| 200
+| 35 + 0 = 35
+| 6 + 0 = 6
+| 40
+| 3
+| 10
+| 20
+| 5
+| 2
+|
+|-
+| 314
+| SwordCheat
+| Cheat sword
+| 1
+| 1
+| 100
+| 10000 + 0 = 30000
+| 0 + 0 = 0
+| 40
+| 3
+| 10
+| 0
+| 0
+| 2
+|
+|-
+| 315
+| SwordIron
+| Iron sword
+| 1
+| 4
+| 200
+| 55 + 0 = 55
+| 6 + 0 = 6
+| 40
+| 3
+| 10
+| 20
+| 5
+| 2
+|
+|-
+| 316
+| SwordIronFire
+| Dyrnwyn
+| 1
+| 4
+| 200
+| 55 + 30 = 85
+| 5 + 6 = 11
+| 40
+| 3
+| 10
+| 20
+| 5
+| 2
+|
+|-
+| 317
+| SwordSilver
+| Silver sword
+| 1
+| 4
+| 200
+| 75 + 0 = 105
+| 6 + 0 = 11
+| 40
+| 3
+| 10
+| 20
+| 5
+| 2
+|
+|-
+| 318
+| Tankard
+| Tankard
+| 1
+| 1
+| 100
+| 0 + 0 = 0
+| 0 + 0 = 0
+| 30
+| 4
+| 4
+| 5
+| 0
+| 1,5
+| mead
+|-
+| 319
+| TankardOdin
+| Mead horn of Odin
+| 1
+| 1
+| 100
+| 0 + 0 = 0
+| 0 + 0 = 0
+| 30
+| 4
+| 4
+| 5
+| 0
+| 1,5
+| mead
+|-
+| 320
+| tentaroot_attack
+| Dragur axe
+| 1
+| 1
+| 100
+| 55 + 0 = 95
+| 0 + 0 = 0
+| 40
+| 4
+| 10
+| 0
+| 0
+| 1,5
+|
+|-
+| 324
+| Torch
+| Torch
+| 1
+| 1
+| 20
+| 4 + 15 = 19
+| 0 + 0 = 0
+| 30
+| 3
+| 10
+| 10
+| 5
+| 2
+|
+|-
+| 325
+| troll_groundslam
+| slap
+| 1
+| 1
+| 100
+| 70 + 0 = 210
+| 0 + 0 = 0
+| 100
+| 4
+| 10
+| 0
+| 0
+| 1,5
+|
+|-
+| 326
+| troll_log_swing_h
+| LOG
+| 1
+| 1
+| 100
+| 60 + 0 = 200
+| 2 + 0 = 3
+| 80
+| 4
+| 25
+| 0
+| 0
+| 1,5
+|
+|-
+| 327
+| troll_log_swing_v
+| LOG
+| 1
+| 1
+| 100
+| 70 + 0 = 210
+| 2 + 0 = 3
+| 80
+| 4
+| 25
+| 0
+| 0
+| 1,5
+|
+|-
+| 328
+| troll_punch
+| slap
+| 1
+| 1
+| 100
+| 60 + 0 = 200
+| 0 + 0 = 0
+| 100
+| 4
+| 10
+| 0
+| 0
+| 1,5
+|
+|-
+| 329
+| troll_throw
+| fireballattack
+| 1
+| 1
+| 100
+| 50 + 0 = 150
+| 0 + 0 = 0
+| 60
+| 4
+| 10
+| 0
+| 0
+| 1,5
+|
+|-
+| 369
+| Wolf_Attack1
+| WolfAttack1
+| 1
+| 1
+| 100
+| 70 + 0 = 70
+| 0 + 0 = 0
+| 30
+| 4
+| 10
+| 0
+| 0
+| 1,5
+|
+|-
+| 370
+| Wolf_Attack2
+| WolfAttack2
+| 1
+| 1
+| 100
+| 70 + 0 = 70
+| 0 + 0 = 0
+| 30
+| 4
+| 10
+| 0
+| 0
+| 1,5
+|
+|-
+| 371
+| Wolf_Attack3
+| WolfAttack3
+| 1
+| 1
+| 100
+| 70 + 0 = 70
+| 0 + 0 = 0
+| 30
+| 4
+| 10
+| 0
+| 0
+| 1,5
+|
+|-
+| 375
+| wraith_melee
+| Wraith melee
+| 1
+| 1
+| 100
+| 60 + 0 = 60
+| 0 + 0 = 0
+| 60
+| 4
+| 10
+| 0
+| 0
+| 1,5
+|
+|-
+|}
+
+{| class="wikitable"
+|+ Shields
+! Index
+! Prefab Name
+! Localized Name
+! Teleportable
+! Max Quality
+! Max Durability
+! Block Power
+! Per Quality
+! Deflection Force
+! Per Quality
+! Timed Parry Bonus
+|-
+
+| 275
+| ShieldBanded
+| Banded shield
+| True
+| 3
+| 200
+| 60
+| 5
+| 40
+| 5
+| 1,5
+|-
+| 276
+| ShieldBlackmetal
+| Black metal shield
+| True
+| 3
+| 200
+| 90
+| 5
+| 50
+| 5
+| 1,5
+|-
+| 277
+| ShieldBlackmetalTower
+| Black metal tower shield
+| True
+| 3
+| 200
+| 105
+| 5
+| 0
+| 5
+| 1
+|-
+| 278
+| ShieldBronzeBuckler
+| Bronze buckler
+| True
+| 3
+| 200
+| 45
+| 5
+| 30
+| 0
+| 2
+|-
+| 279
+| ShieldIronSquare
+| Iron shield
+| True
+| 3
+| 200
+| 35
+| 5
+| 30
+| 0
+| 1
+|-
+| 280
+| ShieldIronTower
+| Iron tower shield
+| True
+| 3
+| 200
+| 75
+| 5
+| 0
+| 0
+| 1
+|-
+| 281
+| ShieldKnight
+| Knight shield
+| True
+| 1
+| 100
+| 120
+| 5
+| 40
+| 0
+| 1,5
+|-
+| 282
+| ShieldSerpentscale
+| Serpent scale shield
+| True
+| 3
+| 250
+| 90
+| 5
+| 50
+| 5
+| 1
+|-
+| 283
+| ShieldSilver
+| Silver shield
+| True
+| 3
+| 200
+| 75
+| 5
+| 40
+| 5
+| 1,5
+|-
+| 284
+| ShieldWood
+| Wood shield
+| True
+| 3
+| 200
+| 20
+| 5
+| 20
+| 0
+| 1,5
+|-
+| 285
+| ShieldWoodTower
+| Wood tower shield
+| True
+| 3
+| 200
+| 35
+| 5
+| 0
+| 0
+| 1
+|-
+|}
+
+{| class="wikitable"
+|+ Armors
+! Index
+! Prefab Name
+! Localized Name
+! Max Quality
+! Max Durability
+! Armor Value
+! Per Quality
+! Movement Modifier
+|-
+
+| 3
+| ArmorBronzeChest
+| Bronze plate cuirass
+| 4
+| 1000
+| 8
+| 2
+| -5
+|-
+| 4
+| ArmorBronzeLegs
+| Bronze plate leggings
+| 4
+| 1000
+| 8
+| 2
+| -5
+|-
+| 5
+| ArmorIronChest
+| Iron scale mail
+| 4
+| 1000
+| 14
+| 2
+| -5
+|-
+| 6
+| ArmorIronLegs
+| Iron greaves
+| 4
+| 1000
+| 14
+| 2
+| -5
+|-
+| 7
+| ArmorLeatherChest
+| Leather tunic
+| 4
+| 400
+| 2
+| 2
+|-
+| 8
+| ArmorLeatherLegs
+| Leather pants
+| 4
+| 400
+| 2
+| 2
+|-
+| 9
+| ArmorPaddedCuirass
+| Padded cuirass
+| 4
+| 1000
+| 26
+| 2
+| -5
+|-
+| 10
+| ArmorPaddedGreaves
+| Padded greaves
+| 4
+| 1000
+| 26
+| 2
+| -5
+|-
+| 11
+| ArmorRagsChest
+| Rag tunic
+| 2
+| 200
+| 1
+| 1
+|-
+| 12
+| ArmorRagsLegs
+| Rag pants
+| 2
+| 200
+| 1
+| 1
+|-
+| 13
+| ArmorTrollLeatherChest
+| Troll leather tunic
+| 4
+| 500
+| 6
+| 2
+|-
+| 14
+| ArmorTrollLeatherLegs
+| Troll leather pants
+| 4
+| 500
+| 6
+| 2
+|-
+| 15
+| ArmorWolfChest
+| Wolf armor chest
+| 4
+| 1000
+| 20
+| 2
+| -5
+|-
+| 16
+| ArmorWolfLegs
+| Wolf armor legs
+| 4
+| 1000
+| 20
+| 2
+| -5
+|-
+| 74
+| CapeDeerHide
+| Deer hide cape
+| 4
+| 400
+| 1
+| 1
+|-
+| 75
+| CapeLinen
+| Linen cape
+| 4
+| 1500
+| 1
+| 1
+|-
+| 76
+| CapeLox
+| Lox cape
+| 4
+| 1200
+| 1
+| 1
+|-
+| 77
+| CapeOdin
+| Cape of Odin
+| 4
+| 1500
+| 1
+| 1
+|-
+| 78
+| CapeTest
+| CAPE TEST
+| 4
+| 100
+| 1
+| 1
+|-
+| 79
+| CapeTrollHide
+| Troll hide cape
+| 4
+| 500
+| 1
+| 1
+|-
+| 80
+| CapeWolf
+| Wolf fur cape
+| 4
+| 1000
+| 1
+| 1
+|-
+| 141
+| GoblinArmband
+| Iron plate armor
+| 4
+| 100
+| 60
+| 5
+|-
+| 142
+| GoblinBrute_ArmGuard
+| Iron plate armor
+| 4
+| 100
+| 60
+| 5
+|-
+| 144
+| GoblinBrute_Backbones
+| Iron plate armor
+| 4
+| 100
+| 60
+| 5
+|-
+| 145
+| GoblinBrute_ExecutionerCap
+| Iron plate armor
+| 4
+| 100
+| 60
+| 5
+|-
+| 146
+| GoblinBrute_HipCloth
+| Iron plate armor
+| 4
+| 100
+| 60
+| 5
+|-
+| 149
+| GoblinBrute_ShoulderGuard
+| Iron plate armor
+| 4
+| 100
+| 60
+| 5
+|-
+| 152
+| GoblinHelmet
+| Iron plate armor
+| 4
+| 100
+| 60
+| 5
+|-
+| 157
+| GoblinLegband
+| Iron plate armor
+| 4
+| 100
+| 60
+| 5
+|-
+| 158
+| GoblinLoin
+| Iron plate armor
+| 4
+| 100
+| 60
+| 5
+|-
+| 162
+| GoblinShaman_Headdress_antlers
+| Club
+| 1
+| 100
+| 20
+| 1
+|-
+| 163
+| GoblinShaman_Headdress_feathers
+| Club
+| 1
+| 100
+| 20
+| 1
+|-
+| 166
+| GoblinShoulders
+| Iron plate armor
+| 4
+| 100
+| 60
+| 5
+|-
+| 199
+| HelmetBronze
+| Bronze helmet
+| 4
+| 1000
+| 8
+| 2
+|-
+| 200
+| HelmetDrake
+| Drake helmet
+| 4
+| 1000
+| 20
+| 2
+|-
+| 201
+| HelmetDverger
+| Dverger circlet
+| 1
+| 1000
+| 2
+| 1
+|-
+| 202
+| HelmetIron
+| Iron helmet
+| 4
+| 1000
+| 14
+| 2
+|-
+| 203
+| HelmetLeather
+| Leather helmet
+| 4
+| 400
+| 2
+| 2
+|-
+| 204
+| HelmetOdin
+| Hood of Odin
+| 4
+| 300
+| 1
+| 1
+|-
+| 205
+| HelmetPadded
+| Padded helmet
+| 4
+| 1000
+| 26
+| 2
+|-
+| 206
+| HelmetTrollLeather
+| Troll leather helmet
+| 4
+| 500
+| 6
+| 2
+|-
+| 207
+| HelmetYule
+| Yule hat
+| 1
+| 1000
+| 1
+| 1
+|-
+| 308
+| StoneGolem_clubs
+|
+| 1
+| 100
+| 10
+| 1
+|-
+| 309
+| StoneGolem_hat
+|
+| 1
+| 100
+| 10
+| 1
+|-
+| 310
+| StoneGolem_spikes
+|
+| 1
+| 100
+| 10
+| 1
+|-
+|}
+
+{| class="wikitable"
+|+ Ammos
+! Index
+! Prefab Name
+! Localized Name
+! Max Stack Size
+! Damage (Phys + Ele = Total)
+! Per Quality
+! Knockback
+|-
+
+| 17
+| ArrowBronze
+| Bronzehead arrow
+| 100
+| 1
+| 32 + 0 = 32
+| 0 + 0 = 0
+| 10
+|-
+| 18
+| ArrowFire
+| Fire arrow
+| 100
+| 1
+| 11 + 22 = 33
+| 0 + 0 = 0
+| 10
+|-
+| 19
+| ArrowFlint
+| Flinthead arrow
+| 100
+| 1
+| 27 + 0 = 27
+| 0 + 0 = 0
+| 10
+|-
+| 20
+| ArrowFrost
+| Frost arrow
+| 100
+| 1
+| 26 + 52 = 78
+| 0 + 0 = 0
+| 10
+|-
+| 21
+| ArrowIron
+| Ironhead arrow
+| 100
+| 1
+| 42 + 0 = 42
+| 0 + 0 = 0
+| 10
+|-
+| 22
+| ArrowNeedle
+| Needle arrow
+| 100
+| 1
+| 62 + 0 = 62
+| 0 + 0 = 0
+| 15
+|-
+| 23
+| ArrowObsidian
+| Obsidian arrow
+| 100
+| 1
+| 52 + 0 = 52
+| 0 + 0 = 0
+| 10
+|-
+| 24
+| ArrowPoison
+| Poison arrow
+| 100
+| 1
+| 26 + 0 = 78
+| 0 + 0 = 0
+| 10
+|-
+| 25
+| ArrowSilver
+| Silver arrow
+| 100
+| 1
+| 52 + 0 = 72
+| 0 + 0 = 0
+| 10
+|-
+| 26
+| ArrowWood
+| Wood arrow
+| 100
+| 1
+| 22 + 0 = 22
+| 5 + 0 = 5
+| 10
+|-
+| 109
+| draugr_arrow
+| Ironhead arrow
+| 20
+| 1
+| 15 + 0 = 15
+| 0 + 0 = 0
+| 35
+|-
+| 126
+| FishingBait
+| Fishing bait
+| 100
+| 1
+| 0 + 0 = 0
+| 0 + 0 = 0
+| 50
+|-
+|}
+
+{| class="wikitable"
+|+ Items
+! Index
+! Prefab Name
+! Localized Name
+! Type
+! Teleportable
+! Value
+! Max Stack Size
+! Max Quality
+|-
+
+| 0
+| Amber
+| Amber
+| Material
+| True
+| 5
+| 20
+| 1
+|-
+| 1
+| AmberPearl
+| Amber pearl
+| Material
+| True
+| 10
+| 50
+| 1
+|-
+| 2
+| AncientSeed
+| Ancient seed
+| Material
+| True
+| None
+| 50
+| 1
+|-
+| 35
+| Barley
+| Barley
+| Material
+| True
+| None
+| 100
+| 1
+|-
+| 36
+| BarleyFlour
+| Barley flour
+| Material
+| True
+| None
+| 20
+| 1
+|-
+| 38
+| BarleyWineBase
+| Barley wine base: Fire resistance
+| Material
+| True
+| None
+| 1
+| 1
+|-
+| 40
+| Beard1
+| Long 1
+| Customization
+| True
+| None
+| 1
+| 1
+|-
+| 41
+| Beard10
+| Braided 4
+| Customization
+| True
+| None
+| 1
+| 1
+|-
+| 42
+| Beard2
+| Long 2
+| Customization
+| True
+| None
+| 1
+| 1
+|-
+| 43
+| Beard3
+| Short 1
+| Customization
+| True
+| None
+| 1
+| 1
+|-
+| 44
+| Beard4
+| Short 2
+| Customization
+| True
+| None
+| 1
+| 1
+|-
+| 45
+| Beard5
+| Braided 1
+| Customization
+| True
+| None
+| 1
+| 1
+|-
+| 46
+| Beard6
+| Braided 2
+| Customization
+| True
+| None
+| 1
+| 1
+|-
+| 47
+| Beard7
+| Short 3
+| Customization
+| True
+| None
+| 1
+| 1
+|-
+| 48
+| Beard8
+| Thick 1
+| Customization
+| True
+| None
+| 1
+| 1
+|-
+| 49
+| Beard9
+| Braided 3
+| Customization
+| True
+| None
+| 1
+| 1
+|-
+| 50
+| BeardNone
+| No beard
+| Customization
+| True
+| None
+| 1
+| 1
+|-
+| 51
+| BeechSeeds
+| Beech seeds
+| Material
+| True
+| None
+| 100
+| 1
+|-
+| 52
+| BeltStrength
+| Megingjord
+| Utility
+| True
+| None
+| 1
+| 1
+|-
+| 53
+| BlackMetal
+| Black metal
+| Material
+| False
+| None
+| 30
+| 1
+|-
+| 54
+| BlackMetalScrap
+| Black metal scrap
+| Material
+| False
+| None
+| 30
+| 1
+|-
+| 57
+| Bloodbag
+| Bloodbag
+| Material
+| True
+| None
+| 50
+| 1
+|-
+| 62
+| BoneFragments
+| Bone fragments
+| Material
+| True
+| None
+| 50
+| 1
+|-
+| 72
+| Bronze
+| Bronze
+| Material
+| False
+| None
+| 30
+| 1
+|-
+| 73
+| BronzeNails
+| Bronze nails
+| Material
+| True
+| None
+| 100
+| 1
+|-
+| 82
+| CarrotSeeds
+| Carrot seeds
+| Material
+| True
+| None
+| 100
+| 1
+|-
+| 84
+| Chain
+| Chain
+| Material
+| True
+| None
+| 50
+| 1
+|-
+| 85
+| Chitin
+| Chitin
+| Material
+| True
+| None
+| 50
+| 1
+|-
+| 88
+| Coal
+| Coal
+| Material
+| True
+| None
+| 50
+| 1
+|-
+| 89
+| Coins
+| Coins
+| Material
+| True
+| 1
+| 999
+| 1
+|-
+| 92
+| Copper
+| Copper
+| Material
+| False
+| None
+| 30
+| 1
+|-
+| 93
+| CopperOre
+| Copper ore
+| Material
+| False
+| None
+| 30
+| 1
+|-
+| 94
+| CryptKey
+| Swamp key
+| Misc
+| True
+| None
+| 1
+| 1
+|-
+| 95
+| Crystal
+| Crystal
+| Material
+| True
+| None
+| 50
+| 1
+|-
+| 96
+| Cultivator
+| Cultivator
+| Tool
+| True
+| None
+| 1
+| 3
+|-
+| 97
+| Dandelion
+| Dandelion
+| Material
+| True
+| None
+| 50
+| 1
+|-
+| 99
+| DeerHide
+| Deer hide
+| Material
+| True
+| None
+| 50
+| 1
+|-
+| 107
+| DragonEgg
+| Dragon egg
+| Misc
+| False
+| None
+| 1
+| 1
+|-
+| 108
+| DragonTear
+| Dragon tear
+| Material
+| True
+| None
+| 50
+| 1
+|-
+| 117
+| ElderBark
+| Ancient bark
+| Material
+| True
+| None
+| 50
+| 1
+|-
+| 118
+| Entrails
+| Entrails
+| Material
+| True
+| None
+| 50
+| 1
+|-
+| 119
+| Feathers
+| Feathers
+| Material
+| True
+| None
+| 50
+| 1
+|-
+| 123
+| FineWood
+| Fine wood
+| Material
+| True
+| None
+| 50
+| 1
+|-
+| 124
+| FirCone
+| Fir cone
+| Material
+| True
+| None
+| 100
+| 1
+|-
+| 128
+| FishRaw
+| Raw fish
+| Material
+| True
+| None
+| 20
+| 1
+|-
+| 130
+| Flametal
+| Flametal
+| Material
+| False
+| None
+| 30
+| 1
+|-
+| 131
+| FlametalOre
+| Flametal ore
+| Material
+| False
+| None
+| 30
+| 1
+|-
+| 132
+| Flax
+| Flax
+| Material
+| True
+| None
+| 100
+| 1
+|-
+| 133
+| Flint
+| Flint
+| Material
+| True
+| None
+| 30
+| 1
+|-
+| 134
+| FreezeGland
+| Freeze gland
+| Material
+| True
+| None
+| 50
+| 1
+|-
+| 147
+| GoblinBrute_LegBones
+| Iron plate armor
+| Utility
+| True
+| None
+| 1
+| 4
+|-
+| 164
+| GoblinShaman_Staff_Bones
+| Club
+| Utility
+| True
+| None
+| 1
+| 1
+|-
+| 165
+| GoblinShaman_Staff_Feathers
+| Club
+| Utility
+| True
+| None
+| 1
+| 1
+|-
+| 170
+| GoblinTotem
+| Fuling totem
+| Misc
+| True
+| None
+| 30
+| 1
+|-
+| 176
+| GreydwarfEye
+| Greydwarf eye
+| Material
+| True
+| None
+| 50
+| 1
+|-
+| 178
+| Guck
+| Guck
+| Material
+| True
+| None
+| 50
+| 1
+|-
+| 179
+| Hair1
+| Ponytail 1
+| Customization
+| True
+| None
+| 1
+| 1
+|-
+| 180
+| Hair10
+| Side Swept 2
+| Customization
+| True
+| None
+| 1
+| 1
+|-
+| 181
+| Hair11
+| Braided 2
+| Customization
+| True
+| None
+| 1
+| 1
+|-
+| 182
+| Hair12
+| Braided 3
+| Customization
+| True
+| None
+| 1
+| 1
+|-
+| 183
+| Hair13
+| Braided 4
+| Customization
+| True
+| None
+| 1
+| 1
+|-
+| 184
+| Hair14
+| Side Swept 3
+| Customization
+| True
+| None
+| 1
+| 1
+|-
+| 185
+| Hair2
+| Ponytail 2
+| Customization
+| True
+| None
+| 1
+| 1
+|-
+| 186
+| Hair3
+| Braided 1
+| Customization
+| True
+| None
+| 1
+| 1
+|-
+| 187
+| Hair4
+| Ponytail 3
+| Customization
+| True
+| None
+| 1
+| 1
+|-
+| 188
+| Hair5
+| Short 1
+| Customization
+| True
+| None
+| 1
+| 1
+|-
+| 189
+| Hair6
+| Long 1
+| Customization
+| True
+| None
+| 1
+| 1
+|-
+| 190
+| Hair7
+| Ponytail 4
+| Customization
+| True
+| None
+| 1
+| 1
+|-
+| 191
+| Hair8
+| Short 2
+| Customization
+| True
+| None
+| 1
+| 1
+|-
+| 192
+| Hair9
+| Side Swept 1
+| Customization
+| True
+| None
+| 1
+| 1
+|-
+| 193
+| HairNone
+| No hair
+| Customization
+| True
+| None
+| 1
+| 1
+|-
+| 194
+| Hammer
+| Hammer
+| Tool
+| True
+| None
+| 1
+| 3
+|-
+| 195
+| HardAntler
+| Hard antler
+| Material
+| True
+| None
+| 50
+| 1
+|-
+| 208
+| Hoe
+| Hoe
+| Tool
+| True
+| None
+| 1
+| 3
+|-
+| 211
+| Iron
+| Iron
+| Material
+| False
+| None
+| 30
+| 1
+|-
+| 212
+| IronNails
+| Iron nails
+| Material
+| True
+| None
+| 100
+| 1
+|-
+| 213
+| IronOre
+| Iron ore
+| Material
+| False
+| None
+| 30
+| 1
+|-
+| 214
+| IronScrap
+| Scrap iron
+| Material
+| False
+| None
+| 30
+| 1
+|-
+| 219
+| LeatherScraps
+| Leather scraps
+| Material
+| True
+| None
+| 50
+| 1
+|-
+| 221
+| LinenThread
+| Linen thread
+| Material
+| True
+| None
+| 50
+| 1
+|-
+| 224
+| LoxMeat
+| Lox meat
+| Material
+| True
+| None
+| 20
+| 1
+|-
+| 225
+| LoxPelt
+| Lox pelt
+| Material
+| True
+| None
+| 50
+| 1
+|-
+| 231
+| MeadBaseFrostResist
+| Mead base: Frost resistance
+| Material
+| True
+| None
+| 1
+| 1
+|-
+| 232
+| MeadBaseHealthMedium
+| Mead base: Medium healing
+| Material
+| True
+| None
+| 1
+| 1
+|-
+| 233
+| MeadBaseHealthMinor
+| Mead base: Minor healing
+| Material
+| True
+| None
+| 1
+| 1
+|-
+| 234
+| MeadBasePoisonResist
+| Mead base: Poison resistance
+| Material
+| True
+| None
+| 1
+| 1
+|-
+| 235
+| MeadBaseStaminaMedium
+| Mead base: Medium stamina
+| Material
+| True
+| None
+| 1
+| 1
+|-
+| 236
+| MeadBaseStaminaMinor
+| Mead base: Minor stamina
+| Material
+| True
+| None
+| 1
+| 1
+|-
+| 237
+| MeadBaseTasty
+| Mead base: Tasty
+| Material
+| True
+| None
+| 1
+| 1
+|-
+| 249
+| NeckTail
+| Neck tail
+| Material
+| True
+| None
+| 50
+| 1
+|-
+| 251
+| Needle
+| Needle
+| Material
+| True
+| None
+| 50
+| 1
+|-
+| 252
+| Obsidian
+| Obsidian
+| Material
+| True
+| None
+| 50
+| 1
+|-
+| 253
+| Ooze
+| Ooze
+| Material
+| True
+| None
+| 50
+| 1
+|-
+| 258
+| PineCone
+| Pine cone
+| Material
+| True
+| None
+| 100
+| 1
+|-
+| 260
+| QueenBee
+| Queen bee
+| Material
+| True
+| None
+| 20
+| 1
+|-
+| 263
+| RawMeat
+| Raw meat
+| Material
+| True
+| None
+| 20
+| 1
+|-
+| 264
+| Resin
+| Resin
+| Material
+| True
+| None
+| 50
+| 1
+|-
+| 265
+| RoundLog
+| Core wood
+| Material
+| True
+| None
+| 50
+| 1
+|-
+| 266
+| Ruby
+| Ruby
+| Material
+| True
+| 20
+| 20
+| 1
+|-
+| 270
+| SerpentMeat
+| Serpent meat
+| Material
+| True
+| None
+| 50
+| 1
+|-
+| 272
+| SerpentScale
+| Serpent scale
+| Material
+| True
+| None
+| 50
+| 1
+|-
+| 274
+| SharpeningStone
+| Sharpening stone
+| Material
+| True
+| None
+| 20
+| 1
+|-
+| 286
+| Silver
+| Silver
+| Material
+| False
+| None
+| 30
+| 1
+|-
+| 287
+| SilverNecklace
+| Silver Necklace
+| Material
+| True
+| 30
+| 20
+| 1
+|-
+| 288
+| SilverOre
+| Silver ore
+| Material
+| False
+| None
+| 30
+| 1
+|-
+| 302
+| Stone
+| Stone
+| Material
+| True
+| None
+| 50
+| 1
+|-
+| 311
+| SurtlingCore
+| Surtling core
+| Material
+| True
+| None
+| 10
+| 1
+|-
+| 321
+| Thistle
+| Thistle
+| Material
+| True
+| None
+| 50
+| 1
+|-
+| 322
+| Tin
+| Tin
+| Material
+| False
+| None
+| 30
+| 1
+|-
+| 323
+| TinOre
+| Tin ore
+| Material
+| False
+| None
+| 30
+| 1
+|-
+| 330
+| TrollHide
+| Troll hide
+| Material
+| True
+| None
+| 20
+| 1
+|-
+| 331
+| TrophyBlob
+| Blob trophy
+| Trophie
+| True
+| None
+| 20
+| 1
+|-
+| 332
+| TrophyBoar
+| Boar trophy
+| Trophie
+| True
+| None
+| 20
+| 1
+|-
+| 333
+| TrophyBonemass
+| Bonemass trophy
+| Trophie
+| True
+| None
+| 20
+| 1
+|-
+| 334
+| TrophyDeathsquito
+| Deathsquito trophy
+| Trophie
+| True
+| None
+| 20
+| 1
+|-
+| 335
+| TrophyDeer
+| Deer trophy
+| Trophie
+| True
+| None
+| 20
+| 1
+|-
+| 336
+| TrophyDragonQueen
+| Moder trophy
+| Trophie
+| True
+| None
+| 20
+| 1
+|-
+| 337
+| TrophyDraugr
+| Draugr trophy
+| Trophie
+| True
+| None
+| 20
+| 1
+|-
+| 338
+| TrophyDraugrElite
+| Draugr Elite trophy
+| Trophie
+| True
+| None
+| 20
+| 1
+|-
+| 339
+| TrophyDraugrFem
+| Draugr trophy
+| Trophie
+| True
+| None
+| 20
+| 1
+|-
+| 340
+| TrophyEikthyr
+| Eikthyr trophy
+| Trophie
+| True
+| None
+| 20
+| 1
+|-
+| 341
+| TrophyFenring
+| Fenring trophy
+| Trophie
+| True
+| None
+| 20
+| 1
+|-
+| 342
+| TrophyForestTroll
+| Troll trophy
+| Trophie
+| True
+| None
+| 20
+| 1
+|-
+| 343
+| TrophyFrostTroll
+| Troll trophy
+| Trophie
+| True
+| None
+| 20
+| 1
+|-
+| 344
+| TrophyGoblin
+| Fuling trophy
+| Trophie
+| True
+| None
+| 20
+| 1
+|-
+| 345
+| TrophyGoblinBrute
+| Fuling berserker trophy
+| Trophie
+| True
+| None
+| 20
+| 1
+|-
+| 346
+| TrophyGoblinKing
+| Yagluth trophy
+| Trophie
+| True
+| None
+| 20
+| 1
+|-
+| 347
+| TrophyGoblinShaman
+| Fuling shaman trophy
+| Trophie
+| True
+| None
+| 20
+| 1
+|-
+| 348
+| TrophyGreydwarf
+| Greydwarf trophy
+| Trophie
+| True
+| None
+| 20
+| 1
+|-
+| 349
+| TrophyGreydwarfBrute
+| Greydwarf Brute trophy
+| Trophie
+| True
+| None
+| 20
+| 1
+|-
+| 350
+| TrophyGreydwarfShaman
+| Greydwarf Shaman trophy
+| Trophie
+| True
+| None
+| 20
+| 1
+|-
+| 351
+| TrophyHatchling
+| Drake trophy
+| Trophie
+| True
+| None
+| 20
+| 1
+|-
+| 352
+| TrophyLeech
+| Leech trophy
+| Trophie
+| True
+| None
+| 20
+| 1
+|-
+| 353
+| TrophyLox
+| Lox trophy
+| Trophie
+| True
+| None
+| 20
+| 1
+|-
+| 354
+| TrophyNeck
+| Neck trophy
+| Trophie
+| True
+| None
+| 20
+| 1
+|-
+| 355
+| TrophySerpent
+| Serpent trophy
+| Trophie
+| True
+| None
+| 0
+| 1
+|-
+| 356
+| TrophySGolem
+| Stone Golem trophy
+| Trophie
+| True
+| None
+| 20
+| 1
+|-
+| 357
+| TrophySkeleton
+| Skeleton trophy
+| Trophie
+| True
+| None
+| 20
+| 1
+|-
+| 358
+| TrophySkeletonPoison
+| Rancid remains trophy
+| Trophie
+| True
+| None
+| 20
+| 1
+|-
+| 359
+| TrophySurtling
+| Surtling trophy
+| Trophie
+| True
+| None
+| 20
+| 1
+|-
+| 360
+| TrophyTheElder
+| The Elder trophy
+| Trophie
+| True
+| None
+| 20
+| 1
+|-
+| 361
+| TrophyWolf
+| Wolf trophy
+| Trophie
+| True
+| None
+| 20
+| 1
+|-
+| 362
+| TrophyWraith
+| Wraith trophy
+| Trophie
+| True
+| None
+| 20
+| 1
+|-
+| 363
+| Turnip
+| Turnip
+| Material
+| True
+| None
+| 50
+| 1
+|-
+| 364
+| TurnipSeeds
+| Turnip seeds
+| Material
+| True
+| None
+| 100
+| 1
+|-
+| 366
+| VegvisirShard_Bonemass
+| Yagluth thing
+| Material
+| True
+| None
+| 30
+| 1
+|-
+| 367
+| Wishbone
+| Wishbone
+| Utility
+| True
+| None
+| 1
+| 1
+|-
+| 368
+| WitheredBone
+| Withered bone
+| Material
+| True
+| None
+| 30
+| 1
+|-
+| 372
+| WolfFang
+| Wolf fang
+| Material
+| True
+| None
+| 50
+| 1
+|-
+| 373
+| WolfPelt
+| Wolf pelt
+| Material
+| True
+| None
+| 50
+| 1
+|-
+| 374
+| Wood
+| Wood
+| Material
+| True
+| None
+| 50
+| 1
+|-
+| 376
+| YagluthDrop
+| Yagluth thing
+| Material
+| True
+| None
+| 30
+| 1
+|-
+| 377
+| YmirRemains
+| Ymir flesh
+| Material
+| True
+| None
+| 50
+| 1
+|-
+|}
