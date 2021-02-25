@@ -18,12 +18,12 @@
 *Clears client keys & fills with new keys.
 ----
 ====<code>RandEventSystem.StartRandomEvent()</code> &rArr; <code>GetPossibleRandomEvents()</code>====
-*Gets all the possible events, if none, returns
+*Gets all the possible events, if none, returns.
 *After getting possible events the game picks a random event/ZDO combo from the list & starts the event.
 ----
 ====<code>RandEventSystem.GetPossibleRandomEvents()</code>====
-*Gets list of all <code>characterZDOs</code>
-*Cross references each event stored in <code>m_events</code> with <code>RandEventSystem.m_globalKeys</code> based on whether the key is "required or not." **NOT** required means the key **MUST NOT** be present in <code>m_globalKeys</code>.
+*Gets list of all <code>characterZDOs</code>.
+*Cross references each event stored in <code>m_events</code> with <code>RandEventSystem.m_globalKeys</code> based on whether the key is "required or not." '''NOT''' required means the key '''MUST NOT''' be present in <code>m_globalKeys</code>.
 *Below are all of the event names I've pulled from the system as well as their required/notrequired keys.
 {| class="wikitable"	
 |-
@@ -94,10 +94,10 @@
 |-
 |}
 ----
-*After this check it sends each event into <code>GetValidEventPoints(RandomEvent ev, List<ZDO> characters)</code>
+*After this check it sends each event into <code>GetValidEventPoints(RandomEvent ev, List<ZDO> characters)</code>.
 *This checks each ZDO to see if the event & ZDO match Biome, are near a base, & that the zdo is lower than 3000f in the y plane (I think dungeons are spawned in the sky, which could be the reason for this check.
 *If the ZDO passes the checks, its position gets added to a list.
-*After <code>GetValidEventPoints()</code>, it checks that the count isn't zero, grabs a random position(ZDO) from the list and adds it along with the associated <code>RandomEvent</code> to the list returned from <code>GetPossibleRandomEvents()</code>
+*After <code>GetValidEventPoints()</code>, it checks that the count isn't zero, grabs a random position(ZDO) from the list and adds it along with the associated <code>RandomEvent</code> to the list returned from <code>GetPossibleRandomEvents()</code>.
 ====<code>RandEventSystem.SetRandomEvent(RandomEvent ev, Vector3 pos)</code>====
 *Last step. Makes sure event isn't null, isn't already running, and there isn't already a random event running.
-*If all checks clear, start event & <code>SendEvent</code> via <code>ZRoutedRpc</code>
+*If all checks clear, start event & <code>SendEvent</code> via <code>ZRoutedRpc</code>.
