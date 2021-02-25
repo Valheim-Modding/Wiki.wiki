@@ -101,3 +101,6 @@
 ====<code>RandEventSystem.SetRandomEvent(RandomEvent ev, Vector3 pos)</code>====
 *Last step. Makes sure event isn't null, isn't already running, and there isn't already a random event running.
 *If all checks clear, start event & <code>SendEvent</code> via <code>ZRoutedRpc</code>.
+----
+=='''Additional Information'''==
+*GlobalKeys are saved to the world. They can be grabbed as early as after <code>Game.Start()</code>
