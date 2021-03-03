@@ -1,5 +1,6 @@
 # Valheim Unity Project Guide:
-# Programs needed- uTinyRipper [Here](https://sourceforge.net/projects/utinyripper/files/latest/download), ILSpy Preview 3 [Here](https://github.com/icsharpcode/ILSpy/releases/tag/v7.0-preview3), Unity3d 2019.4.20 [Here](https://unity3d.com/get-unity/download/archive) Make sure to click 2019.x to find the version of Unity we want.
+# Programs needed- uTinyRipper [Here](https://sourceforge.net/projects/utinyripper/files/latest/download), ILSpy Preview 3 [Here](https://github.com/icsharpcode/ILSpy/releases/latest), Unity3d 2019.4.20 [Here](https://unity3d.com/unity/whats-new/2019.4.20)
+## When installing the UnityEditor you only need Universal Windows Platform Build Support.
 
 ## CREDITS: @BlueAmulet for teaching me how to do this. @Charlotte for helping me as well! @GeranisaurusRex for getting me to make the guide.
 ## Discord: https://discord.gg/z6urRQ9XBY
