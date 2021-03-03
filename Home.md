@@ -4,9 +4,14 @@ This wiki contains information and other resources to aid with modding Valheim.
 
 Please check the sidebar for available pages !
 
+## Getting Started
+
+* [Unity Project Guide](https://github.com/Valheim-Modding/Wiki/wiki/Valheim-Unity-Project-Guide:)
+
 ## Game Code
 
 * [Valheim Event System](https://github.com/Valheim-Modding/Wiki/wiki/Valheim-Event-System)
+* [Valheim Key Binding Strings](https://github.com/Valheim-Modding/Wiki/wiki/Key-Binding-Strings)
 
 ## References
 
