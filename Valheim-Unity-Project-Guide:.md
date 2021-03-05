@@ -1,5 +1,5 @@
 # Valheim Unity Project Guide:
-# This is NOT a guide for modding, but a guide for getting started on custom AssetCreation:
+# This is NOT a guide for modding, but a guide for getting started on custom AssetCreation for modding:
 # Programs needed- uTinyRipper [Here](https://sourceforge.net/projects/utinyripper/files/latest/download), ILSpy Preview 3 [Here](https://github.com/icsharpcode/ILSpy/releases/latest), Unity3d 2019.4.20 [Here](https://unity3d.com/unity/whats-new/2019.4.20)
 ## When installing the UnityEditor you only need Universal Windows Platform Build Support.
 
