@@ -32,7 +32,7 @@ Now we want to make a prefab that is setup similarly as the item prefabs that Ir
 
 If you havent already used `uTinyRipper` on the game folder to get the prefabs showing up in the unity project, please do so.
 
-A tutorial is available [here](https://github.com/Valheim-Modding/Wiki/wiki/Valheim-Unity-Project-Guide:) (You only need to follow it up to the ILSpy part which is optional for what we do here)
+A tutorial is available [here](https://github.com/Valheim-Modding/Wiki/wiki/Valheim-Unity-Project-Guide) (You only need to follow it up to the ILSpy part which is optional for what we do here)
 
 Let's open the `SpearChitin` prefab as an example.
 Should get something like this after opening it
