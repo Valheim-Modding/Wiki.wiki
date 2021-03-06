@@ -8,6 +8,9 @@ Please check the sidebar for available pages !
 
 * [Unity Project Guide](https://github.com/Valheim-Modding/Wiki/wiki/Valheim-Unity-Project-Guide:)
 
+## Advanced Tutorials
+* [Custom Item and Recipe Creation](https://github.com/Valheim-Modding/Wiki/wiki/Custom-Item-and-Recipe-Creation)
+
 ## Game Code
 
 * [Valheim Event System](https://github.com/Valheim-Modding/Wiki/wiki/Valheim-Event-System)
