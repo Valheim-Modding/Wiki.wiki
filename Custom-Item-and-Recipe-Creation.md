@@ -135,3 +135,12 @@ We need to tell `ValheimLib` that we want new language tokens for localization, 
 Those ones are done from code since they are very straightforward
 
 [Example shown here](https://github.com/xiaoxiao921/Lead/blob/master/Lead/Items/Lead/ItemData.cs#L31)
+
+One thing to note for adding crafting / repair station requirement : 
+
+```cs
+recipe.m_craftingStation = MockCraftingStation.Create("piece_workbench");
+
+// And making sure that fixReference is set to true so that ValheimLib fix the mock for the workbench !
+CustomRecipe = new CustomRecipe(recipe, fixReference : true, true);
+```
