@@ -54,9 +54,13 @@ Conditions:
 9. There are less entities of the prefab of the spawner spawned at location zero?? than there are m_maxSpawned. This one might actually just be a waste of cpu.
 10. Checks `FindBaseSpawnPoint`
 11. SpawnDistance <= 0 or if any `SpawnData.m_prefab` is not within `SpawnData.m_distance` of the point found by `FindBaseSpawnPoint`.
+
 -> Loops through random group size * 2, stopping if enough have spawned.
+
 12. Generates a random point in a circle, then checks `IsSpawnPointGood` again
+
 -> `IsSpawnPointGood`
+
 -> `Spawn`
 
 -> `FindBaseSpawnPoint`
