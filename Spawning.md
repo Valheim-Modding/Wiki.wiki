@@ -18,6 +18,8 @@ Main amongst them are:
 * SpawnSystem checks each spawner it has associated for each update, for whether or not it should start spawning mobs.
     * There is a good 43 spawners by default
 
+* Each Zone can be identified in the ZoneSystem, as a block of 2x2 (see `ZoneSystem.GetZone(Vector3 point)`)
+
 ### Instantiated at:
 `ZoneSystem -> Update -> CreateLocalZones -> PokeLocalZone -> SpawnZone`
 
