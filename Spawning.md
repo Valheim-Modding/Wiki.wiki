@@ -63,11 +63,11 @@ Conditions:
 
 -> `Spawn`
 
--> `FindBaseSpawnPoint`
+### `FindBaseSpawnPoint`
 Loops through an additional spawn condition check, up to 20 times, using a randomized position based off a random Player. 
 Returns whether or not a position was found, and outs the Vector3 it was found at.
 
--> `IsSpawnPointGood`
+### `IsSpawnPointGood`
 1. Is in right biome
 2. Is in right biome area
 3. Position is not blocked
