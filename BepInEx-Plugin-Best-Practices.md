@@ -31,4 +31,5 @@ namespace MyBepInExPlugin
 This allows you to access `Main.logger` anywhere else in your code, and it will allow you to access methods like `LogInfo, LogDebug, LogWarning, LogError, etc.` For more information on the ManualLogSource API refer to the official BepInEx documentation [here](https://bepinex.github.io/bepinex_docs/v5.0/api/BepInEx.Logging.ManualLogSource.html).
 
 For the official BepInEx logging API writeup, refer [here](https://bepinex.github.io/bepinex_docs/v5.0/articles/dev_guide/plugin_tutorial/4_logging).
+
 For the official BepInEx logging API documentation, refer [here](https://bepinex.github.io/bepinex_docs/v5.0/articles/dev_guide/plugin_tutorial/4_logging).
