@@ -2,8 +2,7 @@
 
 An incomplete list of ZDO properties and their stable hash code
 
-room strings were removed from the list.  
-They follow the pattern "room#", "room#_pos", and "room#_rot", starting from 0
+### Static ZDO names and hashes
 
 ```
 "accTime" = -463628954
@@ -27,8 +26,6 @@ They follow the pattern "room#", "room#_pos", and "room#_rot", starting from 0
 "DespawnInDay" = 2071675473
 "dodgeinv" = 1613755080
 "done" = 1414244698
-"drop_amount" = 779253600
-"drop_hash" = -144120572
 "drops" = -831214912
 "durability" = 73672881
 "emote" = 445638678
@@ -81,12 +78,9 @@ They follow the pattern "room#", "room#_pos", and "room#_rot", starting from 0
 "playerName" = 2001454704
 "pregnant" = 1675098729
 "product" = -1793834997
-"pu_id" = 1527905291
-"pu_name" = -480177779
 "pvp" = -1582514876
 "quality" = 917906861
 "queued" = -2086149575
-"RA_" = -728890500
 "relPos" = 1664049635
 "RightBackItem" = -1483188092
 "RightItem" = 1666617829
@@ -101,7 +95,6 @@ They follow the pattern "room#", "room#_pos", and "room#_rot", starting from 0
 "ShoulderItemVariant" = -798828510
 "SkinColor" = -1813355678
 "sleeping" = 924266903
-"slot" = -1045867542
 "spawn_id" = 72289869
 "spawn_time" = -1593577355
 "SpawnAmount" = -1430737377
@@ -129,4 +122,22 @@ They follow the pattern "room#", "room#_pos", and "room#_rot", starting from 0
 "variant" = 1759467715
 "vel" = -1273338593
 "wakeup" = 234285121
+```
+
+### Dynamic ZDO names
+
+The following names are not static and depend on additional information, as such no hashes have been provided.  
+`index` indicates a number starting from 0
+
+```
+"drop_amount" + index
+"drop_hash" + index
+"item" + index
+"RA_" + string
+"room" + index
+"room" + index + "_pos"
+"room" + index + "_rot"
+"pu_id" + index
+"pu_name" + index
+"slot" + index
 ```
