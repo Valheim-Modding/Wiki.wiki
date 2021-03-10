@@ -124,6 +124,37 @@ An incomplete list of ZDO properties and their stable hash code
 "wakeup" = 234285121
 ```
 
+### Animator ZDO names and animator hash
+ZDO properties for ZSyncAnimation use `Animator.StringToHash(str)+438569` instead of `str.GetStableHashCode()`
+
+```
+"alert" = 402913258
+"attach_bed" = -663230492
+"attach_chair" = 1252953157
+"blocking" = 524979580
+"crafting" = 513754048
+"crouching" = 70500473
+"encumbered" = -23605810
+"equipping" = -50949212
+"flapping" = 23215934
+"flying" = 1245391852
+"forward_speed" = -1489121593
+"intro" = 437024329
+"inWater" = 1299391946
+"onGround" = -1493684636
+"sideway_speed" = -1344031744
+"sleeping" = 110664935
+"statef" = 1546011855
+"statei" = -861454496
+"turn_speed" = -1488745797
+```
+
+There is one ZDO name that still uses `Animator.StringToHash(str)` but does not use the 438569 offset:
+
+```
+"anim_speed" = 1477933170
+```
+
 ### Dynamic ZDO names
 
 The following names are not static and depend on additional information, as such no hashes have been provided.  
