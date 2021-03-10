@@ -68,6 +68,8 @@ An incomplete list of ZDO properties and their stable hash code
 "noise" = 82773412
 "owner" = -1563863159
 "ownerName" = 1227488406
+"parentID_u" = 1864427795
+"parentID_i" = -1173631753
 "patrol" = 140431120
 "patrolPoint" = 1301850986
 "permitted" = -700324150
