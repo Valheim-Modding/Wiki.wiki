@@ -139,7 +139,7 @@ Those ones are done from code since they are very straightforward
 One thing to note for adding crafting / repair station requirement : 
 
 ```cs
-recipe.m_craftingStation = MockCraftingStation.Create("piece_workbench");
+recipe.m_craftingStation = Mock<CraftingStation>.Create("piece_workbench");
 
 // And making sure that fixReference is set to true so that ValheimLib fix the mock for the workbench !
 CustomRecipe = new CustomRecipe(recipe, fixReference : true, true);
