@@ -4,9 +4,10 @@ Valheim spawning consists of multiple joined disjointed systems.
 
 Main amongst them are:
 
-* RandEventSystem - Raid management
-* SpawnSystem - General spawning. Handles spawning for raids too.
-* CreatureSpawner - Localized more fine-tuned spawning, such as ruins or firehole.
+* **RandEventSystem** - Raid management
+* **SpawnSystem** - General spawning. Handles spawning for raids too.
+* **CreatureSpawner** - Localized more fine-tuned spawning, such as ruins or firehole.
+* **SpawnArea** - Destructible Spawners that you can encounter in dungeons, in biomes. (draugr pile, bone pile, greydwarfnest...)
 
 ## SpawnSystem
 
