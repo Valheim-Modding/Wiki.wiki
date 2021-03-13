@@ -1,21 +1,48 @@
+# Valheim Unity Project Guide  
+## This is NOT a guide for modding, but a guide for getting started on custom AssetCreation for modding
 
-# This is NOT a guide for modding, but a guide for getting started on custom AssetCreation for modding:
-# Programs needed- uTinyRipper [Here](https://sourceforge.net/projects/utinyripper/files/latest/download), ILSpy Preview 3 [Here](https://github.com/icsharpcode/ILSpy/releases/latest), Unity3d 2019.4.20 [Here](https://unity3d.com/unity/whats-new/2019.4.20)
-## When installing the UnityEditor you only need Universal Windows Platform Build Support.
+CREDITS: [@BlueAmulet](https://github.com/BlueAmulet/) for teaching me how to do this. [@Charlotte](https://github.com/LottieVixen) for helping me as well! [@GeranisaurusRex](https://github.com/nathangeranis) for getting me to make the guide.  
+Valheim Modding Discord: https://discord.gg/z6urRQ9XBY
 
-## CREDITS: @BlueAmulet for teaching me how to do this. @Charlotte for helping me as well! @GeranisaurusRex for getting me to make the guide.
-## Discord: https://discord.gg/z6urRQ9XBY
-### First open uTinyRipper and drag the entire Valheim Folder from steam into it and export to your desired folder(New unity project, so make it a new folder).
-![](http://www.hexxen.studio/wp-content/uploads/2021/03/Step1.png)
-### After its done exporting, open the unity project and let it update(Since youre using 2019.4.20 it will request to update API and such): You'll have a shader error, we'll fix that at the end.
-![](http://www.hexxen.studio/wp-content/uploads/2021/03/updateproject.png)
-### Now take ILSpy and set it to C#7.3: then drag all the dlls from the Valheims Managed folder into ILSpy
-### Then highlight the 9 assembly_ 's,right click and save code, to a folder(I made a folder for the dump, but saving directly to the new projects scripts folder should be fine); You should see Ambiguous reference errors. Then move them over to the projects scripts folder if you didnt save directly there.
-![](http://www.hexxen.studio/wp-content/uploads/2021/03/step2.png)
-![](http://www.hexxen.studio/wp-content/uploads/2021/03/step3.png)
-### Now in windows explorer or unity itself- in the projects scripts folder: I search for 1.cs files and delete them as pictured. I then also search for properties folders. Eeach of the assembly_ folders, should have it inside: and delete them as well.
-![](http://www.hexxen.studio/wp-content/uploads/2021/03/step5.png)
-###  Go into project settings -> graphics and set the deferred shader to built-in. If the toonshader is still giving errors in the console, delete/move it out of the project.
-![](http://www.hexxen.studio/wp-content/uploads/2021/03/unitychangedeferred.png)
-![](http://www.hexxen.studio/wp-content/uploads/2021/03/unitychangematerials2.png)
-### After all this you should have a clean Unity3d Project for valheim.
+## Programs needed:  
+uTinyRipper: https://sourceforge.net/projects/utinyripper/files/latest/download  
+ILSpy Preview 3: https://github.com/icsharpcode/ILSpy/releases/latest  
+Unity Hub: https://unity3d.com/get-unity/download  
+Unity 2019.4.20f1: https://unity3d.com/unity/whats-new/2019.4.20  
+BepInExPack Valheim: https://valheim.thunderstore.io/package/denikson/BepInExPack_Valheim/
+
+Download uTinyRipper\_x64.zip and ILSpy\_binaries_(version).zip. Extract both of these to their own folders.  
+Click the "Download Unity Hub" to get UnityHubSetup.exe.  
+Click on "Manual Download" to get denikson-BepInExPack_Valheim-(version).zip  
+You should have the following files and folders:  
+[[https://github.com/BlueAmulet/valheim-wiki-images/blob/main/required_files.png|alt=required_files]]  
+Install Unity Hub first, then go to the Unity 2019.4.20f1 page and click the "Install this version with **Unity Hub**." link.  
+### When installing the Unity Editor through Unity Hub, no Build Support modules are needed and they can all be unchecked.
+
+## Instructions:  
+Open uTinyRipper.exe and drag the Valheim Folder from Steam into it and export to your desired folder. uTinyRipper will create a new folder called "valheim" in the folder you chose, containing a new Unity project.  
+
+Open ILSpy.exe and set it to "C# 7.3 / VS 2017.7".  
+[[https://github.com/BlueAmulet/valheim-wiki-images/blob/main/ilspy_settings.png|alt=ilspy_settings]]  
+Select all Assemblies in the list if any, right click, and click Remove. Go to Valheim's Managed folder, and drag all the dlls starting with assembly_ into ILSpy's Assemblies list.  
+Go to "denikson-BepInExPack\_Valheim\BepInExPack\_Valheim\unstripped_corlib" and drag "mscorlib.dll" to the Assemblies list.  
+Select all assemblies starting with "assembly_", right click and click "Save Code". Save the "Solution.sln" to your "valheim\Assets\Scripts" folder. ILSpy will complain the target folder is not empty and that files will be overwritten, this is exactly what we want, so click Yes.  
+[[https://github.com/BlueAmulet/valheim-wiki-images/blob/main/ilspy_overwrite.png|alt=ilspy_overwrite]]
+
+Now in Windows Explorer, go to the "valheim\Assets\Scripts" folder, and delete the "Solution.sln" file. Type ".1.cs" into the search bar and delete each result. For each assembly_ folder, go in and delete the "Properties" folder.  
+[[https://github.com/BlueAmulet/valheim-wiki-images/blob/main/explorer_search.png|alt=explorer_search]]
+
+Open Unity Hub, click "Add", and select the "valheim" folder. Set the project's Unity Version to "2019.4.20f1", and open the project.  
+[[https://github.com/BlueAmulet/valheim-wiki-images/blob/main/unity_hub.png|alt=unity_hub]]  
+It will ask if you want to upgrade the Project, click "Confirm". Unity will take a while as it processes all the assets. If Unity says an API Update is Required, click "I Made a Backup. Go Ahead!"
+
+After all this you should have a working Unity Project for valheim.  
+There will be several errors about Shaders and render passes, this is normal, and will be addressed under "Additional steps"
+
+## Additional steps:  
+uTinyRipper does not handle shaders properly and will lead to several shader related errors, and invisible/pink objects.  
+There are some additional steps we should take to make the Unity project more usable.  
+Go to Edit -> Project Settings -> Graphics, find "Built-in Shader Settings" and set Deferred to "Built-in shader".  
+[[https://github.com/BlueAmulet/valheim-wiki-images/blob/main/unity_deferred.png|alt=unity_deferred]]  
+Go to Assets\Materials, select every material, and set the shader to "Standard" in the Inspector. This will make it so everything will be visible and textured.  
+[[https://github.com/BlueAmulet/valheim-wiki-images/blob/main/unity_materials.png|alt=unity_materials]]
