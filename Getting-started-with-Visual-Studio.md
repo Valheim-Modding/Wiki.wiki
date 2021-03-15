@@ -25,3 +25,20 @@ There's a few things you'll need to do before your barebones mod is ready for te
 The next thing you'll need to change is the value of the string constant ModName within the Plugin class. It is set by the project template to "My Mod". You'll want to change that to a user friendly name (use spaces, capitalize words appropriately, etc). The ModName string not only sets the friendly name of your mod to BepInEx, but is also convenient for using other utility mods, such as [Mod Config Enforcer](https://www.nexusmods.com/valheim/mods/460).
 
 Once those are done, you're ready to start implementing your mod! If you aren't familiar with working with Harmony or BepInEx, see the related channels on the Valheim Modding discord server.
+
+
+# **Anatomy of the Plugin class**
+
+The Plugin class provided by the project template is a barebones implementation of the BepInEx BaseUnityPlugin class, with some convenience features. The constant Version string make keeping version numbers synced in multiple places easy. The static Log field allows you access to BepInEx's built-in logging from anywhere in your code (just call Plugin.Log.LogInfo/LogWarning/LogDebug/LogError()). The Awake method calls Harmony's "get everything started" method, as well as wraps the Log assignment in preprocessor directives so that when you build a Debug version of your mod, you will get log output, while Release builds will not log.
+
+It's considered a Best Practice to create a separate class file for your Harmony patch methods, though by no means necessary.
+
+
+# **Preparing Valheim for modding**
+
+If you haven't already downloaded mods for Valheim, the quickest way to ensure Valheim is ready for you to test your mods is to download [Vortex from Nexus Mods](https://www.nexusmods.com/site/mods/1). If you don't want to use Vortex, the second easiest way to setup Valheim is to download [BepInEx Valheim mod from Thunderstore.io](https://valheim.thunderstore.io/package/denikson/BepInExPack_Valheim/). Both options will result in BepInEx being setup in your Valheim folder. Vortex will setup BepInEx for you, while the BepInEx Valheim mod requires manual setup but provides clear instructions.
+
+
+# **Deploying your mod to Valheim**
+
+When you want to test your mod, you will need to successfully build it, and then copy the generated DLL (no need for the .pdb file) into your Valheim\BepInEx\plugins folder. Theh quickest way to the output folder for your project is to right-click on the name of your project in Visual Studio, and select the option to "Open Folder in File Explorer". In the Windows Explorer window that opens up, find the "bin" folder. You will then see either "debug", "release", or both (depending entirely on whether you have built those targets yet). Go into the appropriate folder (you _are_ testing with debug so that you get log output, yes?) and then copy the DLL with your mod's name over to the plugins folder mentioned before. You can't update a mod while Valheim is running, so be sure to restart Valheim if it's running. You'll know your mod is loaded when the BepInEx console logs an entry showing your mod was loaded (it's visible shortly before a lot of other log entries are written for all the Harmony patches being processed).
