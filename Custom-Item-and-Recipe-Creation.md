@@ -15,6 +15,10 @@ But what is a `CustomItem` ?
 ## [Unity](https://unity.com)
 Valheim uses Unity Version **2019.4.20**, so let's [download that and install it](https://unity3d.com/unity/whats-new/2019.4.20).
 
+We will want to have two instances of the Unity Editor running, I know that it can be a bit annoying but it's better for how things will be setup, you'll see shortly.
+- One unity project that will be made entirely by uTinyRipper (explained below in the `Making our Item Prefab` chapter)
+- One unity project that we will be at first entirely empty, that is made like so :
+
 Launch the editor and create a new project.
 Click on `Window` -> `PackageManager` and search for `AssetBundleBrowser` and install it.
 
@@ -30,7 +34,7 @@ Copy them and put them in a fresh folder in your project called `Assemblies`
 
 Now we want to make a prefab that is setup similarly as the item prefabs that IronGate did, for that, whats best than looking directly at one of them.
 
-If you havent already used `uTinyRipper` on the game folder to get the prefabs showing up in the unity project, please do so.
+If you havent already used `uTinyRipper` on the game folder to get the prefabs showing up in the ripped game unity project, please do so.
 
 A tutorial is available [here](https://github.com/Valheim-Modding/Wiki/wiki/Valheim-Unity-Project-Guide) (You only need to follow it up to the ILSpy part which is optional for what we do here)
 
