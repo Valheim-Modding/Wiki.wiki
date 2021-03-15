@@ -18,7 +18,7 @@ Open up VS2019 (if you had it open, close it and reopen it). At the project sele
 When VS2019 is done, you'll be looking at an empty workspace with a loaded solution and new project on the right side Solution Explorer. Before you do anything else, find the Build menu at the top and select "Build Solution" (if you prefer keyboard shortcuts, F6 is the default shortcut to build the solution, which does a build of every project in the solution). This first time build tells VS2019 to restore any missing Nuget packages (which the project references for the DLLs you need to build a mod for Valheim). The build should complete successfully after the missing package is restored.
 
 
-# **Customizing for your mod
+# **Customizing for your mod**
 
 There's a few things you'll need to do before your barebones mod is ready for testing. In the Plugin.cs file is the Plugins class. This class is the entry point for BepInEx by extending the BaseUnityPlugin and decorating it with the BepInPlugin attribute. The first thing to change is the first string in the BepInPlugin attribute. The value set by the project template is "your.unique.mod.identifier". This string has to be unique among all mods being loaded by the BepInEx mod loader for Valheim. I recommend changing it to something along the lines of "yournameormoniker.yourmodname", but you have the freedom to set it to whatever you want, as long as your name won't match someone else's mod being used with yours.
 
