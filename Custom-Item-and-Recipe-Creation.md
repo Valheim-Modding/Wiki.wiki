@@ -124,9 +124,13 @@ We now want to put our AssetBundle in the BepinEx plugin so that we can later in
  - Properties of assetbundle
  - Select Embedded resource
 
-Now get a reference to the `Stream` using `GetManifestResourceStream`
+Now get a reference to the AssetBundle `Stream` using `GetManifestResourceStream`
 
 [Example shown here](https://github.com/xiaoxiao921/Lead/blob/master/Lead/Util/AssetHelper.cs#L25)
+
+#### Paths of your Assets
+
+The Asset Bundle Browser in the Unity Editor can print the exact paths of your assets that are inside your asset bundle if you are struggling figuring it manually for loading them in code.
 
 #### Language Tokens
 
