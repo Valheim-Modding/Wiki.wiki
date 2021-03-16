@@ -19,6 +19,7 @@ Please check the sidebar for available pages !
 * [Valheim Event System](https://github.com/Valheim-Modding/Wiki/wiki/Valheim-Event-System)
 * [Valheim Key Binding Strings](https://github.com/Valheim-Modding/Wiki/wiki/Key-Binding-Strings)
 * [Valheim Spawning System](https://github.com/Valheim-Modding/Wiki/wiki/Spawning)
+* [RPC System Reference Sheet](https://github.com/Valheim-Modding/Wiki/wiki/RPC-System-Reference-Sheet)
 
 ## References
 
