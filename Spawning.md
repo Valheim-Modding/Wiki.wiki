@@ -17,7 +17,8 @@ Main amongst them are:
 * The _ZoneCtrl is initialized with an IsOwner check, meaning only one client will be in control of all spawning.
 * The _ZoneCtrl prefab is defined in only one place, the ZoneZystem. All instantiations of it will have the full list of all possible spawners.
 * SpawnSystem checks each spawner it has associated for each update, for whether or not it should start spawning mobs.
-    * There is a good 43 spawners by default
+    * There is a good 44 spawners by default
+    * They are by default positioned as a grid with distance 64 between each other.
 
 * Each Zone can be identified in the ZoneSystem, as a block of 2x2 (see `ZoneSystem.GetZone(Vector3 point)`)
 
