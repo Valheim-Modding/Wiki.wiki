@@ -1,4 +1,5 @@
 # Valheim's input system has the following key bindings:
+* Attack
 * SecondAttack
 * Block
 * Use
