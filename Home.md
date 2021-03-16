@@ -8,6 +8,7 @@ Please check the sidebar for available pages !
 
 * [Unity Project Guide](https://github.com/Valheim-Modding/Wiki/wiki/Valheim-Unity-Project-Guide)
 * [BepInEx Plugin Best Practices](https://github.com/Valheim-Modding/Wiki/wiki/BepInEx-Plugin-Best-Practices)
+* [Getting Started with Visual Studio](https://github.com/Valheim-Modding/Wiki/wiki/Getting-started-with-Visual-Studio)
 
 ## Advanced Tutorials
 * [Custom Item and Recipe Creation](https://github.com/Valheim-Modding/Wiki/wiki/Custom-Item-and-Recipe-Creation)
