@@ -1,4 +1,3 @@
-# Valheim Unity Project Guide  
 ## This is NOT a guide for modding, but a guide for getting started on custom AssetCreation for modding
 
 CREDITS: [@BlueAmulet](https://github.com/BlueAmulet/) for teaching me how to do this. [@Charlotte](https://github.com/LottieVixen) for helping me as well! [@GeranisaurusRex](https://github.com/nathangeranis) for getting me to make the guide.  
@@ -9,7 +8,8 @@ uTinyRipper: https://sourceforge.net/projects/utinyripper/files/latest/download
 ILSpy Preview 3: https://github.com/icsharpcode/ILSpy/releases/latest  
 Unity Hub: https://unity3d.com/get-unity/download  
 Unity 2019.4.20f1: https://unity3d.com/unity/whats-new/2019.4.20  
-BepInExPack Valheim: https://valheim.thunderstore.io/package/denikson/BepInExPack_Valheim/
+BepInExPack Valheim: https://valheim.thunderstore.io/package/denikson/BepInExPack_Valheim/ 
+Steamworks API: https://github.com/rlabrecque/Steamworks.NET/releases (Get the .unitypackage)
 
 Download uTinyRipper\_x64.zip and ILSpy\_binaries_(version).zip. Extract both of these to their own folders.  
 Click the "Download Unity Hub" to get UnityHubSetup.exe.  
@@ -40,9 +40,23 @@ After all this you should have a working Unity Project for valheim.
 There will be several errors about Shaders and render passes, this is normal, and will be addressed under "Additional steps"
 
 ## Additional steps:  
+
+### Shaders
 uTinyRipper does not handle shaders properly and will lead to several shader related errors, and invisible/pink objects.  
 There are some additional steps we should take to make the Unity project more usable.  
 Go to Edit -> Project Settings -> Graphics, find "Built-in Shader Settings" and set Deferred to "Built-in shader".  
 [[https://github.com/BlueAmulet/valheim-wiki-images/blob/main/unity_deferred.png|alt=unity_deferred]]  
 Go to Assets\Materials, select every material, and set the shader to "Standard" in the Inspector. This will make it so everything will be visible and textured.  
 [[https://github.com/BlueAmulet/valheim-wiki-images/blob/main/unity_materials.png|alt=unity_materials]]
+
+### Preventing scripts from running outside of runtime
+
+In your Scripts folder, search for Heightmap.cs, open that and remove the [ExecuteInEditMode] annotation from the class. This prevents an infinite loop from occurring and permanently freezing the editor when you open a scene that has the behaviour enabled.
+
+### Steamworks
+With your unity project open, double click on the Steamworks.NET .unitypackage file and wait for it to load but don't import yet otherwise you will get duplicate code.
+1. Uncheck the Assets folder. This unchecks everything underneath it.
+2. Check the Assets/Plugins/x86 and Assets/Plugins/x86_64 folders.
+3. Click import
+
+[[https://github.com/nearbear/valheim-wiki-images/blob/main/steamworks-import.png|alt=import_steamworks]]
