@@ -8,12 +8,14 @@ uTinyRipper: https://sourceforge.net/projects/utinyripper/files/latest/download
 ILSpy Preview 3: https://github.com/icsharpcode/ILSpy/releases/latest  
 Unity Hub: https://unity3d.com/get-unity/download  
 Unity 2019.4.20f1: https://unity3d.com/unity/whats-new/2019.4.20  
-BepInExPack Valheim: https://valheim.thunderstore.io/package/denikson/BepInExPack_Valheim/ 
-Steamworks API: https://github.com/rlabrecque/Steamworks.NET/releases (Get the .unitypackage)
+BepInExPack Valheim: https://valheim.thunderstore.io/package/denikson/BepInExPack_Valheim/  
+Steamworks API: https://github.com/rlabrecque/Steamworks.NET/releases
 
-Download uTinyRipper\_x64.zip and ILSpy\_binaries_(version).zip. Extract both of these to their own folders.  
-Click the "Download Unity Hub" to get UnityHubSetup.exe.  
-Click on "Manual Download" to get denikson-BepInExPack_Valheim-(version).zip  
+Download **uTinyRipper\_x64.zip** and **ILSpy\_binaries_(version).zip**. Extract both of these to their own folders.  
+Click the "Download Unity Hub" to get **UnityHubSetup.exe**.  
+Click on "Manual Download" to get **denikson-BepInExPack_Valheim-(version).zip**  
+Download **Steamworks.NET\_(version).unitypackage**
+
 You should have the following files and folders:  
 [[https://github.com/BlueAmulet/valheim-wiki-images/blob/main/required_files.png|alt=required_files]]  
 Install Unity Hub first, then go to the Unity 2019.4.20f1 page and click the "Install this version with **Unity Hub**." link.  
@@ -53,10 +55,10 @@ Go to Assets\Materials, select every material, and set the shader to "Standard" 
 
 In your Scripts folder, search for Heightmap.cs, open that and remove the [ExecuteInEditMode] annotation from the class. This prevents an infinite loop from occurring and permanently freezing the editor when you open a scene that has the behaviour enabled.
 
-### Steamworks
-With your unity project open, double click on the Steamworks.NET .unitypackage file and wait for it to load but don't import yet otherwise you will get duplicate code.
-1. Uncheck the Assets folder. This unchecks everything underneath it.
-2. Check the Assets/Plugins/x86 and Assets/Plugins/x86_64 folders.
+### Steamworks  
+With your unity project open, double click on the Steamworks.NET .unitypackage file and wait for it to load but don't import yet otherwise you will get duplicate code.  
+1. Uncheck the Assets folder. This unchecks everything underneath it.  
+2. Check the Assets/Plugins/x86 and Assets/Plugins/x86_64 folders.  
 3. Click import
 
 [[https://github.com/nearbear/valheim-wiki-images/blob/main/steamworks-import.png|alt=import_steamworks]]
