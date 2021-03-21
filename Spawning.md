@@ -11,7 +11,7 @@ Main amongst them are:
 
 ## SpawnSystem
 
-* Defined as part of the _ZoneCtrl prefab. These are instantiated when locations are loaded in, but are not directly tied to locations.
+* Defined as part of the _ZoneCtrl prefab. These are instantiated when locations are loaded in, but are not directly tied to locations and can appear away from them.
 * Each _ZoneCtrl will have its own SpawnSysten, with its own SpawnData associated. Changing one, will only affect that one.
 * Each _ZoneCtrl will be placed at some point in the location, and will be despawned as players get out of range.
 * The _ZoneCtrl is initialized with an IsOwner check, meaning only one client will be in control of all spawning.
