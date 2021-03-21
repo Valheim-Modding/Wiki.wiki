@@ -2,7 +2,11 @@
 
 This article is based upon [turning a release build into debug build](https://github.com/dnSpy/dnSpy/wiki/Debugging-Unity-Games#turning-a-release-build-into-a-debug-build), and [Debugging Unity Games](https://bepinex.github.io/bepinex_docs/master/articles/advanced/debug/plugins_vs.html).
 
-Some users (like myself) have experienced extreme difficulty, attempting to get visual studio to debug BepInEx plugins, and in some cases VS2019 simply refuses to attach to a unity process. In this case, the current solution is to [switch to a different IDE, called Rider](). If someone finds a way to resolve this issue, please update this wiki and inform the community of your discovery.
+Some users (like myself) have experienced extreme difficulty attempting to get visual studio to debug BepInEx plugins, and in some cases VS2019 simply refuses to attach to a unity process:
+![Image showing Visual studio installer, showing unity tools is installed](Debugging.Plugins/VSInstaller.png)
+![Image showing visual studio's debug menu, absent the "Attach to Unity Debug" option](Debugging.Plugins/VSAttachUnity.png)
+
+In this case, the current solution is to [switch to a different(Better?) IDE, called Rider](https://www.jetbrains.com/rider/nextversion/). If someone finds a way to resolve this issue, please update this wiki and inform the community of your discovery.
 
 This issue is further complicated by instructions for running Valheim under debug mode being unclear, or user actions being imprecise to what the steps actually require. This guide attempts to address these problems and integrate debugging directly into the development workflow in order to increase developer productivity.
 
@@ -22,9 +26,12 @@ This issue is further complicated by instructions for running Valheim under debu
 * Observe in the bottom right hand corner you are running in *Development Build*:
 
 ### Compiling symbols alongside your project
-* The follow assumes your project template is based from [the project template written by Pfheonix](https://github.com/Pfhoenix/ValheimModProjectTemplate)
-* Ensure your debug configuration is set to also include debug symbols
-* Download [pdb2mdb](https://gist.github.com/jbevain/ba23149da8369e4a966f#file-pdb2mdb-exe) and place it in the root of your solution.
+
+
+* First, grab [pdb2mdb](https://gist.github.com/jbevain/ba23149da8369e4a966f#file-pdb2mdb-exe) and place it in the root of your solution.
+If you are using [this Rider template](), then the postbuild should already be setup, and you can skip the following step.
+If your project is based from another template, or you rolled your own, then bellow is meant to automate the debug and release process. If you structure your binary/build directories such that the various metadata required for upload are present and in the correct location for archiving, the build events bellow should be able to be tailored to your needs.
+
 * Add a propery group which contains the following PostBuild:
 ```
   <PropertyGroup>
@@ -38,9 +45,9 @@ This issue is further complicated by instructions for running Valheim under debu
     </PostBuildEvent>
   </PropertyGroup>
 ```
+* Go to your project debug configuration, (and click advanced for VS users) and ensure that Debug symbols are enabled and set to produce .pdb.
 * Create a breakpoint, during some event after the main menu has loaded. Attaching the process prior to the main menu loading results in error.
 * Build the project, and observe the .mdb file sitting alongside your plugin in the plugins directory.
 * Launch the game
 * Click the unity symbol at the top, and attach to valheim
 * When your breakpoint is hit, the game will freeze and you will be able to proceed with debugging your plugin.
-
