@@ -1,8 +1,7 @@
 # Introduction
-
 This article is based upon [turning a release build into debug build](https://github.com/dnSpy/dnSpy/wiki/Debugging-Unity-Games#turning-a-release-build-into-a-debug-build), and [Debugging Unity Games](https://bepinex.github.io/bepinex_docs/master/articles/advanced/debug/plugins_vs.html).
 
-## 1. Converting Valheim into a Development Build
+## Converting Valheim into a Development Build
 To be able to debug Valheim, the first step is to turn it into a Development Build. This enables IDEs to attach to it and follow code execution.
 
 * Follow the instructions required to apply [BepInEx to Valheim](https://valheim.thunderstore.io/package/denikson/BepInExPack_Valheim/).
