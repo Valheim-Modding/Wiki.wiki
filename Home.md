@@ -12,6 +12,7 @@ Please check the sidebar for available pages !
 
 ## Advanced Tutorials
 * [Custom Item and Recipe Creation](https://github.com/Valheim-Modding/Wiki/wiki/Custom-Item-and-Recipe-Creation)
+* [Custom Language / Localization](https://github.com/Valheim-Modding/Wiki/wiki/Custom-Language---Localization)
 * [Server Validated RPC Systems](https://github.com/Valheim-Modding/Wiki/wiki/Server-Validated-RPC-System)
 * [Debugging Plugins via IDE](https://github.com/Valheim-Modding/Wiki/wiki/Debugging-Plugins-via-IDE)
 
