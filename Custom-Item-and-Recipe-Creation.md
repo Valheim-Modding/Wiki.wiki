@@ -2,14 +2,14 @@
 
 ## Software Requirements
 
-	Creation Tools
-	- [Unity 2019.4.20](https://unity3d.com/unity/whats-new/2019.4.20) - Game engine that Valheim runs in
-	- Visual Studio (installable with Unity) - editor for our plugin code
-	- [uTinyRipper](https://sourceforge.net/projects/utinyripper/files/latest/download) - tool to rip assets and scripts from the release version of the game
+Creation Tools
+* [Unity 2019.4.20](https://unity3d.com/unity/whats-new/2019.4.20) - Game engine that Valheim runs in
+* Visual Studio (installable with Unity) - editor for our plugin code
+* [uTinyRipper](https://sourceforge.net/projects/utinyripper/files/latest/download) - tool to rip assets and scripts from the release version of the game
 
-	Game Mods (install these into your game as our mod has dependencies on them)
-	- [ValheimLib](https://valheim.thunderstore.io/package/ValheimModding/ValheimLib/) - Mod with convenience methods we will use
-	- [HookGenPatcher](https://valheim.thunderstore.io/package/ValheimModding/HookGenPatcher/) - Patcher that adds convenient hooks to execute our mod code at the right times, that ValheimLib relies on
+Game Mods (install these into your game as our mod has dependencies on them)
+* [ValheimLib](https://valheim.thunderstore.io/package/ValheimModding/ValheimLib/) - Mod with convenience methods we will use
+* [HookGenPatcher](https://valheim.thunderstore.io/package/ValheimModding/HookGenPatcher/) - Patcher that adds convenient hooks to execute our mod code at the right times, that ValheimLib relies on
 
 ## Summary of Steps
 
