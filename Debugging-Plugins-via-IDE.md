@@ -20,7 +20,7 @@ If you have followed all steps correctly, you should be able to observe a text a
 ![Image Valheim Development Build](https://github.com/Valheim-Modding/Wiki/blob/main/Debugging.Plugins/Development.Build.png)
 
 ## Option B: Debugging the release build
-Thanks to mono and unity-mono being open source, you can patch and compile our own mono runtime and enable actual live debugging of the game and the mod itself with dnSpy, Visual Studio or Rider. All you have to do is to download and copy the [patched mono-2.0-bdwgc.dll](https://pleaseupload) to `<valheim-install-dir>\MonoBleedingEdge\EmbedRuntime` overwriting the existing file.
+Thanks to mono and unity-mono being open source, you can patch and compile our own mono runtime and enable actual live debugging of the game and the mod itself with dnSpy, Visual Studio or Rider. All you have to do is to download and copy the [patched mono-2.0-bdwgc.dll](https://github.com/Valheim-Modding/Wiki/blob/main/Debugging.Plugins/mono-2.0-bdwgc.dll) to `<valheim-install-dir>\MonoBleedingEdge\EmbedRuntime` overwriting the existing file.
 
 ## Compiling symbols
 The second step is to compile Symbols for your plugins. This allows IDEs to recognize your code when the Development Build executes it.
@@ -53,7 +53,7 @@ The second step is to compile Symbols for your plugins. This allows IDEs to reco
   * (VS2019) Click Debug > Attach Unity Debugger and select the only process available.
   * (Rider) Click the Unity symbol at the top: ![Rider's "attach to Unity process button"](https://github.com/paddywaan/Wiki/blob/main/Debugging.Plugins/Rider.AttachToUnityProcess.png), and attach to Valheim:![](https://github.com/Valheim-Modding/Wiki/blob/main/Debugging.Plugins/Rider.AttachDebug.png)
 * When your breakpoint is hit, the game will freeze and you will be able to proceed with debugging your plugin.
-* If you opted for the release build debugging,  you will not see any process listed there. The patched mono dll does not open the same port as Unity Dev builds and does not "advertise" itself, you have to click on `Input IP`. It should fill in your local IP automatically. you just have to change the port to `55555`and the debugger should connect.
+* If you opted for the release build debugging,  you will not see any process listed there. The patched mono dll does not open the same port as Unity Dev builds and does not "advertise" itself, so you have to click on `Input IP`. It should fill in your local IP automatically. you just have to change the port to `55555`and the debugger should connect.
 
 ## Known Issues
 ### VS2019 "Attach Unity Debugger" button not appearing
