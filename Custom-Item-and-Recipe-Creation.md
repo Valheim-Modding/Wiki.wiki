@@ -90,12 +90,21 @@ Description Token, same thing for the name, mine is `$custom_item_lead_descripti
 
 `Damages` my item was dealing no damage and had no scaling per level so everything was set to 0.
 
-`Attack Status Effect`, Status Effect can be used for items, the chitin spear has the Harpooned Status Effect for, well, harpooning stuff. I wanted the same for my item, but now you are wondering, how am I gonna reference game assets in my Unity Project.
+`Attack Status Effect`, Status Effect can be used for items, the chitin spear has the Harpooned Status Effect for, well, harpooning stuff.
+
+## Bringing Over Item
+
+Bring the item prefab you've created in the ripped project over into the new project, with ALL linked assets (mesh, texture, sound, material, etc). This will be the project from which we make the Asset Bundle to package with our plugin. When you bring it over, if your script references break, re-apply them and ensure your fields are populated with the desired data.
+
+Before we actually create our bundle, though, you might be wondering - how am I gonna reference game assets in my Unity Project?
 If I were to copy paste those, I'd need to fix shaders, and now I'd also have to be worried about copyright infringement, bad.
 
 The solution is easy though, thanks to [ValheimLib](https://github.com/Valheim-Modding/ValheimLib) that introduces a mock system.
 
 ## Mock System
+
+The mock system allows us to reference a placeholder version of an asset from the vanilla game, using a modified version of the name. That way, we don't package any game assets into our own plugins. Instead, the mock system will replace the placeholder with the version from the game at runtime.
+
 We'll start by creating a folder that will hold all our mocks, let's call it `Mock`, we now want to drag and drop the existing asset from the ripped game project to our custom item project. Let's do that for the Harpooned Status Effect, you should end up with the Harpooned ScriptableObject asset like this :
  
 ![Copied Asset](https://i.imgur.com/sS7rsTP.png)
@@ -143,7 +152,7 @@ We now want to put our AssetBundle in the BepinEx plugin so that we can later in
 
 ## C# BepinEx Plugin Code
 
-Now we will move on to actually creating our plugin code. Our goal will be to actually create the new plugin, bundle our new asset with it, and create a DLL file that we can drop into our BepInEx/plugins folder to see it in-game. The first step will be creating a new solution in Visual Studio and ensuring it has libraries from the game, as well as other mods our mod depends on (ValheimLib and MonoMod hooks). The easiest way to get started is to grab [this Lead project](https://github.com/xiaoxiao921/Lead) which already includes all of the required DLL's as references in the project. Otherwise, you can make a new project of type C# class library and manually add dependencies. [This guide includes detailed information on getting started](https://github.com/Valheim-Modding/Wiki/wiki/Getting-started-with-Visual-Studio). You will also need to establish basic entry points for BepInEx code to begin executing, which is outside 
+Now we will move on to actually creating our plugin code. Our goal will be to create the new C# class library project, bundle our new asset with it, and create a DLL file that we can drop into our BepInEx/plugins folder to see it in-game. The first step will be creating a new solution in Visual Studio and ensuring it has libraries from the game, as well as other mods our mod depends on (ValheimLib and MonoMod hooks). The easiest way to get started is to grab [this Lead project](https://github.com/xiaoxiao921/Lead) which already includes all of the required DLL's as references in the project. Otherwise, you can make a new project of type C# class library and manually add dependencies. [This guide includes detailed information on getting started](https://github.com/Valheim-Modding/Wiki/wiki/Getting-started-with-Visual-Studio). You will also need to establish basic entry points for BepInEx code to begin executing, which is outside 
 
 Once you have your Visual Studio project open, be sure you have DLL references for ValheimLib and MonoMod (ValheimLib.dll and MMHOOK_*.dll) [similar to the example repository](https://github.com/Valheim-Modding/ExampleMod/tree/master/libs) as well as all of the UnityEngine modules that Valheim relies on. If you need any of these DLL's:
 * Grab them from the [repository](https://github.com/xiaoxiao921/Lead/tree/master/libs)
