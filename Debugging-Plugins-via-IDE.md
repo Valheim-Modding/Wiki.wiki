@@ -1,7 +1,7 @@
 # Introduction
-This article is based upon [turning a release build into debug build](https://github.com/dnSpy/dnSpy/wiki/Debugging-Unity-Games#turning-a-release-build-into-a-debug-build), and [Debugging Unity Games](https://bepinex.github.io/bepinex_docs/master/articles/advanced/debug/plugins_vs.html).
+This article is based upon [Debugging-Unity-Games](https://github.com/dnSpy/dnSpy/wiki/Debugging-Unity-Games), and [Debugging Unity Games](https://bepinex.github.io/bepinex_docs/master/articles/advanced/debug/plugins_vs.html). As described in the dnSpy article, you have two options for debugging a mono/unity game.
 
-## Converting Valheim into a Development Build
+## Option A: Converting Valheim into a Development Build
 To be able to debug Valheim, the first step is to turn it into a Development Build. This enables IDEs to attach to it and follow code execution.
 
 * Follow the instructions required to apply [BepInEx to Valheim](https://valheim.thunderstore.io/package/denikson/BepInExPack_Valheim/).
@@ -18,6 +18,9 @@ To be able to debug Valheim, the first step is to turn it into a Development Bui
 If you have followed all steps correctly, you should be able to observe a text at the bottom right hand corner of the screen that reads **Development Build**:
 
 ![Image Valheim Development Build](https://github.com/Valheim-Modding/Wiki/blob/main/Debugging.Plugins/Development.Build.png)
+
+## Option B: Debugging the release build
+Thanks to mono and unity-mono being open source, you can patch and compile our own mono runtime and enable actual live debugging of the game and the mod itself with dnSpy, Visual Studio or Rider. All you have to do is to download and copy the [patched mono-2.0-bdwgc.dll](https://pleaseupload) to `<valheim-install-dir>\MonoBleedingEdge\EmbedRuntime` overwriting the existing file.
 
 ## Compiling symbols
 The second step is to compile Symbols for your plugins. This allows IDEs to recognize your code when the Development Build executes it.
@@ -47,9 +50,10 @@ The second step is to compile Symbols for your plugins. This allows IDEs to reco
 * Create a breakpoint during some event after the main menu has loaded.
 * Launch the game
 * Attach the process after Main Menu finish loading, since doing it before may de-attach the process.
-  * (VS2019) Click Debug > Attach Unity Debugger and select the only process availeable.
+  * (VS2019) Click Debug > Attach Unity Debugger and select the only process available.
   * (Rider) Click the Unity symbol at the top: ![Rider's "attach to Unity process button"](https://github.com/paddywaan/Wiki/blob/main/Debugging.Plugins/Rider.AttachToUnityProcess.png), and attach to Valheim:![](https://github.com/Valheim-Modding/Wiki/blob/main/Debugging.Plugins/Rider.AttachDebug.png)
 * When your breakpoint is hit, the game will freeze and you will be able to proceed with debugging your plugin.
+* If you opted for the release build debugging,  you will not see any process listed there. The patched mono dll does not open the same port as Unity Dev builds and does not "advertise" itself, you have to click on `Input IP`. It should fill in your local IP automatically. you just have to change the port to `55555`and the debugger should connect.
 
 ## Known Issues
 ### VS2019 "Attach Unity Debugger" button not appearing
