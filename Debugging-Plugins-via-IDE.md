@@ -46,14 +46,22 @@ The second step is to compile Symbols for your plugins. This allows IDEs to reco
 * Build the project, and observe the `.mdb` file sitting alongside your plugin in the plugins directory.
   * If you didn't automate this step, drop `YourPlugin.dll` on top of `pdb2mdb.exe` while `YourPlugin.pbd` is in the same folder as `YourPlugin.dll`. This will create a file called `YourPlugin.mdb`.
 
-## Testing
+## Testing with Option A
 * Create a breakpoint during some event after the main menu has loaded.
 * Launch the game
 * Attach the process after Main Menu finish loading, since doing it before may de-attach the process.
   * (VS2019) Click Debug > Attach Unity Debugger and select the only process available.
   * (Rider) Click the Unity symbol at the top: ![Rider's "attach to Unity process button"](https://github.com/paddywaan/Wiki/blob/main/Debugging.Plugins/Rider.AttachToUnityProcess.png), and attach to Valheim:![](https://github.com/Valheim-Modding/Wiki/blob/main/Debugging.Plugins/Rider.AttachDebug.png)
 * When your breakpoint is hit, the game will freeze and you will be able to proceed with debugging your plugin.
-* If you opted for the release build debugging,  you will not see any process listed there. The patched mono dll does not open the same port as Unity Dev builds and does not "advertise" itself, so you have to click on `Input IP`. It should fill in your local IP automatically. you just have to change the port to `55555`and the debugger should connect.
+
+## Testing with Option B
+If you opted for release build debugging, you will not see any process listed there. The patched mono dll does not open it's port publicly as Developer Builds do. You have to:
+* Create a breakpoint during some event after the main menu has loaded.
+* Launch the game
+* Click on `Input IP` (it should fill in your local IP automatically)
+* Change the port to `55555` and accept.
+* Select the process that just appeared and accept. It should be named something like "Custom Player".
+* When your breakpoint is hit, the game will freeze and you will be able to proceed with debugging your plugin.
 
 ## Known Issues
 ### VS2019 "Attach Unity Debugger" button not appearing
