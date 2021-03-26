@@ -64,7 +64,7 @@ If you opted for release build debugging, you will not see any process listed th
 * When your breakpoint is hit, the game will freeze and you will be able to proceed with debugging your plugin.
 
 ## Known Issues
-### VS2019 "Attach Unity Debugger" button not appearing
+* ### VS2019 "Attach Unity Debugger" button not appearing
 
 Some users have experienced extreme difficulty attempting to get visual studio to debug BepInEx plugins, and in some cases VS2019 simply refuses to attach to a unity process. Supposedly you just have to download "Visual Studio Tools for Unity", as shown here:
 
@@ -76,10 +76,10 @@ But "Attach Unity Debugger" button won't appear in Debug menu:
 
 The current solution is to switch to a different IDE, called [Rider](https://www.jetbrains.com/rider/nextversion/), which include it's own tools for debugging with Unity. If someone finds a way to resolve this issue, please update this wiki and inform the community of your discovery.
 
-### Failed to load Mono
+* ### Failed to load Mono
 
 Some users will experience this error when trying to convert Valheim into a Development Build.
 The current solution is to copy `<unity-install-dir>\Editor\Data\PlaybackEngines\windowsstandalonesupport\Variations\win64_development_mono\MonoBleedingEdge` and paste it into `<valheim-install-dir>`, overwriting everything.
 
-### Breakpoints are not being hit
+* ### Breakpoints are not being hit
 This may be caused by attaching the process too early. Try to attach it after Main Menu finish loading.
