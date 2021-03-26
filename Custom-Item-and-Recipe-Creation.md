@@ -1,6 +1,31 @@
 # Custom Item Creation
 
-To add an item to the game, a mod maker will have to call the 
+## Software Requirements
+
+	Creation Tools
+	- [Unity 2019.4.20](https://unity3d.com/unity/whats-new/2019.4.20) - Game engine that Valheim runs in
+	- Visual Studio (installable with Unity) - editor for our plugin code
+	- [uTinyRipper](https://sourceforge.net/projects/utinyripper/files/latest/download) - tool to rip assets and scripts from the release version of the game
+
+	Game Mods (install these into your game as our mod has dependencies on them)
+	- [ValheimLib](https://valheim.thunderstore.io/package/ValheimModding/ValheimLib/) - Mod with convenience methods we will use
+	- [HookGenPatcher](https://valheim.thunderstore.io/package/ValheimModding/HookGenPatcher/) - Patcher that adds convenient hooks to execute our mod code at the right times, that ValheimLib relies on
+
+## Summary of Steps
+
+To add an item to the game, a mod maker will have to:
+* Create an item asset in Unity
+* Connect the required Valheim game scripts to the asset so that the game can interact with it
+* Build the item into an Asset Bundle for importation into the Visual Studio project where they build the mod
+* Retrieve the asset from the bundle in the mod code
+* And add that item (and relevant recipes to make it) to the game's object database when it launches
+
+Throughout the code, we will reference code snippets from an example project. That project has a clear example of how to add a new, craftable item to the game with custom assets. You can get that project in its entirety [here](https://github.com/xiaoxiao921/Lead). You can download that repository and open the Lead.sln file in Visual Studio in order to see the way our mod will be structured.
+
+## Useful Info About Valheim Items
+
+To add the item into the game, we are going to be relying on convenience methods provided by ValheimLib (a library that our mod will depend on). You will do the actual addition to the game database like so:
+
 [ObjectDBHelper.Add(CustomItem item)](https://github.com/Valheim-Modding/ValheimLib/blob/master/ValheimLib/ODB/ObjectDBHelper.cs#L33) method.
 But what is a `CustomItem` ?
 
@@ -16,7 +41,7 @@ But what is a `CustomItem` ?
 Valheim uses Unity Version **2019.4.20**, so let's [download that and install it](https://unity3d.com/unity/whats-new/2019.4.20).
 
 We will want to have two instances of the Unity Editor running, I know that it can be a bit annoying but it's better for how things will be setup, you'll see shortly.
-- One unity project that will be made entirely by uTinyRipper (explained below in the `Making our Item Prefab` chapter)
+- One unity project that will be made entirely by [uTinyRipper](https://sourceforge.net/projects/utinyripper/files/latest/download) (explained below in the `Making our Item Prefab` chapter)
 - One unity project that we will be at first entirely empty, that is made like so :
 
 Launch the editor and create a new project.
@@ -43,7 +68,7 @@ Should get something like this after opening it
 
 ![Assemblies Folder](https://i.imgur.com/taWzwlK.png)
 
-As you can see, the root GameObject have multiple components.
+As you can see, the root GameObject has multiple components.
 - A rigidbody, for collision handling
 - ZNetView for making the prefab network compatible
 - ZSyncTransform, same as above
@@ -68,16 +93,18 @@ Description Token, same thing for the name, mine is `$custom_item_lead_descripti
 `Attack Status Effect`, Status Effect can be used for items, the chitin spear has the Harpooned Status Effect for, well, harpooning stuff. I wanted the same for my item, but now you are wondering, how am I gonna reference game assets in my Unity Project.
 If I were to copy paste those, I'd need to fix shaders, and now I'd also have to be worried about copyright infringement, bad.
 
-The solution is easy though, thanks to [ValheimLib](https://github.com/Valheim-Modding/ValheimLib)  that introduces a mock system.
+The solution is easy though, thanks to [ValheimLib](https://github.com/Valheim-Modding/ValheimLib) that introduces a mock system.
 
 ## Mock System
 We'll start by creating a folder that will hold all our mocks, let's call it `Mock`, we now want to drag and drop the existing asset from the ripped game project to our custom item project. Let's do that for the Harpooned Status Effect, you should end up with the Harpooned ScriptableObject asset like this :
  
 ![Copied Asset](https://i.imgur.com/sS7rsTP.png)
 
-Now we want to fix the script reference like so
+Now we want to fix the script references like so
 
 ![Fix the Script Ref](https://i.imgur.com/IFUpPuN.png)
+
+Be sure to **fix the script references for all items that you've brought into the new project** including ItemDrop, etc.
 
 We also want to prefix the asset name with `VLmock_` so we now we end up with an asset called `VLmock_Harpooned`
 
@@ -116,6 +143,17 @@ We now want to put our AssetBundle in the BepinEx plugin so that we can later in
 
 ## C# BepinEx Plugin Code
 
+Now we will move on to actually creating our plugin code. Our goal will be to actually create the new plugin, bundle our new asset with it, and create a DLL file that we can drop into our BepInEx/plugins folder to see it in-game. The first step will be creating a new solution in Visual Studio and ensuring it has libraries from the game, as well as other mods our mod depends on (ValheimLib and MonoMod hooks). The easiest way to get started is to grab [this Lead project](https://github.com/xiaoxiao921/Lead) which already includes all of the required DLL's as references in the project. Otherwise, you can make a new project of type C# class library and manually add dependencies. [This guide includes detailed information on getting started](https://github.com/Valheim-Modding/Wiki/wiki/Getting-started-with-Visual-Studio). You will also need to establish basic entry points for BepInEx code to begin executing, which is outside 
+
+Once you have your Visual Studio project open, be sure you have DLL references for ValheimLib and MonoMod (ValheimLib.dll and MMHOOK_*.dll) [similar to the example repository](https://github.com/Valheim-Modding/ExampleMod/tree/master/libs) as well as all of the UnityEngine modules that Valheim relies on. If you need any of these DLL's:
+* Grab them from the [repository](https://github.com/xiaoxiao921/Lead/tree/master/libs)
+* In Visual Studio, right-click your Project in the Solution Explorer window
+* Click Add Reference
+* Browse to where you downloaded the DLL
+* Add it to the project and hit OK
+
+Now that we have a plugin project, we can actually bring in the Asset Bundle we created.
+
 #### Importing the assetbundle into the Visual Studio Project :
  - Right click the project name in the solution explorer 
  - Add 
@@ -124,7 +162,7 @@ We now want to put our AssetBundle in the BepinEx plugin so that we can later in
  - Properties of assetbundle
  - Select Embedded resource
 
-Now get a reference to the AssetBundle `Stream` using `GetManifestResourceStream`
+Now get a reference to the AssetBundle `Stream` using `GetManifestResourceStream` in your code
 
 [Example shown here](https://github.com/xiaoxiao921/Lead/blob/master/Lead/Util/AssetHelper.cs#L25)
 
