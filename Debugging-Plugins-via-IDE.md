@@ -74,7 +74,7 @@ But "Attach Unity Debugger" button won't appear in Debug menu:
 
 ![Image showing visual studio's debug menu, absent the "Attach to Unity Debug" option](https://github.com/Valheim-Modding/Wiki/blob/main/Debugging.Plugins/VSAttachUnity.png)
 
-The current solution is to switch to a different IDE, called [Rider](https://www.jetbrains.com/rider/nextversion/), which include it's own tools for debugging with Unity. If someone finds a way to resolve this issue, please update this wiki and inform the community of your discovery.
+The current solution is to switch to a different IDE, called [Rider](https://www.jetbrains.com/rider/nextversion/), which include it's own tools for debugging with Unity. An user has also found that performing a complete reinstall of VS2019 could also solve the problem. If someone finds another way to resolve this issue, please update the wiki with your findings.
 
 * ### Failed to load Mono
 
