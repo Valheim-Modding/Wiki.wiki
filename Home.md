@@ -4,7 +4,7 @@ This wiki contains information and other resources to aid with modding Valheim.
 
 Please check the sidebar for available pages !
 
-## NOTICE: Please upvote [this issue](https://valheimbugs.featureupvote.com/suggestions/174790/move-assets-inside-of-resources-directory-to-faciliate-resourcesload) to help facilitate asset implementation within the modding community!
+## NOTICE: Please upvote [this issue]() to help facilitate asset implementation within the modding community!
 
 
 ## Getting Started
