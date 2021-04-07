@@ -81,7 +81,7 @@ The current solution is to switch to a different IDE, called [Rider](https://www
 
   * **Solution 1.** If you were trying to convert Valheim into a Development Build try to copy `<unity-install-dir>\Editor\Data\PlaybackEngines\windowsstandalonesupport\Variations\win64_development_mono\MonoBleedingEdge` and paste it into `<valheim-install-dir>`, overwriting everything.
 
-  * **Solution 2.** Uninstall **Unity Hub** and/or **Unity 2019.4.20**. Install a fresh copy of Valheim or revert back to your backup. Reinstall [Unity Hub](https://unity3d.com/get-unity/download). Follow the steps of [Option A](https://github.com/Valheim-Modding/Wiki/wiki/Debugging-Plugins-via-IDE#option-a-converting-valheim-into-a-development-build) but remember to install **Unity 2019.4.20** through **Unity Hub**.
+  * **Solution 2.** Uninstall **Unity Hub** and/or **Unity 2019.4.20**. Install a fresh copy of Valheim or revert back to your backup. Reinstall [Unity Hub](https://unity3d.com/get-unity/download). Follow the steps of [Option A](https://github.com/Valheim-Modding/Wiki/wiki/Debugging-Plugins-via-IDE#option-a-converting-valheim-into-a-development-build). Remember to install **Unity 2019.4.20** through **Unity Hub**.
 
 * ### Breakpoints are not being hit
 This may be caused by attaching the process too early. Try to attach it after Main Menu finish loading.
