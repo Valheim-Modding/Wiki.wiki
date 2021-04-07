@@ -8,6 +8,7 @@ To be able to debug Valheim, the first step is to turn it into a Development Bui
 * Download [Unity 2019.4.20](https://unity3d.com/get-unity/download/archive) from the unity archive and install it.
 * Make a backup of your game. (or trust steam "Verify Integrity" option)
 * Navigate to `<unity-install-dir>\Editor\Data\PlaybackEngines\windowsstandalonesupport\Variations\win64_development_mono\Data`
+  * When navigating to `<unity-install-dir>\Editor\Data\PlaybackEngines\windowsstandalonesupport\Variations\win64_development_mono\Data` ensure that your `<unity-install-dir>` contains the correct version number (e.g. `C:\Program Files\Unity\Hub\Editor\2019.4.20f1\`).
 * Copy both `Managed` and `Resources` directories, placing them into `<valheim-install-dir>\valheim_Data` and overwriting 32 files.
 * Copy `WindowsPlayer.exe` and paste it into `<valheim-install-dir>`, renaming it as `valheim.exe` and overwriting the original.
 * Copy `UnityPlayer.dll` and paste it into `<valheim-install-dir>`, overwriting the original.
@@ -80,6 +81,8 @@ The current solution is to switch to a different IDE, called [Rider](https://www
 
 Some users will experience this error when trying to convert Valheim into a Development Build.
 The current solution is to copy `<unity-install-dir>\Editor\Data\PlaybackEngines\windowsstandalonesupport\Variations\win64_development_mono\MonoBleedingEdge` and paste it into `<valheim-install-dir>`, overwriting everything.
+
+If you continue to see this error when launching the game you will need to uninstall Unity Hub and Unity 2019.4.20, as well as revert your Valheim directory back to the backup you made earlier. After uninstalling, reverting and rebooting your machine you will need to first install [Unity Hub](https://unity3d.com/get-unity/download). Once Unity Hub has been installed, you can continue with the [Option A](https://github.com/Valheim-Modding/Wiki/wiki/Debugging-Plugins-via-IDE#option-a-converting-valheim-into-a-development-build) setup.
 
 * ### Breakpoints are not being hit
 This may be caused by attaching the process too early. Try to attach it after Main Menu finish loading.
