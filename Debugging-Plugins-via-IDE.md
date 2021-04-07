@@ -79,10 +79,9 @@ The current solution is to switch to a different IDE, called [Rider](https://www
 
 * ### Failed to load Mono
 
-Some users will experience this error when trying to convert Valheim into a Development Build.
-The current solution is to copy `<unity-install-dir>\Editor\Data\PlaybackEngines\windowsstandalonesupport\Variations\win64_development_mono\MonoBleedingEdge` and paste it into `<valheim-install-dir>`, overwriting everything.
+  * **Solution 1.** If you were trying to convert Valheim into a Development Build try to copy `<unity-install-dir>\Editor\Data\PlaybackEngines\windowsstandalonesupport\Variations\win64_development_mono\MonoBleedingEdge` and paste it into `<valheim-install-dir>`, overwriting everything.
 
-If you continue to see this error when launching the game you will need to uninstall Unity Hub and Unity 2019.4.20, as well as revert your Valheim directory back to the backup you made earlier. After uninstalling, reverting and rebooting your machine you will need to first install [Unity Hub](https://unity3d.com/get-unity/download). Once Unity Hub has been installed, you can continue with the [Option A](https://github.com/Valheim-Modding/Wiki/wiki/Debugging-Plugins-via-IDE#option-a-converting-valheim-into-a-development-build) setup.
+  * **Solution 2.** Uninstall **Unity Hub** and/or **Unity 2019.4.20**. Install a fresh copy of Valheim or revert back to your backup. Reinstall [Unity Hub](https://unity3d.com/get-unity/download). Follow the steps of [Option A](https://github.com/Valheim-Modding/Wiki/wiki/Debugging-Plugins-via-IDE#option-a-converting-valheim-into-a-development-build) but remember to install **Unity 2019.4.20** through **Unity Hub**.
 
 * ### Breakpoints are not being hit
 This may be caused by attaching the process too early. Try to attach it after Main Menu finish loading.
