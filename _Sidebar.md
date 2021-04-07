@@ -14,9 +14,9 @@
 * [Keybinding Strings](https://github.com/Valheim-Modding/Wiki/wiki/Key-Binding-Strings)
 * [Item Variants](https://github.com/Valheim-Modding/Wiki/wiki/Item-Variants)
 
-### RCP
+### RPC
 * [RPC Introduction and Example](https://github.com/Valheim-Modding/Wiki/wiki/Server-Validated-RPC-System)
-* [RCP System Reference Sheet](https://github.com/Valheim-Modding/Wiki/wiki/RPC-System-Reference-Sheet)
+* [RPC System Reference Sheet](https://github.com/Valheim-Modding/Wiki/wiki/RPC-System-Reference-Sheet)
 
 ### References
 * [ObjectDB Table](https://github.com/Valheim-Modding/Wiki/wiki/ObjectDB-Table)
