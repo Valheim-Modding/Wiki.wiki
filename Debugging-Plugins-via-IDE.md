@@ -47,6 +47,16 @@ The second step is to compile Symbols for your plugins. This allows IDEs to reco
 * Build the project, and observe the `.mdb` file sitting alongside your plugin in the plugins directory.
   * If you didn't automate this step, drop `YourPlugin.dll` on top of `pdb2mdb.exe` while `YourPlugin.pbd` is in the same folder as `YourPlugin.dll`. This will create a file called `YourPlugin.mdb`.
 
+## Extra Step Required for Debugging with Rider
+Rider isn't able to resolve types declared in `UnityEngine.CoreModule.dll` (which includes MonoBehaviour, so this is a big problem) without some help.  
+This is due to the way that BepInEx is modifying this dll and then loading the modified version instead.  
+The fix is to have BepInEx dump the modified version to disk as another dll, so that Rider can find it when debugging:
+1. In `BepInEx\config\BepInEx.cfg` you need to set `DumpAssemblies = true` and `LoadDumpedAssemblies = true`. 
+2. Run the game like normal, then quit again once you reach the main menu.
+3. **Only do this if it doesn't already work after step 2**: replace your reference to `UnityEngine.CoreModule.dll` with the one now found in `BepInEx\DumpedAssemblies`.
+
+MonoBehaviour derived types should now resolve correctly in the debugger.
+
 ## Testing with Option A
 * Create a breakpoint during some event after the main menu has loaded.
 * Launch the game
