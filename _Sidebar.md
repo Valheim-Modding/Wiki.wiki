@@ -17,7 +17,7 @@
 ### RPC
 * [RPC Introduction and Example](https://github.com/Valheim-Modding/Wiki/wiki/Server-Validated-RPC-System)
 * [RPC System Reference Sheet](https://github.com/Valheim-Modding/Wiki/wiki/RPC-System-Reference-Sheet)
-* [RPC Version Handshake](https://github.com/Valheim-Modding/Wiki/wiki/Version-Handshaking-(without-messing-with-Game's-version))
+* [RPC Version Handshaking](https://github.com/Valheim-Modding/Wiki/wiki/Version-Handshaking-(without-messing-with-Game's-version))
 
 ### References
 * [ObjectDB Table](https://github.com/Valheim-Modding/Wiki/wiki/ObjectDB-Table)
