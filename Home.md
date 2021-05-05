@@ -29,3 +29,4 @@ https://discord.gg/gRRyCrxc
 
 * [ObjectDB Table](https://github.com/Valheim-Modding/Wiki/wiki/ObjectDB-Table)
 * [ZDO Hashes](https://github.com/Valheim-Modding/Wiki/wiki/ZDO-Hashes)
+* [Reference lists extracted from the game](https://valheim-modding.github.io/Jotunn/data/intro.html)
