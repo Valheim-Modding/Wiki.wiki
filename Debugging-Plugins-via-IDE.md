@@ -12,7 +12,7 @@ proceed to: [Step 2](https://github.com/Valheim-Modding/Wiki/wiki/Debugging-Plug
 To be able to debug Valheim, the first step is to turn it into a Development Build. This enables IDEs to attach to it and follow code execution.
 
 * Follow the instructions required to apply [BepInEx to Valheim](https://valheim.thunderstore.io/package/denikson/BepInExPack_Valheim/).
-* Download [Unity 2019.4.20](https://unity3d.com/get-unity/download/archive) from the unity archive and install it.
+* Download [Unity 2019.4.24](https://unity3d.com/get-unity/download/archive) from the unity archive and install it.
 * Make a backup of your game. (or trust steam "Verify Integrity" option)
 * Navigate to `<unity-install-dir>\Editor\Data\PlaybackEngines\windowsstandalonesupport\Variations\win64_development_mono\Data`
   * When navigating to `<unity-install-dir>\Editor\Data\PlaybackEngines\windowsstandalonesupport\Variations\win64_development_mono\Data` ensure that your `<unity-install-dir>` contains the correct version number (e.g. `C:\Program Files\Unity\Hub\Editor\2019.4.20f1\`).
@@ -99,7 +99,7 @@ But "Attach Unity Debugger" button won't appear in Debug menu:
 
   * **Solution 1.** If you were trying to convert Valheim into a Development Build try to copy `<unity-install-dir>\Editor\Data\PlaybackEngines\windowsstandalonesupport\Variations\win64_development_mono\MonoBleedingEdge` and paste it into `<valheim-install-dir>`, overwriting everything.
 
-  * **Solution 2.** Uninstall **Unity Hub** and/or **Unity 2019.4.20**. Install a fresh copy of Valheim or revert back to your backup. Reinstall [Unity Hub](https://unity3d.com/get-unity/download). Follow the steps of [Option A](https://github.com/Valheim-Modding/Wiki/wiki/Debugging-Plugins-via-IDE#option-a-converting-valheim-into-a-development-build). Remember to install **Unity 2019.4.20** through **Unity Hub**.
+  * **Solution 2.** Uninstall **Unity Hub** and/or **Unity 2019.4.24**. Install a fresh copy of Valheim or revert back to your backup. Reinstall [Unity Hub](https://unity3d.com/get-unity/download). Follow the steps of [Option A](https://github.com/Valheim-Modding/Wiki/wiki/Debugging-Plugins-via-IDE#option-a-converting-valheim-into-a-development-build). Remember to install **Unity 2019.4.24** through **Unity Hub**.
 
 * ### Breakpoints are not being hit
 This may be caused by attaching the process too early. Try to attach it after Main Menu finish loading.
