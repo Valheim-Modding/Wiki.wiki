@@ -20,6 +20,7 @@
 * [RPC Version Handshaking](https://github.com/Valheim-Modding/Wiki/wiki/Version-Handshaking-(without-messing-with-Game's-version))
 
 ### References
+* [Game Table Dumps (external)](https://valheim-modding.github.io/Jotunn/data/intro.html)
 * [ObjectDB Table](https://github.com/Valheim-Modding/Wiki/wiki/ObjectDB-Table)
 * [ZDO Hashes](https://github.com/Valheim-Modding/Wiki/wiki/ZDO-Hashes)
 * [Version History](https://github.com/Valheim-Modding/Wiki/wiki/Version-History)
