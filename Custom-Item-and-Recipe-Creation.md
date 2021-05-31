@@ -3,7 +3,7 @@
 ## Software Requirements
 
 Creation Tools
-* [Unity 2019.4.20](https://unity3d.com/unity/whats-new/2019.4.20) - Game engine that Valheim runs in
+* [Unity 2019.4.24](https://unity3d.com/unity/whats-new/2019.4.20) - Game engine that Valheim runs in
 * Visual Studio (installable with Unity) - editor for our plugin code
 * [uTinyRipper](https://sourceforge.net/projects/utinyripper/files/latest/download) - tool to rip assets and scripts from the release version of the game
 
