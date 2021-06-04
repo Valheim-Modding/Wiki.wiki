@@ -3,7 +3,7 @@
 ## Software Requirements
 
 Creation Tools
-* [Unity 2019.4.24](https://unity3d.com/unity/whats-new/2019.4.20) - Game engine that Valheim runs in
+* [Unity 2019.4.24](https://unity3d.com/unity/whats-new/2019.4.24) - Game engine that Valheim runs in
 * Visual Studio (installable with Unity) - editor for our plugin code
 * [uTinyRipper](https://sourceforge.net/projects/utinyripper/files/latest/download) - tool to rip assets and scripts from the release version of the game
 
@@ -38,7 +38,7 @@ But what is a `CustomItem` ?
   `ItemDrop` is a class from the game code, they basically hold all the needed information for the game to define an item, its name, its functionalities, the text that will show up when hovering it, and so on.
 
 ## [Unity](https://unity.com)
-Valheim uses Unity Version **2019.4.20**, so let's [download that and install it](https://unity3d.com/unity/whats-new/2019.4.20).
+Valheim uses Unity Version **2019.4.24**, so let's [download that and install it](https://unity3d.com/unity/whats-new/2019.4.24).
 
 We will want to have two instances of the Unity Editor running, I know that it can be a bit annoying but it's better for how things will be setup, you'll see shortly.
 - One unity project that will be made entirely by [uTinyRipper](https://sourceforge.net/projects/utinyripper/files/latest/download) (explained below in the `Making our Item Prefab` chapter)
