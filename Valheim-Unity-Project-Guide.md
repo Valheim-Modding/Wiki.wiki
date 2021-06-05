@@ -7,7 +7,7 @@ Valheim Modding Discord: https://discord.gg/z6urRQ9XBY
 uTinyRipper: https://sourceforge.net/projects/utinyripper/files/latest/download  
 ILSpy Preview 3: https://github.com/icsharpcode/ILSpy/releases/latest  
 Unity Hub: https://unity3d.com/get-unity/download  
-Unity 2019.4.20f1: https://unity3d.com/unity/whats-new/2019.4.20  
+Unity 2019.4.24f1: https://unity3d.com/unity/whats-new/2019.4.24  
 BepInExPack Valheim: https://valheim.thunderstore.io/package/denikson/BepInExPack_Valheim/  
 Steamworks API: https://github.com/rlabrecque/Steamworks.NET/releases
 
@@ -18,7 +18,7 @@ Download **Steamworks.NET\_(version).unitypackage**
 
 You should have the following files and folders:  
 [[https://github.com/BlueAmulet/valheim-wiki-images/blob/main/required_files.png|alt=required_files]]  
-Install Unity Hub first, then go to the Unity 2019.4.20f1 page and click the "Install this version with **Unity Hub**." link.  
+Install Unity Hub first, then go to the Unity 2019.4.24f1 page and click the "Install this version with **Unity Hub**." link.  
 ### When installing the Unity Editor through Unity Hub, no Build Support modules are needed and they can all be unchecked.
 
 ## Instructions:  
@@ -34,7 +34,7 @@ Select all assemblies starting with "assembly_", right click and click "Save Cod
 Now in Windows Explorer, go to the "valheim\Assets\Scripts" folder, and delete the "Solution.sln" file. Type ".1.cs" into the search bar and delete each result. For each assembly_ folder, go in and delete the "Properties" folder.  
 [[https://github.com/BlueAmulet/valheim-wiki-images/blob/main/explorer_search.png|alt=explorer_search]]
 
-Open Unity Hub, click "Add", and select the "valheim" folder. Set the project's Unity Version to "2019.4.20f1", and open the project.  
+Open Unity Hub, click "Add", and select the "valheim" folder. Set the project's Unity Version to "2019.4.24f1", and open the project.  
 [[https://github.com/BlueAmulet/valheim-wiki-images/blob/main/unity_hub.png|alt=unity_hub]]  
 It will ask if you want to upgrade the Project, click "Confirm". Unity will take a while as it processes all the assets. If Unity says an API Update is Required, click "I Made a Backup. Go Ahead!"
 
