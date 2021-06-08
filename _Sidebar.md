@@ -7,6 +7,7 @@
 ### Advanced Tutorials
 * [Custom Item and Recipe Creation](https://github.com/Valheim-Modding/Wiki/wiki/Custom-Item-and-Recipe-Creation)
 * [Custom Language and Localization](https://github.com/Valheim-Modding/Wiki/wiki/Custom-Language---Localization)
+* [Custom Sounds](https://github.com/Valheim-Modding/Wiki/wiki/Custom-Sounds)
 
 ### Game Code
 * [Event System](https://github.com/Valheim-Modding/Wiki/wiki/Valheim-Event-System)
