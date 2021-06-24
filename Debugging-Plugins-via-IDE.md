@@ -66,18 +66,17 @@ MonoBehaviour derived types should now resolve correctly in the debugger.
 ## Step 4: Debugging your plugin
 
 ### Testing with Option A
-If you opted for release build debugging, you will not see any process listed there. The patched mono dll does not open it's port publicly as Developer Builds do. You have to:
 * Create a breakpoint somewhere in your code
 * Launch the game
-* Click Debug > Attach Unity Debugger
+* (VS 2019) Click Debug > Attach Unity Debugger
 * Click on `Input IP` (it should fill in your local IP automatically)
 * Change the port to `55555` and accept.
 * When your breakpoint is hit, the game will freeze and you will be able to proceed with debugging your plugin.
 
 ### Testing with Option B
-* Create a breakpoint during some event after the main menu has loaded.
+* Create a breakpoint
 * Launch the game
-* Attach the process after Main Menu finish loading, since doing it before may de-attach the process.
+* Attach the process
   * (VS2019) Click Debug > Attach Unity Debugger and select the only process available.
   * (Rider) Click the Unity symbol at the top: ![Rider's "attach to Unity process button"](https://github.com/paddywaan/Wiki/blob/main/Debugging.Plugins/Rider.AttachToUnityProcess.png), and attach to Valheim:![](https://github.com/Valheim-Modding/Wiki/blob/main/Debugging.Plugins/Rider.AttachDebug.png)
 * When your breakpoint is hit, the game will freeze and you will be able to proceed with debugging your plugin.
