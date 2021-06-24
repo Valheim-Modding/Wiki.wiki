@@ -67,11 +67,11 @@ MonoBehaviour derived types should now resolve correctly in the debugger.
 
 ### Testing with Option A
 If you opted for release build debugging, you will not see any process listed there. The patched mono dll does not open it's port publicly as Developer Builds do. You have to:
-* Create a breakpoint during some event after the main menu has loaded.
+* Create a breakpoint somewhere in your code
 * Launch the game
+* Click Debug > Attach Unity Debugger
 * Click on `Input IP` (it should fill in your local IP automatically)
 * Change the port to `55555` and accept.
-* Select the process that just appeared and accept. It should be named something like "Custom Player".
 * When your breakpoint is hit, the game will freeze and you will be able to proceed with debugging your plugin.
 
 ### Testing with Option B
