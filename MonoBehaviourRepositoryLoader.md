@@ -162,3 +162,4 @@ This is a screen shot of the **Wizard** spawned in game with the two custom `Mon
 
 <br/><br/><br/>
 # Repository to find code for MonoBehaviourRepository.csproj and associated demo program
+[CustomMonoScripts](https://github.com/VMP-Valheim/CustomMonoScripts/tree/main/MonoBehaviourRepository)
