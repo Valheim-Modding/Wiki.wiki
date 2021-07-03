@@ -20,8 +20,8 @@ If you have purchased assets from the asset store more-than-likely you have gott
 			 
 			 
 4. After you have the location of your scripts you will need to either 
-		4a. Put them all into the same "Scripts Folder"
-		4b. Create respective assembly definitions for each folder and tie back retrospectively to the parent folders
+		<br/>4a. Put them all into the same "Scripts Folder"
+		<br/>4b. Create respective assembly definitions for each folder and tie back retrospectively to the parent folders
 	For ease of explanation we will be going with method 4a 
 
 5a. Now that you have all the scripts in a central location / folder. You need to create an Assembly Definition file for this folder in order to indicate to your prefabs that these scripts do exist in  an assembly. 
