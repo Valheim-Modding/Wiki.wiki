@@ -25,6 +25,7 @@
 * [ObjectDB Table](https://github.com/Valheim-Modding/Wiki/wiki/ObjectDB-Table)
 * [ZDO Hashes](https://github.com/Valheim-Modding/Wiki/wiki/ZDO-Hashes)
 * [Version History](https://github.com/Valheim-Modding/Wiki/wiki/Version-History)
+* [RPC Method Registrations](https://github.com/Valheim-Modding/Wiki/wiki/RPC-Method-registrations)
 
 ### MonoBehaviors
 * [How to use Monoscripts from assetstore in Valheim](https://github.com/Valheim-Modding/Wiki/wiki/How-to-use-MonoBehaviors-from-Paid-AssetBundles-with-Valheim)
