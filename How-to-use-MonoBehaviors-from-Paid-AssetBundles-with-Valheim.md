@@ -22,6 +22,7 @@ If you have purchased assets from the asset store more-than-likely you have gott
  3. The next thing you need to do is setup your prefab to use your custom monoscript component and bundle it.
  4. After you have your object created with this custom monoscript component attached. You need to compile the monoscripts into a usable format by your mod / valheim . You need to click the Assets dropdown tab. Then select
 Open C# project. This will open up a visual studio project related to your Unity project. 
+
 ![Open C#](https://docs.microsoft.com/en-us/visualstudio/gamedev/unity/media/vs/vstu-open-csharp-project.png)
 
 
