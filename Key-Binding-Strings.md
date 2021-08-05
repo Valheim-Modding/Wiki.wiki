@@ -59,3 +59,8 @@
 * JoyRTrigger
 * JoyLStick
 * JoyRStick
+
+# Displaying keybindings
+You can display keybindings by using the `$KEY_` prefix in the localization:
+```Localization.instance.Localize("$KEY_Use");```
+will return "E" by default for example.
