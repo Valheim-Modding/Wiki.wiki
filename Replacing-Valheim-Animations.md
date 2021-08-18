@@ -124,7 +124,7 @@ Player.Start patch will look like this:
                 if (!FirstInit)
                 {
                     FirstInit = true;
-                    OriginalPlayerController = __instance.m_animator.runtimeAnimatorController;
+                    OriginalPlayerController = MakeAOC(__instance.m_animator.runtimeAnimatorController, new Dictionary<string,string>());
                     MyNewController = MakeAOC(__instance.m_animator.runtimeAnimatorController, ReplacementAnimationList);
                 }
 
@@ -202,7 +202,7 @@ namespace TestMod
                 if (!FirstInit)
                 {
                     FirstInit = true;
-                    OriginalPlayerController = __instance.m_animator.runtimeAnimatorController;
+                    OriginalPlayerController = MakeAOC(__instance.m_animator.runtimeAnimatorController, new Dictionary<string,string>());
                     MyNewController = MakeAOC(__instance.m_animator.runtimeAnimatorController, ReplacementAnimationList);
                 }
 
