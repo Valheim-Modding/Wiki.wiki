@@ -14,8 +14,8 @@ To be able to debug Valheim, the first step is to turn it into a Development Bui
 * Follow the instructions required to apply [BepInEx to Valheim](https://valheim.thunderstore.io/package/denikson/BepInExPack_Valheim/).
 * Download [Unity 2019.4.24](https://unity3d.com/get-unity/download/archive) from the unity archive and install it.
 * Make a backup of your game. (or trust steam "Verify Integrity" option)
-* Navigate to `<unity-install-dir>\Editor\Data\PlaybackEngines\windowsstandalonesupport\Variations\win64_development_mono\Data`
-  * When navigating to `<unity-install-dir>\Editor\Data\PlaybackEngines\windowsstandalonesupport\Variations\win64_development_mono\Data` ensure that your `<unity-install-dir>` contains the correct version number (e.g. `C:\Program Files\Unity\Hub\Editor\2019.4.20f1\`).
+* Navigate to `<unity-install-dir>\2019.4.24f1\Editor\Data\PlaybackEngines\windowsstandalonesupport\Variations\win64_development_mono\Data`
+  * Make ensure that your path contains the correct version number.
 * Copy both `Managed` and `Resources` directories, placing them into `<valheim-install-dir>\valheim_Data` and overwriting 32 files.
 * Copy `WindowsPlayer.exe` and paste it into `<valheim-install-dir>`, renaming it as `valheim.exe` and overwriting the original.
 * Copy `UnityPlayer.dll` and paste it into `<valheim-install-dir>`, overwriting the original.
