@@ -54,8 +54,8 @@ Go to Assets\Materials, select every material, and set the shader to "Standard" 
 ### Preventing scripts from running outside of runtime
 In your Scripts folder, search for Heightmap.cs, open that and remove the [ExecuteInEditMode] annotation from the class. This prevents an infinite loop from occurring and permanently freezing the editor when you open a scene that has the behaviour enabled.
 
-### Fixing TerrainComp.cs
-The TerrainComp class throws an error upon loading Unity. To fix it, search for TerrainComp.cs in your Scripts folder, open the file and go to the line with the ambiguous reference (Unitys Console shows the exact line of error). Change `CompressionLevel.Fastest` to `System.IO.Compression.CompressionLevel.Fastest` and save the file.
+### Fixing Utils.cs
+The Utils class throws an error upon loading Unity. To fix it, search for Utils.cs in your Scripts folder, open the file and go to the line with the ambiguous reference (Unitys Console shows the exact line of error). Change `CompressionLevel.Fastest` to `System.IO.Compression.CompressionLevel.Fastest` and save the file.
 
 ### Steamworks  
 With your unity project open, double click on the Steamworks.NET .unitypackage file and wait for it to load but don't import yet otherwise you will get duplicate code.  
