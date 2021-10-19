@@ -33,3 +33,9 @@ This allows you to access `Main.logger` anywhere else in your code, and it will 
 For the official BepInEx logging API writeup, refer [here](https://bepinex.github.io/bepinex_docs/v5.0/articles/dev_guide/plugin_tutorial/4_logging).
 
 For the official BepInEx logging API documentation, refer [here](https://bepinex.github.io/bepinex_docs/v5.0/articles/dev_guide/plugin_tutorial/4_logging).
+
+### Using private functions and properties
+
+HarmonyX provides utilities to use private [functions](https://harmony.pardeike.net/articles/reverse-patching.html) and access private [properties](https://harmony.pardeike.net/articles/utilities.html).
+
+Another option is to [publicize](https://github.com/CabbageCrow/AssemblyPublicizer) Valheim DLLs  which allows using anything as if they were public. This makes especially handling of private classes much easier.
