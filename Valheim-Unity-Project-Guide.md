@@ -4,7 +4,7 @@ CREDITS: [@BlueAmulet](https://github.com/BlueAmulet/) for teaching me how to do
 Valheim Modding Discord: https://discord.gg/z6urRQ9XBY
 
 ## Programs needed:  
-uTinyRipper: https://sourceforge.net/projects/utinyripper/files/latest/download  
+AssetRipper: https://github.com/ds5678/AssetRipper/releases
 ILSpy Preview 3: https://github.com/icsharpcode/ILSpy/releases/latest  
 Unity Hub: https://unity3d.com/get-unity/download  
 Unity 2019.4.24f1: https://unity3d.com/unity/whats-new/2019.4.24  
@@ -22,7 +22,7 @@ Install Unity Hub first, then go to the Unity 2019.4.24f1 page and click the "In
 ### When installing the Unity Editor through Unity Hub, no Build Support modules are needed and they can all be unchecked.
 
 ## Instructions:  
-Open uTinyRipper.exe and drag the Valheim Folder from Steam into it and export to your desired folder. uTinyRipper will create a new folder called "valheim" in the folder you chose, containing a new Unity project.  
+Open AssetRipper.exe and drag the Valheim Folder from Steam into it and export to your desired folder. AssetRipper will create a new folder called "valheim" in the folder you chose, containing a new Unity project.  
 
 Open ILSpy.exe and set it to "C# 7.3 / VS 2017.7".  
 [[https://github.com/BlueAmulet/valheim-wiki-images/blob/main/ilspy_settings.png|alt=ilspy_settings]]  
