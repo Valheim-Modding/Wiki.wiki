@@ -4,7 +4,7 @@ CREDITS: [@BlueAmulet](https://github.com/BlueAmulet/) for teaching me how to do
 Valheim Modding Discord: https://discord.gg/z6urRQ9XBY
 
 ## Programs needed:  
-AssetRipper: https://github.com/ds5678/AssetRipper/releases
+AssetRipper (instead of uTinyRipper): https://github.com/ds5678/AssetRipper/releases  
 ILSpy Preview 3: https://github.com/icsharpcode/ILSpy/releases/latest  
 Unity Hub: https://unity3d.com/get-unity/download  
 Unity 2019.4.24f1: https://unity3d.com/unity/whats-new/2019.4.24  
