@@ -7,8 +7,8 @@ Valheim Modding Discord: https://discord.gg/z6urRQ9XBY
 AssetRipper (instead of uTinyRipper): https://github.com/ds5678/AssetRipper/releases  
 ILSpy Preview 3: https://github.com/icsharpcode/ILSpy/releases/latest  
 Unity Hub: https://unity3d.com/get-unity/download  
-Unity 2019.4.32f1: https://unity3d.com/unity/whats-new/2019.4.32
-BepInExPack Valheim: https://valheim.thunderstore.io/package/denikson/BepInExPack_Valheim/  
+Unity 2019.4.31: https://unity3d.com/unity/whats-new/2019.4.31  
+BepInExPack Valheim: https://valheim.thunderstore.io/package/denikson/BepInExPack_Valheim  
 Steamworks API: https://github.com/rlabrecque/Steamworks.NET/releases
 
 Download **AssetRipperGUI_(operating system)x64.zip** and **ILSpy\_binaries_(version).zip**. Extract both of these to their own folders.  
