@@ -4,12 +4,12 @@ CREDITS: [@BlueAmulet](https://github.com/BlueAmulet/) for teaching me how to do
 Valheim Modding Discord: https://discord.gg/z6urRQ9XBY
 
 ## Programs needed:  
-AssetRipper (instead of uTinyRipper): https://github.com/ds5678/AssetRipper/releases  
-ILSpy Preview 3: https://github.com/icsharpcode/ILSpy/releases/latest  
+AssetRipper 0.1.8.1 (instead of uTinyRipper): https://github.com/ds5678/AssetRipper/releases  
+ILSpy 7.0: https://github.com/icsharpcode/ILSpy/releases/tag/v7.0  
 Unity Hub: https://unity3d.com/get-unity/download  
-Unity 2019.4.31: https://unity3d.com/unity/whats-new/2019.4.31  
+Unity 2019.4.33: https://unity3d.com/unity/whats-new/2019.4.33  
 BepInExPack Valheim: https://valheim.thunderstore.io/package/denikson/BepInExPack_Valheim  
-Steamworks API: https://github.com/rlabrecque/Steamworks.NET/releases
+Steamworks API 15.0.1: https://github.com/rlabrecque/Steamworks.NET/releases
 
 Download **AssetRipperGUI_(operating system)x64.zip** and **ILSpy\_binaries_(version).zip**. Extract both of these to their own folders.  
 Click the "Download Unity Hub" to get **UnityHubSetup.exe**.  
@@ -18,7 +18,7 @@ Download **Steamworks.NET\_(version).unitypackage**
 
 You should have the following files and folders:  
 [[https://github.com/BlueAmulet/valheim-wiki-images/blob/main/required_files.png|alt=required_files]]  
-Install Unity Hub first, then go to the Unity 2019.4.32f1 page and click the "Install this version with **Unity Hub**." link.  
+Install Unity Hub first, then go to the Unity 2019.4.33f1 page and click the "Install this version with **Unity Hub**." link.  
 ### When installing the Unity Editor through Unity Hub, no Build Support modules are needed and they can all be unchecked.
 
 ## Instructions:
@@ -26,7 +26,7 @@ Open AssetRipper.exe and drag the Valheim Folder from Steam into it and "Export 
 
 Open ILSpy.exe and set it to "C# 7.3 / VS 2017.7".  
 [[https://github.com/BlueAmulet/valheim-wiki-images/blob/main/ilspy_settings.png|alt=ilspy_settings]]  
-Select all Assemblies in the list if any, right click, and click Remove. Go to Valheim's Managed folder, and drag all the dlls starting with assembly_ into ILSpy's Assemblies list.  
+Select all Assemblies in the list if any, right click, and click Remove. Go to Valheim's Managed folder, and drag all the dlls starting with assembly_ (not Assembly-CSharp.dll) into ILSpy's Assemblies list.  
 Go to "denikson-BepInExPack\_Valheim\BepInExPack\_Valheim\unstripped_corlib" and drag "mscorlib.dll" to the Assemblies list.  
 Select all assemblies starting with "assembly_", right click and click "Save Code". Save the "Solution.sln" to your "valheim\Assets\Scripts" folder. ILSpy will complain the target folder is not empty and that files will be overwritten, this is exactly what we want, so click Yes.  
 [[https://github.com/BlueAmulet/valheim-wiki-images/blob/main/ilspy_overwrite.png|alt=ilspy_overwrite]]
@@ -45,7 +45,7 @@ In your Scripts folder, search for Utils.cs and open the file. Change `Compressi
 
 ### Open the project
 
-Open Unity Hub, click "Add", and select the "valheim" folder. Set the project's Unity Version to "2019.4.32f1", and open the project.  
+Open Unity Hub, click "Add", and select the "valheim" folder. Set the project's Unity Version to "2019.4.33f1", and open the project.  
 [[https://github.com/BlueAmulet/valheim-wiki-images/blob/main/unity_hub.png|alt=unity_hub]]  
 It will ask if you want to upgrade the Project, click "Confirm". Unity will take a while as it processes all the assets. If Unity says an API Update is Required, click "I Made a Backup. Go Ahead!"
 
