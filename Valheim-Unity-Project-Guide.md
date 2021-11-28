@@ -35,9 +35,13 @@ Select all assemblies starting with "assembly_", right click and click "Save Cod
 
 Now in Windows Explorer, go to the "valheim\Assets\Scripts" folder, and delete the "Solution.sln" file.
 
-Type ```*`*.cs``` into the search bar (should find files ending with \`1.cs \`2.cs etc.) and delete each result.
+Type ```*`*.cs``` into the search bar and delete each result.
+
+![](https://i.imgur.com/stJSY8d.png)
 
 Type ```Properties``` into the search bar and delete all the Properties folders in the search result.
+
+![](https://i.imgur.com/rMDPqyv.png)
 
 In your Scripts folder, search for Heightmap.cs and open the file. Remove the [ExecuteInEditMode] annotation from the class and save the file. This prevents an infinite loop from occurring and permanently freezing the editor when you open a scene that has the behaviour enabled.
 
