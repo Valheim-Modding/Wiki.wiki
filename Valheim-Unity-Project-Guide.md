@@ -44,6 +44,8 @@ In your Scripts folder, search for Heightmap.cs and open the file. Remove the `[
 
 In your Scripts folder, search for Utils.cs and open the file. Change `CompressionLevel.Fastest` to `System.IO.Compression.CompressionLevel.Fastest` and save the file.
 
+In your Scripts folder, search for Terminal.cs and open the file. Change all occurrences of `count(` to `Count(` and save the file.
+
 ### Open the project
 
 Open Unity Hub, click "Add", and select the "valheim" folder. Set the project's Unity Version to "2019.4.31f1", and open the project.  
