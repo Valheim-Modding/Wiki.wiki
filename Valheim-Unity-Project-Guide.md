@@ -44,7 +44,7 @@ In your Scripts folder, search for Heightmap.cs and open the file. Remove the `[
 
 In your Scripts folder, search for Utils.cs and open the file. Change `CompressionLevel.Fastest` to `System.IO.Compression.CompressionLevel.Fastest` and save the file.
 
-In your Scripts folder, search for Terminal.cs and open the file. Change all occurrences of `count(` to `Count(` and save the file.
+In your Scripts folder, search for Terminal.cs and open the file. Remove all occurrences of `count(` (the function and 3 of its usages).
 
 ### Open the project
 
