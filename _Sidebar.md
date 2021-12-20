@@ -4,8 +4,6 @@
 * [Debugging Setup](https://github.com/Valheim-Modding/Wiki/wiki/Debugging-Plugins-via-IDE)
 
 ### Advanced Tutorials
-* [Custom Item and Recipe Creation](https://github.com/Valheim-Modding/Wiki/wiki/Custom-Item-and-Recipe-Creation)
-* [Custom Language and Localization](https://github.com/Valheim-Modding/Wiki/wiki/Custom-Language---Localization)
 * [Custom Sounds](https://github.com/Valheim-Modding/Wiki/wiki/Custom-Sounds)
 * [Replacing Valheim Animations](https://github.com/Valheim-Modding/Wiki/wiki/Replacing-Valheim-Animations)
 
@@ -22,9 +20,7 @@
 
 ### References
 * [Game Table Dumps (external)](https://valheim-modding.github.io/Jotunn/data/intro.html)
-* [ObjectDB Table](https://github.com/Valheim-Modding/Wiki/wiki/ObjectDB-Table)
 * [ZDO Hashes](https://github.com/Valheim-Modding/Wiki/wiki/ZDO-Hashes)
-* [Version History](https://github.com/Valheim-Modding/Wiki/wiki/Version-History)
 * [RPC Method Registrations](https://github.com/Valheim-Modding/Wiki/wiki/RPC-Method-registrations)
 
 ### MonoBehaviors
