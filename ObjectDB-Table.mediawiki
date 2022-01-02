@@ -31,197 +31,267 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 ! Food Regen
 |-
 
-| 37
+| 43
 | BarleyWine
 | $item_barleywine
 | Fire resistance barley wine
 | 10
 |-
-| 58
+| 63
+| BlackSoup
+| $item_blacksoup
+| Black soup
+| 10
+| 50
+| 17
+| 1200
+| 3
+|-
+| 68
 | BloodPudding
 | $item_bloodpudding
 | Blood pudding
 | 10
-| 90
-| 50
-| 2400
-| 4
+| 25
+| 75
+| 1800
+| 2
 |-
-| 59
+| 69
 | Blueberries
 | $item_blueberries
 | Blueberries
 | 50
-| 15
-| 20
+| 8
+| 25
 | 600
 | 1
 |-
 | 71
+| BoarJerky
+| $item_boarjerky
+| Boar jerky
+| 20
+| 23
+| 23
+| 1800
+| 2
+|-
+| 82
 | Bread
 | $item_bread
 | Bread
 | 20
-| 40
+| 23
 | 70
-| 1800
+| 1500
 | 2
 |-
-| 81
+| 93
 | Carrot
 | $item_carrot
 | Carrot
 | 50
-| 15
-| 15
-| 600
+| 10
+| 32
+| 900
 | 1
 |-
-| 83
+| 95
 | CarrotSoup
 | $item_carrotsoup
 | Carrot soup
 | 10
-| 20
-| 60
+| 15
+| 45
 | 1500
 | 2
 |-
-| 86
+| 98
 | Cloudberry
 | $item_cloudberries
 | Cloudberries
 | 50
-| 15
-| 25
-| 800
+| 13
+| 40
+| 900
 | 1
 |-
-| 90
+| 102
+| CookedDeerMeat
+| $item_deer_meat_cooked
+| Cooked deer meat
+| 20
+| 35
+| 12
+| 1200
+| 2
+|-
+| 103
 | CookedLoxMeat
 | $item_loxmeat_cooked
 | Cooked lox meat
 | 20
-| 70
-| 40
-| 2000
-| 3
+| 50
+| 16
+| 1200
+| 4
 |-
-| 91
+| 104
 | CookedMeat
-| $item_meat_cooked
-| Cooked meat
+| $item_boar_meat_cooked
+| Cooked boar meat
 | 20
-| 40
 | 30
+| 10
 | 1200
 | 2
 |-
-| 125
+| 105
+| CookedWolfMeat
+| $item_wolf_meat_cooked
+| Cooked wolf meat
+| 20
+| 45
+| 15
+| 1200
+| 3
+|-
+| 115
+| DeerStew
+| $item_deerstew
+| Deer stew
+| 10
+| 45
+| 15
+| 1500
+| 3
+|-
+| 135
+| Eyescream
+| $item_eyescream
+| Eyescream
+| 10
+| 21
+| 65
+| 1500
+| 1
+|-
+| 142
 | FishCooked
 | $item_fish_cooked
 | Cooked fish
 | 20
 | 45
-| 25
+| 15
 | 1200
 | 2
 |-
-| 129
+| 146
 | FishWraps
 | $item_fishwraps
 | Fish wraps
 | 10
-| 60
-| 90
-| 2400
+| 70
+| 23
+| 1500
 | 4
 |-
-| 197
+| 214
 | HealthUpgrade_Bonemass
 | Bonemass heart
 | Bonemass heart
 | 1
 |-
-| 198
+| 215
 | HealthUpgrade_GDKing
 | Elder heart
 | Elder heart
 | 1
 |-
-| 209
+| 227
 | Honey
 | $item_honey
 | Honey
 | 50
-| 20
-| 20
-| 300
-| 5
+| 8
+| 35
+| 900
+| 1
 |-
-| 226
+| 246
 | LoxPie
 | $item_loxpie
 | Lox meat pie
 | 10
-| 80
-| 80
-| 2400
+| 75
+| 24
+| 1800
 | 4
 |-
-| 238
+| 259
 | MeadFrostResist
 | $item_mead_frostres
 | Frost resistance mead
 | 10
 |-
-| 239
+| 260
 | MeadHealthMedium
 | $item_mead_hp_medium
 | Medium healing mead
 | 10
 |-
-| 240
+| 261
 | MeadHealthMinor
 | $item_mead_hp_minor
 | Minor healing mead
 | 10
 |-
-| 241
+| 262
 | MeadPoisonResist
 | $item_mead_poisonres
 | Poison resistance mead
 | 10
 |-
-| 242
+| 263
 | MeadStaminaMedium
 | $item_mead_stamina_medium
 | Medium stamina mead
 | 10
 |-
-| 243
+| 264
 | MeadStaminaMinor
 | $item_mead_stamina_minor
 | Minor stamina mead
 | 10
 |-
-| 244
+| 265
 | MeadTasty
 | $item_mead_tasty
 | Tasty mead
 | 10
 |-
-| 245
+| 266
+| MinceMeatSauce
+| $item_mincemeatsauce
+| Minced Meat Sauce
+| 10
+| 40
+| 13
+| 1500
+| 3
+|-
+| 267
 | Mushroom
 | $item_mushroomcommon
 | Mushroom
 | 50
 | 15
-| 20
-| 600
+| 15
+| 900
 | 1
 |-
-| 246
+| 268
 | MushroomBlue
 | $item_mushroomblue
 | Blue mushroom
@@ -231,107 +301,161 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 600
 | 1
 |-
-| 247
+| 269
 | MushroomYellow
 | $item_mushroomyellow
 | Yellow mushroom
 | 50
-| 20
-| 20
+| 10
+| 30
 | 600
 | 1
 |-
-| 250
+| 272
 | NeckTailGrilled
 | $item_necktailgrilled
 | Grilled Neck tail
 | 20
-| 35
-| 20
-| 1000
+| 25
+| 8
+| 1200
 | 2
 |-
-| 261
+| 275
+| Onion
+| $item_onion
+| Onion
+| 50
+| 13
+| 40
+| 900
+| 1
+|-
+| 277
+| OnionSoup
+| $item_onionsoup
+| Onion soup
+| 10
+| 20
+| 60
+| 1200
+| 1
+|-
+| 285
+| Pukeberries
+| $item_pukeberries
+| Bukeperries
+| 50
+|-
+| 287
 | QueensJam
 | $item_queensjam
 | Queens jam
 | 10
-| 30
+| 14
 | 40
 | 1200
 | 2
 |-
-| 262
+| 288
 | Raspberry
 | $item_raspberries
 | Raspberries
 | 50
-| 10
+| 7
 | 20
 | 600
 | 1
 |-
-| 267
+| 295
 | Sausages
 | $item_sausages
 | Sausages
 | 20
-| 60
-| 40
-| 1600
+| 55
+| 18
+| 1500
 | 3
 |-
-| 271
+| 299
 | SerpentMeatCooked
 | $item_serpentmeatcooked
 | Cooked serpent meat
 | 50
 | 70
-| 40
-| 2000
+| 23
+| 1500
 | 3
 |-
-| 273
+| 301
 | SerpentStew
 | $item_serpentstew
 | Serpent stew
 | 10
 | 80
-| 80
-| 2400
+| 26
+| 1800
 | 4
 |-
-| 299
+| 316
+| ShocklateSmoothie
+| $item_shocklatesmoothie
+| Muckshake
+| 10
+| 16
+| 50
+| 1200
+| 1
+|-
+| 331
 | StaminaUpgrade_Greydwarf
 | Stamina Greydwarf
 | Stamina Greydwarf
 | 1
 |-
-| 300
+| 332
 | StaminaUpgrade_Troll
 | Stamina Troll
 | Stamina Troll
 | 1
 |-
-| 301
+| 333
 | StaminaUpgrade_Wraith
 | Stamina Wraith
 | Stamina Wraith
 | 1
 |-
-| 365
+| 401
 | TurnipStew
 | $item_turnipstew
 | Turnip stew
 | 10
-| 50
-| 50
-| 1600
+| 18
+| 55
+| 1500
 | 2
 |-
-|}
-
-{| class="wikitable"
+| 409
+| WolfJerky
+| $item_wolfjerky
+| Wolf jerky
+| 20
+| 33
+| 33
+| 1800
+| 3
+|-
+| 411
+| WolfMeatSkewer
+| $item_wolf_skewer
+| Wolf skewer
+| 20
+| 65
+| 21
+| 1500
+| 3
+|-
+|}{| class="wikitable"
 |+ Weapons
 ! Index
 ! Prefab Name
@@ -351,7 +475,58 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 ! Ammo Type
 |-
 
-| 27
+| 0
+| Abomination_attack1
+| Swing attack
+| Swing attack
+| 1
+| 1
+| 100
+| 60 + 0 = 220
+| 0 + 0 = 0
+| 130
+| 4
+| 10
+| 0
+| 0
+| 1.5
+| 
+|-
+| 1
+| Abomination_attack2
+| Slam attack
+| Slam attack
+| 1
+| 1
+| 100
+| 80 + 0 = 240
+| 0 + 0 = 0
+| 130
+| 4
+| 10
+| 0
+| 0
+| 1.5
+| 
+|-
+| 2
+| Abomination_attack3
+| Stub to the ground
+| Stub to the ground
+| 1
+| 1
+| 100
+| 80 + 0 = 240
+| 0 + 0 = 0
+| 130
+| 4
+| 10
+| 0
+| 0
+| 1.5
+| 
+|-
+| 33
 | AtgeirBlackmetal
 | $item_atgeir_blackmetal
 | Blackmetal atgeir
@@ -362,13 +537,13 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 6 + 0 = 6
 | 30
 | 3
-| 10
+| 52
 | 40
 | 5
-| 3
-|
+| 2
+| 
 |-
-| 28
+| 34
 | AtgeirBronze
 | $item_atgeir_bronze
 | Bronze atgeir
@@ -379,13 +554,13 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 6 + 0 = 6
 | 30
 | 3
-| 10
+| 16
 | 40
 | 5
-| 3
-|
+| 2
+| 
 |-
-| 29
+| 35
 | AtgeirIron
 | $item_atgeir_iron
 | Iron atgeir
@@ -396,47 +571,47 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 6 + 0 = 6
 | 30
 | 3
-| 10
+| 28
 | 40
 | 5
-| 3
-|
+| 2
+| 
 |-
-| 30
+| 36
 | AxeBlackMetal
 | $item_axe_blackmetal
 | Blackmetal axe
 | 1
 | 4
 | 175
-| 95 + 0 = 155
+| 100 + 0 = 160
 | 5 + 0 = 8
 | 60
 | 3
+| 39
 | 20
-| 0
-| 0
+| 5
 | 2
-|
+| 
 |-
-| 31
+| 37
 | AxeBronze
 | $item_axe_bronze
 | Bronze axe
 | 1
 | 4
 | 125
-| 35 + 0 = 75
+| 40 + 0 = 80
 | 5 + 0 = 8
 | 50
 | 3
-| 10
+| 12
 | 20
 | 5
 | 2
-|
+| 
 |-
-| 32
+| 38
 | AxeFlint
 | $item_axe_flint
 | Flint axe
@@ -447,30 +622,30 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 5 + 0 = 8
 | 50
 | 3
-| 10
+| 4
 | 20
 | 5
 | 2
-|
+| 
 |-
-| 33
+| 39
 | AxeIron
 | $item_axe_iron
 | Iron axe
 | 1
 | 4
 | 175
-| 55 + 0 = 105
+| 60 + 0 = 110
 | 5 + 0 = 8
 | 50
 | 3
-| 10
+| 21
 | 20
 | 5
 | 2
-|
+| 
 |-
-| 34
+| 40
 | AxeStone
 | $item_axe_stone
 | Stone axe
@@ -481,48 +656,48 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 5 + 0 = 8
 | 50
 | 3
-| 10
+| 3
 | 20
 | 5
 | 2
-|
+| 
 |-
-| 39
+| 45
 | Battleaxe
 | $item_battleaxe
 | Battleaxe
 | 1
 | 4
 | 200
-| 75 + 0 = 115
-| 6 + 0 = 8,5
+| 70 + 0 = 110
+| 6 + 0 = 8.5
 | 70
 | 3
-| 20
+| 28
 | 70
 | 5
 | 2
-|
+| 
 |-
-| 55
-| blob_attack_aoe
-| fart
-| fart
+| 46
+| BattleaxeCrystal
+| $item_battleaxe_crystal
+| Crystal battleaxe
 | 1
-| 1
-| 100
-| 0 + 0 = 70
-| 0 + 0 = 0
-| 0
 | 4
-| 10
-| 0
-| 0
-| 1,5
-|
+| 200
+| 90 + 0 = 170
+| 6 + 0 = 8.5
+| 70
+| 3
+| 40
+| 70
+| 5
+| 2
+| 
 |-
-| 56
-| blobelite_attack_aoe
+| 64
+| blob_attack_aoe
 | fart
 | fart
 | 1
@@ -535,10 +710,44 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 10
 | 0
 | 0
-| 1,5
-|
+| 1.5
+| 
 |-
-| 60
+| 65
+| blobelite_attack_aoe
+| fart
+| fart
+| 1
+| 1
+| 100
+| 0 + 0 = 115
+| 0 + 0 = 0
+| 0
+| 4
+| 10
+| 0
+| 0
+| 1.5
+| 
+|-
+| 66
+| blobtar_attack
+| fireballattack
+| fireballattack
+| 1
+| 1
+| 100
+| 45 + 0 = 95
+| 0 + 0 = 0
+| 80
+| 4
+| 10
+| 0
+| 0
+| 1.5
+| 
+|-
+| 70
 | boar_base_attack
 | boar attack1
 | boar attack1
@@ -552,10 +761,10 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 10
 | 0
 | 0
-| 1,5
-|
+| 1.5
+| 
 |-
-| 61
+| 72
 | BombOoze
 | $item_oozebomb
 | Ooze bomb
@@ -566,47 +775,47 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 0 + 0 = 0
 | 40
 | 3
-| 4
+| 2
 | 0
 | 0
-| 1,5
-|
+| 1.5
+| 
 |-
-| 63
+| 74
 | bonemass_attack_aoe
 | heal
 | heal
 | 1
 | 1
 | 100
-| 0 + 0 = 100
+| 0 + 0 = 130
 | 0 + 0 = 0
 | 0
 | 4
 | 10
 | 0
 | 0
-| 1,5
-|
+| 1.5
+| 
 |-
-| 64
+| 75
 | bonemass_attack_punch
 | slap
 | slap
 | 1
 | 1
 | 100
-| 80 + 0 = 2110
+| 80 + 0 = 2130
 | 0 + 0 = 0
 | 100
 | 4
 | 10
 | 0
 | 0
-| 1,5
-|
+| 1.5
+| 
 |-
-| 65
+| 76
 | bonemass_attack_spawn
 | heal
 | heal
@@ -620,10 +829,10 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 10
 | 0
 | 0
-| 1,5
-|
+| 1.5
+| 
 |-
-| 66
+| 77
 | bonemass_attack_throw
 | slime throw
 | slime throw
@@ -637,10 +846,10 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 10
 | 0
 | 0
-| 1,5
-|
+| 1.5
+| 
 |-
-| 67
+| 78
 | Bow
 | $item_bow
 | Crude bow
@@ -651,13 +860,13 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 3 + 0 = 3
 | 0
 | 3
-| 5
+| 3
 | 0
 | 0
-| 1,5
-| arrow
+| 1.5
+| $ammo_arrows
 |-
-| 68
+| 79
 | BowDraugrFang
 | $item_bow_draugrfang
 | Draugr fang
@@ -668,13 +877,13 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 3 + 0 = 8
 | 20
 | 3
-| 5
+| 3
 | 0
 | 0
-| 1,5
-| arrow
+| 1.5
+| $ammo_arrows
 |-
-| 69
+| 80
 | BowFineWood
 | $item_bow_finewood
 | Finewood bow
@@ -685,13 +894,13 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 3 + 0 = 3
 | 5
 | 3
-| 5
+| 3
 | 0
 | 0
-| 1,5
-| arrow
+| 1.5
+| $ammo_arrows
 |-
-| 70
+| 81
 | BowHuntsman
 | $item_bow_huntsman
 | Huntsman bow
@@ -702,13 +911,13 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 3 + 0 = 3
 | 10
 | 3
-| 5
+| 3
 | 0
 | 0
-| 1,5
-| arrow
+| 1.5
+| $ammo_arrows
 |-
-| 87
+| 99
 | Club
 | $item_club
 | Club
@@ -717,15 +926,15 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 100
 | 12 + 0 = 12
 | 6 + 0 = 6
-| 25
+| 30
 | 3
-| 10
+| 3
 | 20
 | 5
 | 2
-|
+| 
 |-
-| 98
+| 112
 | Deathsquito_sting
 | Wraith melee
 | Wraith melee
@@ -739,10 +948,10 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 10
 | 0
 | 0
-| 1,5
-|
+| 1.5
+| 
 |-
-| 100
+| 116
 | dragon_bite
 | Dragon claw left
 | Dragon claw left
@@ -756,10 +965,10 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 10
 | 0
 | 0
-| 1,5
-|
+| 1.5
+| 
 |-
-| 101
+| 117
 | dragon_claw_left
 | Dragon claw left
 | Dragon claw left
@@ -773,10 +982,10 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 10
 | 0
 | 0
-| 1,5
-|
+| 1.5
+| 
 |-
-| 102
+| 118
 | dragon_claw_right
 | Dragon claw left
 | Dragon claw left
@@ -790,10 +999,10 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 10
 | 0
 | 0
-| 1,5
-|
+| 1.5
+| 
 |-
-| 103
+| 119
 | dragon_coldbreath
 | dragon breath
 | dragon breath
@@ -807,10 +1016,10 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 10
 | 0
 | 0
-| 1,5
-|
+| 1.5
+| 
 |-
-| 104
+| 120
 | dragon_coldbreath_OLD
 | dragon breath
 | dragon breath
@@ -824,10 +1033,10 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 10
 | 0
 | 0
-| 1,5
-|
+| 1.5
+| 
 |-
-| 105
+| 121
 | dragon_spit_shotgun
 | cold ball
 | cold ball
@@ -841,10 +1050,10 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 10
 | 0
 | 0
-| 1,5
-|
+| 1.5
+| 
 |-
-| 106
+| 122
 | dragon_taunt
 | scream
 | scream
@@ -858,10 +1067,10 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 10
 | 0
 | 0
-| 1,5
-|
+| 1.5
+| 
 |-
-| 110
+| 126
 | draugr_axe
 | Dragur axe
 | Dragur axe
@@ -875,10 +1084,10 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 10
 | 0
 | 0
-| 1,5
-|
+| 1.5
+| 
 |-
-| 111
+| 127
 | draugr_bow
 | Bow
 | Bow
@@ -892,10 +1101,10 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 10
 | 0
 | 0
-| 1,5
-|
+| 1.5
+| 
 |-
-| 112
+| 128
 | draugr_sword
 | Dragur axe
 | Dragur axe
@@ -909,10 +1118,10 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 10
 | 0
 | 0
-| 1,5
-|
+| 1.5
+| 
 |-
-| 113
+| 129
 | Eikthyr_antler
 | StagAttack1
 | StagAttack1
@@ -926,10 +1135,10 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 10
 | 0
 | 0
-| 1,5
-|
+| 1.5
+| 
 |-
-| 114
+| 130
 | Eikthyr_charge
 | StagAttack2
 | StagAttack2
@@ -943,10 +1152,10 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 10
 | 0
 | 0
-| 1,5
-|
+| 1.5
+| 
 |-
-| 115
+| 131
 | Eikthyr_flegs_OLD
 | StagAttack1
 | StagAttack1
@@ -960,10 +1169,10 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 10
 | 0
 | 0
-| 1,5
-|
+| 1.5
+| 
 |-
-| 116
+| 132
 | Eikthyr_stomp
 | slap
 | slap
@@ -977,10 +1186,10 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 10
 | 0
 | 0
-| 1,5
-|
+| 1.5
+| 
 |-
-| 120
+| 137
 | Fenring_attack_claw
 | claw
 | claw
@@ -994,10 +1203,10 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 10
 | 0
 | 0
-| 1,5
-|
+| 1.5
+| 
 |-
-| 121
+| 138
 | Fenring_attack_jump
 | claw
 | claw
@@ -1011,10 +1220,10 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 10
 | 0
 | 0
-| 1,5
-|
+| 1.5
+| 
 |-
-| 122
+| 139
 | Fenring_taunt
 | scream
 | scream
@@ -1028,10 +1237,10 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 10
 | 0
 | 0
-| 1,5
-|
+| 1.5
+| 
 |-
-| 127
+| 144
 | FishingRod
 | $item_fishingrod
 | Fishing rod
@@ -1045,10 +1254,10 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 5
 | 0
 | 0
-| 1,5
+| 1.5
 | fishingbait
 |-
-| 135
+| 152
 | gd_king_punch
 | jaws
 | jaws
@@ -1062,10 +1271,10 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 10
 | 0
 | 0
-| 1,5
-|
+| 1.5
+| 
 |-
-| 136
+| 153
 | gd_king_rootspawn
 | spawn
 | spawn
@@ -1079,10 +1288,10 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 10
 | 0
 | 0
-| 1,5
-|
+| 1.5
+| 
 |-
-| 137
+| 154
 | gd_king_scream
 | scream
 | scream
@@ -1096,10 +1305,10 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 10
 | 0
 | 0
-| 1,5
-|
+| 1.5
+| 
 |-
-| 138
+| 155
 | gd_king_shoot
 | shaman attack
 | shaman attack
@@ -1113,10 +1322,10 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 10
 | 0
 | 0
-| 1,5
-|
+| 1.5
+| 
 |-
-| 139
+| 156
 | gd_king_stomp
 | jaws
 | jaws
@@ -1130,10 +1339,10 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 10
 | 0
 | 0
-| 1,5
-|
+| 1.5
+| 
 |-
-| 140
+| 157
 | Ghost_attack
 | jaws
 | jaws
@@ -1147,10 +1356,10 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 10
 | 0
 | 0
-| 1,5
-|
+| 1.5
+| 
 |-
-| 143
+| 160
 | GoblinBrute_Attack
 | Brute sword
 | Brute sword
@@ -1164,10 +1373,10 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 25
 | 0
 | 0
-| 1,5
-|
+| 1.5
+| 
 |-
-| 148
+| 165
 | GoblinBrute_RageAttack
 | Brute sword
 | Brute sword
@@ -1181,10 +1390,10 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 25
 | 0
 | 0
-| 1,5
-|
+| 1.5
+| 
 |-
-| 150
+| 167
 | GoblinBrute_Taunt
 | Brute taunt
 | Brute taunt
@@ -1198,44 +1407,44 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 25
 | 0
 | 0
-| 1,5
-|
+| 1.5
+| 
 |-
-| 151
+| 168
 | GoblinClub
 | Club
 | Club
 | 1
 | 1
 | 100
-| 110 + 0 = 110
+| 85 + 0 = 85
 | 0 + 0 = 0
 | 50
 | 4
 | 10
 | 0
 | 0
-| 1,5
-|
+| 1.5
+| 
 |-
-| 153
+| 170
 | GoblinKing_Beam
 | dragon breath
 | dragon breath
 | 1
 | 1
 | 100
-| 50 + 60 = 210
+| 0 + 60 = 160
 | 0 + 0 = 0
 | 10
 | 1
 | 10
 | 0
 | 0
-| 1,5
-|
+| 1.5
+| 
 |-
-| 154
+| 171
 | GoblinKing_Meteors
 | spawn
 | spawn
@@ -1249,27 +1458,27 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 10
 | 0
 | 0
-| 1,5
-|
+| 1.5
+| 
 |-
-| 155
+| 172
 | GoblinKing_Nova
 | slap
 | slap
 | 1
 | 1
 | 100
-| 130 + 0 = 330
+| 0 + 130 = 330
 | 0 + 0 = 0
 | 100
 | 4
 | 10
 | 0
 | 0
-| 1,5
-|
+| 1.5
+| 
 |-
-| 156
+| 173
 | GoblinKing_Taunt
 | scream
 | scream
@@ -1283,10 +1492,10 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 10
 | 0
 | 0
-| 1,5
-|
+| 1.5
+| 
 |-
-| 159
+| 176
 | GoblinShaman_attack_fireball
 | fireballattack
 | fireballattack
@@ -1300,10 +1509,10 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 10
 | 0
 | 0
-| 1,5
-|
+| 1.5
+| 
 |-
-| 160
+| 177
 | GoblinShaman_attack_poke
 | Club
 | Club
@@ -1317,10 +1526,10 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 10
 | 0
 | 0
-| 1,5
-|
+| 1.5
+| 
 |-
-| 161
+| 178
 | GoblinShaman_attack_protect
 | heal
 | heal
@@ -1334,61 +1543,61 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 10
 | 0
 | 0
-| 1,5
-|
+| 1.5
+| 
 |-
-| 167
+| 184
 | GoblinSpear
 | Flint spear
 | Flint spear
 | 10
 | 1
 | 100
-| 110 + 0 = 110
+| 85 + 0 = 85
 | 2 + 0 = 2
 | 20
 | 4
 | 10
 | 0
 | 0
-| 1,5
-|
+| 1.5
+| 
 |-
-| 168
+| 185
 | GoblinSword
 | Bronze sword
 | Bronze sword
 | 1
 | 7
 | 100
-| 110 + 0 = 110
+| 85 + 0 = 85
 | 2 + 0 = 3
 | 50
 | 4
 | 25
 | 0
 | 0
-| 1,5
-|
+| 1.5
+| 
 |-
-| 169
+| 186
 | GoblinTorch
 | Torch
 | Torch
 | 1
 | 1
 | 100
-| 55 + 55 = 110
+| 45 + 45 = 90
 | 0 + 0 = 0
 | 30
 | 4
 | 5
 | 0
 | 0
-| 1,5
-|
+| 1.5
+| 
 |-
-| 171
+| 188
 | Greydwarf_attack
 | jaws
 | jaws
@@ -1402,10 +1611,10 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 10
 | 0
 | 0
-| 1,5
-|
+| 1.5
+| 
 |-
-| 172
+| 189
 | Greydwarf_elite_attack
 | jaws
 | jaws
@@ -1419,27 +1628,27 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 10
 | 0
 | 0
-| 1,5
-|
+| 1.5
+| 
 |-
-| 173
+| 190
 | Greydwarf_shaman_attack
 | shaman attack
 | shaman attack
 | 1
 | 1
 | 100
-| 0 + 0 = 25
+| 0 + 0 = 30
 | 0 + 0 = 0
 | 0
 | 4
 | 10
 | 0
 | 0
-| 1,5
-|
+| 1.5
+| 
 |-
-| 174
+| 191
 | Greydwarf_shaman_heal
 | heal
 | heal
@@ -1453,10 +1662,10 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 10
 | 0
 | 0
-| 1,5
-|
+| 1.5
+| 
 |-
-| 175
+| 192
 | Greydwarf_throw
 | throw stone
 | throw stone
@@ -1470,10 +1679,10 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 10
 | 0
 | 0
-| 1,5
-|
+| 1.5
+| 
 |-
-| 177
+| 194
 | Greyling_attack
 | jaws
 | jaws
@@ -1487,10 +1696,10 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 10
 | 0
 | 0
-| 1,5
-|
+| 1.5
+| 
 |-
-| 196
+| 213
 | hatchling_spit_cold
 | cold ball
 | cold ball
@@ -1504,10 +1713,10 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 10
 | 0
 | 0
-| 1,5
-|
+| 1.5
+| 
 |-
-| 210
+| 228
 | imp_fireball_attack
 | fireballattack
 | fireballattack
@@ -1521,95 +1730,129 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 10
 | 0
 | 0
-| 1,5
-|
+| 1.5
+| 
 |-
-| 215
+| 233
 | KnifeBlackMetal
 | $item_knife_blackmetal
 | Blackmetal knife
 | 1
 | 4
-| 100
-| 36 + 0 = 36
+| 200
+| 68 + 0 = 68
 | 2 + 0 = 2
 | 10
-| 10
-| 15
+| 6
+| 2
 | 10
 | 5
 | 4
-|
+| 
 |-
-| 216
+| 234
+| KnifeButcher
+| $item_knife_butcher
+| Butcher knife
+| 1
+| 1
+| 200
+| 0 + 0 = 1000
+| 0 + 0 = 0
+| 0
+| 1
+| 2
+| 10
+| 5
+| 4
+| 
+|-
+| 235
 | KnifeChitin
 | $item_knife_chitin
 | Abyssal razor
 | 1
 | 4
-| 100
-| 24 + 0 = 24
+| 200
+| 40 + 0 = 40
 | 2 + 0 = 2
 | 10
-| 10
-| 10
+| 6
+| 2
 | 10
 | 5
 | 4
-|
+| 
 |-
-| 217
+| 236
 | KnifeCopper
 | $item_knife_copper
 | Copper knife
 | 1
 | 4
-| 100
-| 18 + 0 = 18
+| 200
+| 24 + 0 = 24
 | 2 + 0 = 2
 | 10
-| 10
-| 8
+| 6
+| 2
 | 10
 | 5
 | 4
-|
+| 
 |-
-| 218
+| 237
 | KnifeFlint
 | $item_knife_flint
 | Flint knife
 | 1
 | 4
-| 100
-| 12 + 0 = 12
+| 200
+| 10 + 0 = 10
 | 2 + 0 = 2
 | 10
-| 10
-| 5
+| 6
+| 2
 | 10
 | 5
 | 4
-|
+| 
 |-
-| 220
+| 238
+| KnifeSilver
+| $item_knife_silver
+| Silver knife
+| 1
+| 4
+| 200
+| 50 + 0 = 62
+| 2 + 0 = 2
+| 10
+| 6
+| 2
+| 10
+| 5
+| 4
+| 
+|-
+| 240
 | Leech_BiteAttack
 | jaws
 | jaws
 | 1
 | 1
 | 100
-| 20 + 0 = 80
+| 20 + 0 = 90
 | 0 + 0 = 0
 | 30
 | 4
 | 10
 | 0
 | 0
-| 1,5
-|
+| 1.5
+| 
 |-
-| 222
+| 242
 | lox_bite
 | lox bite
 | lox bite
@@ -1623,10 +1866,10 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 10
 | 0
 | 0
-| 1,5
-|
+| 1.5
+| 
 |-
-| 223
+| 243
 | lox_stomp
 | slap
 | slap
@@ -1640,10 +1883,10 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 10
 | 0
 | 0
-| 1,5
-|
+| 1.5
+| 
 |-
-| 227
+| 248
 | MaceBronze
 | $item_mace_bronze
 | Bronze mace
@@ -1654,13 +1897,13 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 6 + 0 = 6
 | 80
 | 3
-| 10
+| 12
 | 30
 | 5
 | 2
-|
+| 
 |-
-| 228
+| 249
 | MaceIron
 | $item_mace_iron
 | Iron mace
@@ -1671,13 +1914,13 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 6 + 0 = 6
 | 90
 | 3
-| 10
+| 21
 | 30
 | 5
 | 2
-|
+| 
 |-
-| 229
+| 250
 | MaceNeedle
 | $item_mace_needle
 | Porcupine
@@ -1688,13 +1931,13 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 6 + 0 = 6
 | 90
 | 3
-| 20
+| 39
 | 30
 | 5
 | 2
-|
+| 
 |-
-| 230
+| 251
 | MaceSilver
 | $item_mace_silver
 | Frostner
@@ -1705,13 +1948,13 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 0 + 6 = 6
 | 120
 | 3
-| 10
+| 30
 | 30
 | 5
 | 2
-|
+| 
 |-
-| 248
+| 270
 | Neck_BiteAttack
 | jaws
 | jaws
@@ -1725,10 +1968,10 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 10
 | 0
 | 0
-| 1,5
-|
+| 1.5
+| 
 |-
-| 254
+| 279
 | PickaxeAntler
 | $item_pickaxe_antler
 | Antler pickaxe
@@ -1739,13 +1982,13 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 0 + 0 = 0
 | 50
 | 3
-| 10
+| 2
 | 20
 | 5
 | 2
-|
+| 
 |-
-| 255
+| 280
 | PickaxeBronze
 | $item_pickaxe_bronze
 | Bronze pickaxe
@@ -1756,13 +1999,13 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 5 + 0 = 9
 | 50
 | 3
-| 10
+| 2
 | 20
 | 5
 | 2
-|
+| 
 |-
-| 256
+| 281
 | PickaxeIron
 | $item_pickaxe_iron
 | Iron pickaxe
@@ -1773,13 +2016,13 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 5 + 0 = 10
 | 50
 | 3
-| 10
+| 2
 | 20
 | 5
 | 2
-|
+| 
 |-
-| 257
+| 282
 | PickaxeStone
 | $item_pickaxe_stone
 | Stone pickaxe
@@ -1790,13 +2033,13 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 0 + 0 = 0
 | 50
 | 3
-| 10
+| 2
 | 0
 | 0
 | 2
-|
+| 
 |-
-| 259
+| 284
 | PlayerUnarmed
 | Unarmed
 | Unarmed
@@ -1807,13 +2050,13 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 0 + 0 = 0
 | 40
 | 4
-| 5
+| 2
 | 0
 | 0
-| 1,5
-|
+| 1.5
+| 
 |-
-| 268
+| 296
 | Serpent_attack
 | Serpent bite
 | Serpent bite
@@ -1827,10 +2070,10 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 10
 | 0
 | 0
-| 1,5
-|
+| 1.5
+| 
 |-
-| 269
+| 297
 | Serpent_taunt
 | Serpent Taunt
 | Serpent Taunt
@@ -1844,10 +2087,10 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 10
 | 0
 | 0
-| 1,5
-|
+| 1.5
+| 
 |-
-| 289
+| 320
 | skeleton_bow
 | Bow
 | Bow
@@ -1861,27 +2104,27 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 10
 | 0
 | 0
-| 1,5
-|
+| 1.5
+| 
 |-
-| 290
+| 321
 | skeleton_mace
 | Dragur axe
 | Dragur axe
 | 1
 | 1
 | 100
-| 20 + 0 = 40
+| 20 + 0 = 50
 | 0 + 0 = 0
 | 80
 | 4
 | 10
 | 0
 | 0
-| 1,5
-|
+| 1.5
+| 
 |-
-| 291
+| 322
 | skeleton_sword
 | Dragur axe
 | Dragur axe
@@ -1895,10 +2138,27 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 10
 | 0
 | 0
-| 1,5
-|
+| 1.5
+| 
 |-
-| 292
+| 323
+| SledgeCheat
+| Cheat sledge
+| Cheat sledge
+| 1
+| 4
+| 100
+| 0 + 0 = 99999
+| 6 + 0 = 6
+| 200
+| 2
+| 15
+| 50
+| 10
+| 2
+| 
+|-
+| 324
 | SledgeIron
 | $item_sledge_iron
 | Iron sledge
@@ -1909,13 +2169,13 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 6 + 0 = 6
 | 200
 | 2
-| 15
+| 28
 | 50
 | 10
 | 2
-|
+| 
 |-
-| 293
+| 325
 | SledgeStagbreaker
 | $item_stagbreaker
 | Stagbreaker
@@ -1926,13 +2186,13 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 6 + 0 = 6
 | 150
 | 2
-| 15
+| 4
 | 50
 | 10
 | 2
-|
+| 
 |-
-| 294
+| 326
 | SpearBronze
 | $item_spear_bronze
 | Bronze spear
@@ -1943,13 +2203,13 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 6 + 0 = 6
 | 20
 | 3
-| 10
-| 0
-| 0
+| 12
+| 20
+| 5
 | 2
-|
+| 
 |-
-| 295
+| 327
 | SpearChitin
 | $item_spear_chitin
 | Abyssal harpoon
@@ -1960,13 +2220,13 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 0 + 0 = 0
 | 20
 | 1
-| 10
-| 0
-| 0
+| 21
+| 20
+| 5
 | 2
-|
+| 
 |-
-| 296
+| 328
 | SpearElderbark
 | $item_spear_ancientbark
 | Ancient bark spear
@@ -1977,13 +2237,13 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 6 + 0 = 6
 | 20
 | 3
-| 10
-| 0
-| 0
+| 21
+| 20
+| 5
 | 2
-|
+| 
 |-
-| 297
+| 329
 | SpearFlint
 | $item_spear_flint
 | Flint spear
@@ -1994,30 +2254,30 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 6 + 0 = 6
 | 20
 | 3
-| 10
-| 0
-| 0
+| 4
+| 20
+| 5
 | 2
-|
+| 
 |-
-| 298
+| 330
 | SpearWolfFang
 | $item_spear_wolffang
 | Fang spear
 | 1
 | 4
 | 100
-| 70 + 0 = 70
+| 75 + 0 = 75
 | 6 + 0 = 6
 | 20
 | 3
-| 10
-| 0
-| 0
+| 30
+| 20
+| 5
 | 2
-|
+| 
 |-
-| 303
+| 335
 | stonegolem_attack_doublesmash
 | slap
 | slap
@@ -2031,10 +2291,10 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 10
 | 0
 | 0
-| 1,5
-|
+| 1.5
+| 
 |-
-| 304
+| 336
 | stonegolem_attack_sonicboom_NOTUSED
 | slap
 | slap
@@ -2048,10 +2308,10 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 10
 | 0
 | 0
-| 1,5
-|
+| 1.5
+| 
 |-
-| 305
+| 337
 | stonegolem_attack1_spike
 | Spike attack
 | Spike attack
@@ -2065,10 +2325,10 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 10
 | 0
 | 0
-| 1,5
-|
+| 1.5
+| 
 |-
-| 306
+| 338
 | stonegolem_attack2_left_groundslam
 | One hand ground slam
 | One hand ground slam
@@ -2082,10 +2342,10 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 10
 | 0
 | 0
-| 1,5
-|
+| 1.5
+| 
 |-
-| 307
+| 339
 | stonegolem_attack3_spikesweep
 | Spike sweep
 | Spike sweep
@@ -2099,10 +2359,10 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 10
 | 0
 | 0
-| 1,5
-|
+| 1.5
+| 
 |-
-| 312
+| 344
 | SwordBlackmetal
 | $item_sword_blackmetal
 | Blackmetal sword
@@ -2113,13 +2373,13 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 6 + 0 = 6
 | 40
 | 3
-| 10
+| 39
 | 20
 | 5
 | 2
-|
+| 
 |-
-| 313
+| 345
 | SwordBronze
 | $item_sword_bronze
 | Bronze sword
@@ -2130,13 +2390,13 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 6 + 0 = 6
 | 40
 | 3
-| 10
+| 12
 | 20
 | 5
 | 2
-|
+| 
 |-
-| 314
+| 346
 | SwordCheat
 | Cheat sword
 | Cheat sword
@@ -2151,9 +2411,9 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 0
 | 0
 | 2
-|
+| 
 |-
-| 315
+| 347
 | SwordIron
 | $item_sword_iron
 | Iron sword
@@ -2164,13 +2424,13 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 6 + 0 = 6
 | 40
 | 3
-| 10
+| 21
 | 20
 | 5
 | 2
-|
+| 
 |-
-| 316
+| 348
 | SwordIronFire
 | $item_sword_fire
 | Dyrnwyn
@@ -2181,13 +2441,13 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 5 + 6 = 11
 | 40
 | 3
-| 10
+| 21
 | 20
 | 5
 | 2
-|
+| 
 |-
-| 317
+| 349
 | SwordSilver
 | $item_sword_silver
 | Silver sword
@@ -2198,13 +2458,13 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 6 + 0 = 11
 | 40
 | 3
-| 10
+| 30
 | 20
 | 5
 | 2
-|
+| 
 |-
-| 318
+| 350
 | Tankard
 | $item_tankard
 | Tankard
@@ -2218,10 +2478,10 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 4
 | 5
 | 0
-| 1,5
+| 1.5
 | mead
 |-
-| 319
+| 351
 | TankardOdin
 | $item_tankard_odin
 | Mead horn of Odin
@@ -2235,10 +2495,10 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 4
 | 5
 | 0
-| 1,5
+| 1.5
 | mead
 |-
-| 320
+| 353
 | tentaroot_attack
 | Dragur axe
 | Dragur axe
@@ -2252,10 +2512,10 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 10
 | 0
 | 0
-| 1,5
-|
+| 1.5
+| 
 |-
-| 324
+| 358
 | Torch
 | $item_torch
 | Torch
@@ -2266,13 +2526,13 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 0 + 0 = 0
 | 30
 | 3
-| 10
-| 10
+| 3
+| 20
 | 5
 | 2
-|
+| 
 |-
-| 325
+| 359
 | troll_groundslam
 | slap
 | slap
@@ -2286,10 +2546,10 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 10
 | 0
 | 0
-| 1,5
-|
+| 1.5
+| 
 |-
-| 326
+| 360
 | troll_log_swing_h
 | LOG
 | LOG
@@ -2303,10 +2563,10 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 25
 | 0
 | 0
-| 1,5
-|
+| 1.5
+| 
 |-
-| 327
+| 361
 | troll_log_swing_v
 | LOG
 | LOG
@@ -2320,10 +2580,10 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 25
 | 0
 | 0
-| 1,5
-|
+| 1.5
+| 
 |-
-| 328
+| 362
 | troll_punch
 | slap
 | slap
@@ -2337,10 +2597,10 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 10
 | 0
 | 0
-| 1,5
-|
+| 1.5
+| 
 |-
-| 329
+| 363
 | troll_throw
 | fireballattack
 | fireballattack
@@ -2354,10 +2614,10 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 10
 | 0
 | 0
-| 1,5
-|
+| 1.5
+| 
 |-
-| 369
+| 405
 | Wolf_Attack1
 | WolfAttack1
 | WolfAttack1
@@ -2371,10 +2631,10 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 10
 | 0
 | 0
-| 1,5
-|
+| 1.5
+| 
 |-
-| 370
+| 406
 | Wolf_Attack2
 | WolfAttack2
 | WolfAttack2
@@ -2388,10 +2648,10 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 10
 | 0
 | 0
-| 1,5
-|
+| 1.5
+| 
 |-
-| 371
+| 407
 | Wolf_Attack3
 | WolfAttack3
 | WolfAttack3
@@ -2405,10 +2665,10 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 10
 | 0
 | 0
-| 1,5
-|
+| 1.5
+| 
 |-
-| 375
+| 414
 | wraith_melee
 | Wraith melee
 | Wraith melee
@@ -2422,12 +2682,10 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 10
 | 0
 | 0
-| 1,5
-|
+| 1.5
+| 
 |-
-|}
-
-{| class="wikitable"
+|}{| class="wikitable"
 |+ Shields
 ! Index
 ! Prefab Name
@@ -2443,59 +2701,85 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 ! Timed Parry Bonus
 |-
 
-| 275
+| 303
 | ShieldBanded
 | $item_shield_banded
 | Banded shield
 | True
 | 3
 | 200
-| 60
-| 5
+| 42
+| 6
 | 40
 | 5
-| 1,5
+| 1.5
 |-
-| 276
+| 304
 | ShieldBlackmetal
 | $item_shield_blackmetal
 | Black metal shield
 | True
 | 3
 | 200
-| 90
-| 5
+| 78
+| 6
 | 50
 | 5
-| 1,5
+| 1.5
 |-
-| 277
+| 305
 | ShieldBlackmetalTower
 | $item_shield_blackmetal_tower
 | Black metal tower shield
 | True
 | 3
 | 200
-| 105
+| 104
+| 6
+| 150
 | 5
 | 0
-| 5
-| 1
 |-
-| 278
+| 306
+| ShieldBoneTower
+| $item_shield_bonetower
+| Bone tower shield
+| True
+| 3
+| 200
+| 32
+| 6
+| 100
+| 5
+| 0
+|-
+| 307
 | ShieldBronzeBuckler
 | $item_shield_bronzebuckler
 | Bronze buckler
 | True
 | 3
 | 200
-| 45
-| 5
+| 16
+| 6
 | 30
 | 0
-| 2
+| 2.5
 |-
-| 279
+| 308
+| ShieldIronBuckler
+| $item_shield_ironbuckler
+| Iron buckler
+| True
+| 3
+| 200
+| 28
+| 6
+| 30
+| 0
+| 2.5
+|-
+| 309
 | ShieldIronSquare
 | $item_shield_iron_square
 | Iron shield
@@ -2503,25 +2787,25 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 3
 | 200
 | 35
-| 5
+| 6
 | 30
 | 0
 | 1
 |-
-| 280
+| 310
 | ShieldIronTower
 | $item_shield_iron_tower
 | Iron tower shield
 | True
 | 3
 | 200
-| 75
+| 52
+| 6
+| 100
 | 5
 | 0
-| 0
-| 1
 |-
-| 281
+| 311
 | ShieldKnight
 | Knight shield
 | Knight shield
@@ -2529,66 +2813,64 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 1
 | 100
 | 120
-| 5
+| 6
 | 40
 | 0
-| 1,5
+| 1.5
 |-
-| 282
+| 312
 | ShieldSerpentscale
 | $item_shield_serpentscale
 | Serpent scale shield
 | True
 | 3
 | 250
-| 90
+| 60
+| 6
+| 100
 | 5
-| 50
-| 5
-| 1
+| 0
 |-
-| 283
+| 313
 | ShieldSilver
 | $item_shield_silver
 | Silver shield
 | True
 | 3
 | 200
-| 75
-| 5
+| 60
+| 6
 | 40
 | 5
-| 1,5
+| 1.5
 |-
-| 284
+| 314
 | ShieldWood
-| $item_shield_wood
-| Wood shield
+| $item_shield_wood
+| Wood shield
 | True
 | 3
 | 200
+| 6
+| 6
 | 20
 | 5
-| 20
-| 0
-| 1,5
+| 1.5
 |-
-| 285
+| 315
 | ShieldWoodTower
-| $item_shield_woodtower
-| Wood tower shield
+| $item_shield_woodtower
+| Wood tower shield
 | True
 | 3
 | 200
-| 35
+| 10
+| 6
+| 100
 | 5
 | 0
-| 0
-| 1
 |-
-|}
-
-{| class="wikitable"
+|}{| class="wikitable"
 |+ Armors
 ! Index
 ! Prefab Name
@@ -2601,7 +2883,7 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 ! Movement Modifier
 |-
 
-| 3
+| 7
 | ArmorBronzeChest
 | $item_chest_bronze
 | Bronze plate cuirass
@@ -2611,7 +2893,7 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 2
 | -5
 |-
-| 4
+| 8
 | ArmorBronzeLegs
 | $item_legs_bronze
 | Bronze plate leggings
@@ -2621,7 +2903,7 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 2
 | -5
 |-
-| 5
+| 9
 | ArmorIronChest
 | $item_chest_iron
 | Iron scale mail
@@ -2631,7 +2913,7 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 2
 | -5
 |-
-| 6
+| 10
 | ArmorIronLegs
 | $item_legs_iron
 | Iron greaves
@@ -2641,7 +2923,7 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 2
 | -5
 |-
-| 7
+| 11
 | ArmorLeatherChest
 | $item_chest_leather
 | Leather tunic
@@ -2650,7 +2932,7 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 2
 | 2
 |-
-| 8
+| 12
 | ArmorLeatherLegs
 | $item_legs_leather
 | Leather pants
@@ -2659,7 +2941,7 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 2
 | 2
 |-
-| 9
+| 13
 | ArmorPaddedCuirass
 | $item_chest_pcuirass
 | Padded cuirass
@@ -2669,7 +2951,7 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 2
 | -5
 |-
-| 10
+| 14
 | ArmorPaddedGreaves
 | $item_legs_pgreaves
 | Padded greaves
@@ -2679,7 +2961,7 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 2
 | -5
 |-
-| 11
+| 15
 | ArmorRagsChest
 | $item_chest_rags
 | Rag tunic
@@ -2688,7 +2970,7 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 1
 | 1
 |-
-| 12
+| 16
 | ArmorRagsLegs
 | $item_legs_rags
 | Rag pants
@@ -2697,7 +2979,27 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 1
 | 1
 |-
-| 13
+| 17
+| ArmorRootChest
+| $item_chest_root
+| Root harnesk
+| 4
+| 800
+| 8
+| 2
+| -2
+|-
+| 18
+| ArmorRootLegs
+| $item_legs_root
+| Root leggings
+| 4
+| 800
+| 8
+| 2
+| -2
+|-
+| 19
 | ArmorTrollLeatherChest
 | $item_chest_trollleather
 | Troll leather tunic
@@ -2706,7 +3008,7 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 6
 | 2
 |-
-| 14
+| 20
 | ArmorTrollLeatherLegs
 | $item_legs_trollleather
 | Troll leather pants
@@ -2715,7 +3017,7 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 6
 | 2
 |-
-| 15
+| 21
 | ArmorWolfChest
 | $item_chest_wolf
 | Wolf armor chest
@@ -2725,7 +3027,7 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 2
 | -5
 |-
-| 16
+| 22
 | ArmorWolfLegs
 | $item_legs_wolf
 | Wolf armor legs
@@ -2735,7 +3037,7 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 2
 | -5
 |-
-| 74
+| 86
 | CapeDeerHide
 | $item_cape_deerhide
 | Deer hide cape
@@ -2744,7 +3046,7 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 1
 | 1
 |-
-| 75
+| 87
 | CapeLinen
 | $item_cape_linen
 | Linen cape
@@ -2753,7 +3055,7 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 1
 | 1
 |-
-| 76
+| 88
 | CapeLox
 | $item_cape_lox
 | Lox cape
@@ -2762,7 +3064,7 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 1
 | 1
 |-
-| 77
+| 89
 | CapeOdin
 | $item_cape_odin
 | Cape of Odin
@@ -2771,7 +3073,7 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 1
 | 1
 |-
-| 78
+| 90
 | CapeTest
 | CAPE TEST
 | CAPE TEST
@@ -2780,7 +3082,7 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 1
 | 1
 |-
-| 79
+| 91
 | CapeTrollHide
 | $item_cape_trollhide
 | Troll hide cape
@@ -2789,7 +3091,7 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 1
 | 1
 |-
-| 80
+| 92
 | CapeWolf
 | $item_cape_wolf
 | Wolf fur cape
@@ -2798,7 +3100,7 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 1
 | 1
 |-
-| 141
+| 158
 | GoblinArmband
 | Iron plate armor
 | Iron plate armor
@@ -2807,7 +3109,7 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 60
 | 5
 |-
-| 142
+| 159
 | GoblinBrute_ArmGuard
 | Iron plate armor
 | Iron plate armor
@@ -2816,7 +3118,7 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 60
 | 5
 |-
-| 144
+| 161
 | GoblinBrute_Backbones
 | Iron plate armor
 | Iron plate armor
@@ -2825,7 +3127,7 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 60
 | 5
 |-
-| 145
+| 162
 | GoblinBrute_ExecutionerCap
 | Iron plate armor
 | Iron plate armor
@@ -2834,7 +3136,7 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 60
 | 5
 |-
-| 146
+| 163
 | GoblinBrute_HipCloth
 | Iron plate armor
 | Iron plate armor
@@ -2843,7 +3145,7 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 60
 | 5
 |-
-| 149
+| 166
 | GoblinBrute_ShoulderGuard
 | Iron plate armor
 | Iron plate armor
@@ -2852,7 +3154,7 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 60
 | 5
 |-
-| 152
+| 169
 | GoblinHelmet
 | Iron plate armor
 | Iron plate armor
@@ -2861,7 +3163,7 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 60
 | 5
 |-
-| 157
+| 174
 | GoblinLegband
 | Iron plate armor
 | Iron plate armor
@@ -2870,7 +3172,7 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 60
 | 5
 |-
-| 158
+| 175
 | GoblinLoin
 | Iron plate armor
 | Iron plate armor
@@ -2879,7 +3181,7 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 60
 | 5
 |-
-| 162
+| 179
 | GoblinShaman_Headdress_antlers
 | Club
 | Club
@@ -2888,7 +3190,7 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 20
 | 1
 |-
-| 163
+| 180
 | GoblinShaman_Headdress_feathers
 | Club
 | Club
@@ -2897,7 +3199,7 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 20
 | 1
 |-
-| 166
+| 183
 | GoblinShoulders
 | Iron plate armor
 | Iron plate armor
@@ -2906,7 +3208,7 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 60
 | 5
 |-
-| 199
+| 216
 | HelmetBronze
 | $item_helmet_bronze
 | Bronze helmet
@@ -2915,7 +3217,7 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 8
 | 2
 |-
-| 200
+| 217
 | HelmetDrake
 | $item_helmet_drake
 | Drake helmet
@@ -2924,7 +3226,7 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 20
 | 2
 |-
-| 201
+| 218
 | HelmetDverger
 | $item_helmet_dverger
 | Dverger circlet
@@ -2933,7 +3235,7 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 2
 | 1
 |-
-| 202
+| 219
 | HelmetIron
 | $item_helmet_iron
 | Iron helmet
@@ -2942,7 +3244,7 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 14
 | 2
 |-
-| 203
+| 220
 | HelmetLeather
 | $item_helmet_leather
 | Leather helmet
@@ -2951,7 +3253,7 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 2
 | 2
 |-
-| 204
+| 221
 | HelmetOdin
 | $item_helmet_odin
 | Hood of Odin
@@ -2960,7 +3262,7 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 1
 | 1
 |-
-| 205
+| 222
 | HelmetPadded
 | $item_helmet_padded
 | Padded helmet
@@ -2969,7 +3271,16 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 26
 | 2
 |-
-| 206
+| 223
+| HelmetRoot
+| $item_helmet_root
+| Root mask
+| 4
+| 800
+| 8
+| 2
+|-
+| 224
 | HelmetTrollLeather
 | $item_helmet_trollleather
 | Troll leather helmet
@@ -2978,7 +3289,7 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 6
 | 2
 |-
-| 207
+| 225
 | HelmetYule
 | $item_helmet_yule
 | Yule hat
@@ -2987,36 +3298,34 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 1
 | 1
 |-
-| 308
+| 340
 | StoneGolem_clubs
-|
-|
+| 
+| 
 | 1
 | 100
 | 10
 | 1
 |-
-| 309
+| 341
 | StoneGolem_hat
-|
-|
+| 
+| 
 | 1
 | 100
 | 10
 | 1
 |-
-| 310
+| 342
 | StoneGolem_spikes
-|
-|
+| 
+| 
 | 1
 | 100
 | 10
 | 1
 |-
-|}
-
-{| class="wikitable"
+|}{| class="wikitable"
 |+ Ammos
 ! Index
 ! Prefab Name
@@ -3027,7 +3336,7 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 ! Knockback
 |-
 
-| 17
+| 23
 | ArrowBronze
 | $item_arrow_bronze
 | Bronzehead arrow
@@ -3035,7 +3344,7 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 32 + 0 = 32
 | 10
 |-
-| 18
+| 24
 | ArrowFire
 | $item_arrow_fire
 | Fire arrow
@@ -3043,7 +3352,7 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 11 + 22 = 33
 | 10
 |-
-| 19
+| 25
 | ArrowFlint
 | $item_arrow_flint
 | Flinthead arrow
@@ -3051,7 +3360,7 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 27 + 0 = 27
 | 10
 |-
-| 20
+| 26
 | ArrowFrost
 | $item_arrow_frost
 | Frost arrow
@@ -3059,7 +3368,7 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 26 + 52 = 78
 | 10
 |-
-| 21
+| 27
 | ArrowIron
 | $item_arrow_iron
 | Ironhead arrow
@@ -3067,7 +3376,7 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 42 + 0 = 42
 | 10
 |-
-| 22
+| 28
 | ArrowNeedle
 | $item_arrow_needle
 | Needle arrow
@@ -3075,7 +3384,7 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 62 + 0 = 62
 | 15
 |-
-| 23
+| 29
 | ArrowObsidian
 | $item_arrow_obsidian
 | Obsidian arrow
@@ -3083,7 +3392,7 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 52 + 0 = 52
 | 10
 |-
-| 24
+| 30
 | ArrowPoison
 | $item_arrow_poison
 | Poison arrow
@@ -3091,7 +3400,7 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 26 + 0 = 78
 | 10
 |-
-| 25
+| 31
 | ArrowSilver
 | $item_arrow_silver
 | Silver arrow
@@ -3099,7 +3408,7 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 52 + 0 = 72
 | 10
 |-
-| 26
+| 32
 | ArrowWood
 | $item_arrow_wood
 | Wood arrow
@@ -3107,7 +3416,7 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 22 + 0 = 22
 | 10
 |-
-| 109
+| 125
 | draugr_arrow
 | Ironhead arrow
 | Ironhead arrow
@@ -3115,7 +3424,7 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 15 + 0 = 15
 | 35
 |-
-| 126
+| 143
 | FishingBait
 | $item_fishingbait
 | Fishing bait
@@ -3123,9 +3432,7 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 0 + 0 = 0
 | 50
 |-
-|}
-
-{| class="wikitable"
+|}{| class="wikitable"
 |+ Items
 ! Index
 ! Prefab Name
@@ -3138,7 +3445,17 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 ! Max Quality
 |-
 
-| 0
+| 3
+| Acorn
+| $item_oakseeds
+| Acorns
+| Material
+| True
+| None
+| 100
+| 1
+|-
+| 4
 | Amber
 | $item_amber
 | Amber
@@ -3148,7 +3465,7 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 20
 | 1
 |-
-| 1
+| 5
 | AmberPearl
 | $item_amberpearl
 | Amber pearl
@@ -3158,7 +3475,7 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 50
 | 1
 |-
-| 2
+| 6
 | AncientSeed
 | $item_ancientseed
 | Ancient seed
@@ -3168,7 +3485,7 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 50
 | 1
 |-
-| 35
+| 41
 | Barley
 | $item_barley
 | Barley
@@ -3178,7 +3495,7 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 100
 | 1
 |-
-| 36
+| 42
 | BarleyFlour
 | $item_barleyflour
 | Barley flour
@@ -3188,7 +3505,7 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 20
 | 1
 |-
-| 38
+| 44
 | BarleyWineBase
 | $item_barleywinebase
 | Barley wine base: Fire resistance
@@ -3198,7 +3515,7 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 1
 | 1
 |-
-| 40
+| 47
 | Beard1
 | $customization_beard01
 | Long 1
@@ -3208,7 +3525,7 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 1
 | 1
 |-
-| 41
+| 48
 | Beard10
 | $customization_beard10
 | Braided 4
@@ -3218,7 +3535,7 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 1
 | 1
 |-
-| 42
+| 49
 | Beard2
 | $customization_beard02
 | Long 2
@@ -3228,7 +3545,7 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 1
 | 1
 |-
-| 43
+| 50
 | Beard3
 | $customization_beard03
 | Short 1
@@ -3238,7 +3555,7 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 1
 | 1
 |-
-| 44
+| 51
 | Beard4
 | $customization_beard04
 | Short 2
@@ -3248,7 +3565,7 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 1
 | 1
 |-
-| 45
+| 52
 | Beard5
 | $customization_beard05
 | Braided 1
@@ -3258,7 +3575,7 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 1
 | 1
 |-
-| 46
+| 53
 | Beard6
 | $customization_beard06
 | Braided 2
@@ -3268,7 +3585,7 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 1
 | 1
 |-
-| 47
+| 54
 | Beard7
 | $customization_beard07
 | Short 3
@@ -3278,7 +3595,7 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 1
 | 1
 |-
-| 48
+| 55
 | Beard8
 | $customization_beard08
 | Thick 1
@@ -3288,7 +3605,7 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 1
 | 1
 |-
-| 49
+| 56
 | Beard9
 | $customization_beard09
 | Braided 3
@@ -3298,7 +3615,7 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 1
 | 1
 |-
-| 50
+| 57
 | BeardNone
 | $customization_nobeard
 | No beard
@@ -3308,7 +3625,7 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 1
 | 1
 |-
-| 51
+| 58
 | BeechSeeds
 | $item_beechseeds
 | Beech seeds
@@ -3318,7 +3635,7 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 100
 | 1
 |-
-| 52
+| 59
 | BeltStrength
 | $item_beltstrength
 | Megingjord
@@ -3328,7 +3645,17 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 1
 | 1
 |-
-| 53
+| 60
+| BirchSeeds
+| $item_birchseeds
+| Birch seeds
+| Material
+| True
+| None
+| 100
+| 1
+|-
+| 61
 | BlackMetal
 | $item_blackmetal
 | Black metal
@@ -3338,7 +3665,7 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 30
 | 1
 |-
-| 54
+| 62
 | BlackMetalScrap
 | $item_blackmetalscrap
 | Black metal scrap
@@ -3348,7 +3675,7 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 30
 | 1
 |-
-| 57
+| 67
 | Bloodbag
 | $item_bloodbag
 | Bloodbag
@@ -3358,7 +3685,7 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 50
 | 1
 |-
-| 62
+| 73
 | BoneFragments
 | $item_bonefragments
 | Bone fragments
@@ -3368,7 +3695,17 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 50
 | 1
 |-
-| 72
+| 83
+| BreadDough
+| $item_breaddough
+| Bread dough
+| Material
+| True
+| None
+| 20
+| 1
+|-
+| 84
 | Bronze
 | $item_bronze
 | Bronze
@@ -3378,7 +3715,7 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 30
 | 1
 |-
-| 73
+| 85
 | BronzeNails
 | $item_bronzenails
 | Bronze nails
@@ -3388,7 +3725,7 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 100
 | 1
 |-
-| 82
+| 94
 | CarrotSeeds
 | $item_carrotseeds
 | Carrot seeds
@@ -3398,7 +3735,7 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 100
 | 1
 |-
-| 84
+| 96
 | Chain
 | $item_chain
 | Chain
@@ -3408,7 +3745,7 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 50
 | 1
 |-
-| 85
+| 97
 | Chitin
 | $item_chitin
 | Chitin
@@ -3418,7 +3755,7 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 50
 | 1
 |-
-| 88
+| 100
 | Coal
 | $item_coal
 | Coal
@@ -3428,7 +3765,7 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 50
 | 1
 |-
-| 89
+| 101
 | Coins
 | $item_coins
 | Coins
@@ -3438,7 +3775,7 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 999
 | 1
 |-
-| 92
+| 106
 | Copper
 | $item_copper
 | Copper
@@ -3448,7 +3785,7 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 30
 | 1
 |-
-| 93
+| 107
 | CopperOre
 | $item_copperore
 | Copper ore
@@ -3458,7 +3795,7 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 30
 | 1
 |-
-| 94
+| 108
 | CryptKey
 | $item_cryptkey
 | Swamp key
@@ -3468,7 +3805,7 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 1
 | 1
 |-
-| 95
+| 109
 | Crystal
 | $item_crystal
 | Crystal
@@ -3478,7 +3815,7 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 50
 | 1
 |-
-| 96
+| 110
 | Cultivator
 | $item_cultivator
 | Cultivator
@@ -3488,7 +3825,7 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 1
 | 3
 |-
-| 97
+| 111
 | Dandelion
 | $item_dandelion
 | Dandelion
@@ -3498,7 +3835,7 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 50
 | 1
 |-
-| 99
+| 113
 | DeerHide
 | $item_deerhide
 | Deer hide
@@ -3508,7 +3845,17 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 50
 | 1
 |-
-| 107
+| 114
+| DeerMeat
+| $item_deer_meat
+| Deer meat
+| Material
+| True
+| None
+| 20
+| 1
+|-
+| 123
 | DragonEgg
 | $item_dragonegg
 | Dragon egg
@@ -3518,7 +3865,7 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 1
 | 1
 |-
-| 108
+| 124
 | DragonTear
 | $item_dragontear
 | Dragon tear
@@ -3528,7 +3875,7 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 50
 | 1
 |-
-| 117
+| 133
 | ElderBark
 | $item_elderbark
 | Ancient bark
@@ -3538,7 +3885,7 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 50
 | 1
 |-
-| 118
+| 134
 | Entrails
 | $item_entrails
 | Entrails
@@ -3548,7 +3895,7 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 50
 | 1
 |-
-| 119
+| 136
 | Feathers
 | $item_feathers
 | Feathers
@@ -3558,7 +3905,7 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 50
 | 1
 |-
-| 123
+| 140
 | FineWood
 | $item_finewood
 | Fine wood
@@ -3568,7 +3915,7 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 50
 | 1
 |-
-| 124
+| 141
 | FirCone
 | $item_fircone
 | Fir cone
@@ -3578,7 +3925,7 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 100
 | 1
 |-
-| 128
+| 145
 | FishRaw
 | $item_fish_raw
 | Raw fish
@@ -3588,7 +3935,7 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 20
 | 1
 |-
-| 130
+| 147
 | Flametal
 | $item_flametal
 | Flametal
@@ -3598,7 +3945,7 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 30
 | 1
 |-
-| 131
+| 148
 | FlametalOre
 | $item_flametalore
 | Flametal ore
@@ -3608,7 +3955,7 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 30
 | 1
 |-
-| 132
+| 149
 | Flax
 | $item_flax
 | Flax
@@ -3618,7 +3965,7 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 100
 | 1
 |-
-| 133
+| 150
 | Flint
 | $item_flint
 | Flint
@@ -3628,7 +3975,7 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 30
 | 1
 |-
-| 134
+| 151
 | FreezeGland
 | $item_freezegland
 | Freeze gland
@@ -3638,7 +3985,7 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 50
 | 1
 |-
-| 147
+| 164
 | GoblinBrute_LegBones
 | Iron plate armor
 | Iron plate armor
@@ -3648,7 +3995,7 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 1
 | 4
 |-
-| 164
+| 181
 | GoblinShaman_Staff_Bones
 | Club
 | Club
@@ -3658,7 +4005,7 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 1
 | 1
 |-
-| 165
+| 182
 | GoblinShaman_Staff_Feathers
 | Club
 | Club
@@ -3668,7 +4015,7 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 1
 | 1
 |-
-| 170
+| 187
 | GoblinTotem
 | $item_goblintotem
 | Fuling totem
@@ -3678,7 +4025,7 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 30
 | 1
 |-
-| 176
+| 193
 | GreydwarfEye
 | $item_greydwarfeye
 | Greydwarf eye
@@ -3688,7 +4035,7 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 50
 | 1
 |-
-| 178
+| 195
 | Guck
 | $item_guck
 | Guck
@@ -3698,7 +4045,7 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 50
 | 1
 |-
-| 179
+| 196
 | Hair1
 | $customization_hair01
 | Ponytail 1
@@ -3708,7 +4055,7 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 1
 | 1
 |-
-| 180
+| 197
 | Hair10
 | $customization_hair10
 | Side Swept 2
@@ -3718,7 +4065,7 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 1
 | 1
 |-
-| 181
+| 198
 | Hair11
 | $customization_hair11
 | Braided 2
@@ -3728,7 +4075,7 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 1
 | 1
 |-
-| 182
+| 199
 | Hair12
 | $customization_hair12
 | Braided 3
@@ -3738,7 +4085,7 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 1
 | 1
 |-
-| 183
+| 200
 | Hair13
 | $customization_hair13
 | Braided 4
@@ -3748,7 +4095,7 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 1
 | 1
 |-
-| 184
+| 201
 | Hair14
 | $customization_hair14
 | Side Swept 3
@@ -3758,7 +4105,7 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 1
 | 1
 |-
-| 185
+| 202
 | Hair2
 | $customization_hair02
 | Ponytail 2
@@ -3768,7 +4115,7 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 1
 | 1
 |-
-| 186
+| 203
 | Hair3
 | $customization_hair03
 | Braided 1
@@ -3778,7 +4125,7 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 1
 | 1
 |-
-| 187
+| 204
 | Hair4
 | $customization_hair04
 | Ponytail 3
@@ -3788,7 +4135,7 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 1
 | 1
 |-
-| 188
+| 205
 | Hair5
 | $customization_hair05
 | Short 1
@@ -3798,7 +4145,7 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 1
 | 1
 |-
-| 189
+| 206
 | Hair6
 | $customization_hair06
 | Long 1
@@ -3808,7 +4155,7 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 1
 | 1
 |-
-| 190
+| 207
 | Hair7
 | $customization_hair07
 | Ponytail 4
@@ -3818,7 +4165,7 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 1
 | 1
 |-
-| 191
+| 208
 | Hair8
 | $customization_hair08
 | Short 2
@@ -3828,7 +4175,7 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 1
 | 1
 |-
-| 192
+| 209
 | Hair9
 | $customization_hair09
 | Side Swept 1
@@ -3838,7 +4185,7 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 1
 | 1
 |-
-| 193
+| 210
 | HairNone
 | $customization_nohair
 | No hair
@@ -3848,7 +4195,7 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 1
 | 1
 |-
-| 194
+| 211
 | Hammer
 | $item_hammer
 | Hammer
@@ -3858,7 +4205,7 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 1
 | 3
 |-
-| 195
+| 212
 | HardAntler
 | $item_hardantler
 | Hard antler
@@ -3868,7 +4215,7 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 50
 | 1
 |-
-| 208
+| 226
 | Hoe
 | $item_hoe
 | Hoe
@@ -3878,7 +4225,7 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 1
 | 3
 |-
-| 211
+| 229
 | Iron
 | $item_iron
 | Iron
@@ -3888,7 +4235,7 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 30
 | 1
 |-
-| 212
+| 230
 | IronNails
 | $item_ironnails
 | Iron nails
@@ -3898,7 +4245,7 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 100
 | 1
 |-
-| 213
+| 231
 | IronOre
 | $item_ironore
 | Iron ore
@@ -3908,7 +4255,7 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 30
 | 1
 |-
-| 214
+| 232
 | IronScrap
 | $item_ironscrap
 | Scrap iron
@@ -3918,7 +4265,7 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 30
 | 1
 |-
-| 219
+| 239
 | LeatherScraps
 | $item_leatherscraps
 | Leather scraps
@@ -3928,7 +4275,7 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 50
 | 1
 |-
-| 221
+| 241
 | LinenThread
 | $item_linenthread
 | Linen thread
@@ -3938,7 +4285,7 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 50
 | 1
 |-
-| 224
+| 244
 | LoxMeat
 | $item_loxmeat
 | Lox meat
@@ -3948,7 +4295,7 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 20
 | 1
 |-
-| 225
+| 245
 | LoxPelt
 | $item_loxpelt
 | Lox pelt
@@ -3958,7 +4305,17 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 50
 | 1
 |-
-| 231
+| 247
+| LoxPieUncooked
+| $item_loxpie_uncooked
+| Unbaked lox pie
+| Material
+| True
+| None
+| 10
+| 1
+|-
+| 252
 | MeadBaseFrostResist
 | $item_meadbasefrostresist
 | Mead base: Frost resistance
@@ -3968,7 +4325,7 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 1
 | 1
 |-
-| 232
+| 253
 | MeadBaseHealthMedium
 | $item_meadbasehealth_medium
 | Mead base: Medium healing
@@ -3978,7 +4335,7 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 1
 | 1
 |-
-| 233
+| 254
 | MeadBaseHealthMinor
 | $item_meadbasehealth
 | Mead base: Minor healing
@@ -3988,7 +4345,7 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 1
 | 1
 |-
-| 234
+| 255
 | MeadBasePoisonResist
 | $item_meadbasepoisonresist
 | Mead base: Poison resistance
@@ -3998,7 +4355,7 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 1
 | 1
 |-
-| 235
+| 256
 | MeadBaseStaminaMedium
 | $item_meadbasestamina_medium
 | Mead base: Medium stamina
@@ -4008,7 +4365,7 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 1
 | 1
 |-
-| 236
+| 257
 | MeadBaseStaminaMinor
 | $item_meadbasestamina
 | Mead base: Minor stamina
@@ -4018,7 +4375,7 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 1
 | 1
 |-
-| 237
+| 258
 | MeadBaseTasty
 | $item_meadbasetasty
 | Mead base: Tasty
@@ -4028,7 +4385,7 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 1
 | 1
 |-
-| 249
+| 271
 | NeckTail
 | $item_necktail
 | Neck tail
@@ -4038,7 +4395,7 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 50
 | 1
 |-
-| 251
+| 273
 | Needle
 | $item_needle
 | Needle
@@ -4048,7 +4405,7 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 50
 | 1
 |-
-| 252
+| 274
 | Obsidian
 | $item_obsidian
 | Obsidian
@@ -4058,7 +4415,17 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 50
 | 1
 |-
-| 253
+| 276
+| OnionSeeds
+| $item_onionseeds
+| Onion seeds
+| Material
+| True
+| None
+| 100
+| 1
+|-
+| 278
 | Ooze
 | $item_ooze
 | Ooze
@@ -4068,7 +4435,7 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 50
 | 1
 |-
-| 258
+| 283
 | PineCone
 | $item_pinecone
 | Pine cone
@@ -4078,7 +4445,7 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 100
 | 1
 |-
-| 260
+| 286
 | QueenBee
 | $item_queenbee
 | Queen bee
@@ -4088,17 +4455,17 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 20
 | 1
 |-
-| 263
+| 289
 | RawMeat
-| $item_meat_raw
-| Raw meat
+| $item_boar_meat
+| Boar meat
 | Material
 | True
 | None
 | 20
 | 1
 |-
-| 264
+| 290
 | Resin
 | $item_resin
 | Resin
@@ -4108,7 +4475,17 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 50
 | 1
 |-
-| 265
+| 291
+| Root
+| $item_root
+| Root
+| Material
+| True
+| None
+| 50
+| 1
+|-
+| 292
 | RoundLog
 | $item_roundlog
 | Core wood
@@ -4118,7 +4495,7 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 50
 | 1
 |-
-| 266
+| 293
 | Ruby
 | $item_ruby
 | Ruby
@@ -4128,7 +4505,17 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 20
 | 1
 |-
-| 270
+| 294
+| SaddleLox
+| $item_saddlelox
+| Lox saddle
+| Misc
+| True
+| None
+| 1
+| 1
+|-
+| 298
 | SerpentMeat
 | $item_serpentmeat
 | Serpent meat
@@ -4138,7 +4525,7 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 50
 | 1
 |-
-| 272
+| 300
 | SerpentScale
 | $item_serpentscale
 | Serpent scale
@@ -4148,7 +4535,7 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 50
 | 1
 |-
-| 274
+| 302
 | SharpeningStone
 | $item_sharpeningstone
 | Sharpening stone
@@ -4158,7 +4545,7 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 20
 | 1
 |-
-| 286
+| 317
 | Silver
 | $item_silver
 | Silver
@@ -4168,7 +4555,7 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 30
 | 1
 |-
-| 287
+| 318
 | SilverNecklace
 | $item_silvernecklace
 | Silver Necklace
@@ -4178,7 +4565,7 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 20
 | 1
 |-
-| 288
+| 319
 | SilverOre
 | $item_silverore
 | Silver ore
@@ -4188,7 +4575,7 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 30
 | 1
 |-
-| 302
+| 334
 | Stone
 | $item_stone
 | Stone
@@ -4198,7 +4585,7 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 50
 | 1
 |-
-| 311
+| 343
 | SurtlingCore
 | $item_surtlingcore
 | Surtling core
@@ -4208,7 +4595,17 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 10
 | 1
 |-
-| 321
+| 352
+| Tar
+| $item_tar
+| Tar
+| Material
+| True
+| None
+| 50
+| 1
+|-
+| 354
 | Thistle
 | $item_thistle
 | Thistle
@@ -4218,7 +4615,17 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 50
 | 1
 |-
-| 322
+| 355
+| Thunderstone
+| $item_thunderstone
+| Thunder stone
+| Material
+| True
+| None
+| 20
+| 1
+|-
+| 356
 | Tin
 | $item_tin
 | Tin
@@ -4228,7 +4635,7 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 30
 | 1
 |-
-| 323
+| 357
 | TinOre
 | $item_tinore
 | Tin ore
@@ -4238,7 +4645,7 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 30
 | 1
 |-
-| 330
+| 364
 | TrollHide
 | $item_trollhide
 | Troll hide
@@ -4248,7 +4655,17 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 20
 | 1
 |-
-| 331
+| 365
+| TrophyAbomination
+| $item_trophy_abomination
+| Abomination trophy
+| Trophie
+| True
+| None
+| 20
+| 1
+|-
+| 366
 | TrophyBlob
 | $item_trophy_blob
 | Blob trophy
@@ -4258,7 +4675,7 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 20
 | 1
 |-
-| 332
+| 367
 | TrophyBoar
 | $item_trophy_boar
 | Boar trophy
@@ -4268,7 +4685,7 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 20
 | 1
 |-
-| 333
+| 368
 | TrophyBonemass
 | $item_trophy_bonemass
 | Bonemass trophy
@@ -4278,7 +4695,7 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 20
 | 1
 |-
-| 334
+| 369
 | TrophyDeathsquito
 | $item_trophy_deathsquito
 | Deathsquito trophy
@@ -4288,7 +4705,7 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 20
 | 1
 |-
-| 335
+| 370
 | TrophyDeer
 | $item_trophy_deer
 | Deer trophy
@@ -4298,7 +4715,7 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 20
 | 1
 |-
-| 336
+| 371
 | TrophyDragonQueen
 | $item_trophy_dragonqueen
 | Moder trophy
@@ -4308,7 +4725,7 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 20
 | 1
 |-
-| 337
+| 372
 | TrophyDraugr
 | $item_trophy_draugr
 | Draugr trophy
@@ -4318,7 +4735,7 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 20
 | 1
 |-
-| 338
+| 373
 | TrophyDraugrElite
 | $item_trophy_draugrelite
 | Draugr Elite trophy
@@ -4328,7 +4745,7 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 20
 | 1
 |-
-| 339
+| 374
 | TrophyDraugrFem
 | $item_trophy_draugr
 | Draugr trophy
@@ -4338,7 +4755,7 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 20
 | 1
 |-
-| 340
+| 375
 | TrophyEikthyr
 | $item_trophy_eikthyr
 | Eikthyr trophy
@@ -4348,7 +4765,7 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 20
 | 1
 |-
-| 341
+| 376
 | TrophyFenring
 | $item_trophy_fenring
 | Fenring trophy
@@ -4358,7 +4775,7 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 20
 | 1
 |-
-| 342
+| 377
 | TrophyForestTroll
 | $item_trophy_troll
 | Troll trophy
@@ -4368,7 +4785,7 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 20
 | 1
 |-
-| 343
+| 378
 | TrophyFrostTroll
 | $item_trophy_troll
 | Troll trophy
@@ -4378,7 +4795,7 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 20
 | 1
 |-
-| 344
+| 379
 | TrophyGoblin
 | $item_trophy_goblin
 | Fuling trophy
@@ -4388,7 +4805,7 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 20
 | 1
 |-
-| 345
+| 380
 | TrophyGoblinBrute
 | $item_trophy_goblinbrute
 | Fuling berserker trophy
@@ -4398,7 +4815,7 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 20
 | 1
 |-
-| 346
+| 381
 | TrophyGoblinKing
 | $item_trophy_goblinking
 | Yagluth trophy
@@ -4408,7 +4825,7 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 20
 | 1
 |-
-| 347
+| 382
 | TrophyGoblinShaman
 | $item_trophy_goblinshaman
 | Fuling shaman trophy
@@ -4418,7 +4835,7 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 20
 | 1
 |-
-| 348
+| 383
 | TrophyGreydwarf
 | $item_trophy_greydwarf
 | Greydwarf trophy
@@ -4428,7 +4845,7 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 20
 | 1
 |-
-| 349
+| 384
 | TrophyGreydwarfBrute
 | $item_trophy_greydwarfbrute
 | Greydwarf Brute trophy
@@ -4438,7 +4855,7 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 20
 | 1
 |-
-| 350
+| 385
 | TrophyGreydwarfShaman
 | $item_trophy_greydwarfshaman
 | Greydwarf Shaman trophy
@@ -4448,7 +4865,17 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 20
 | 1
 |-
-| 351
+| 386
+| TrophyGrowth
+| $item_trophy_growth
+| Growth trophy
+| Trophie
+| True
+| None
+| 20
+| 1
+|-
+| 387
 | TrophyHatchling
 | $item_trophy_hatchling
 | Drake trophy
@@ -4458,7 +4885,7 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 20
 | 1
 |-
-| 352
+| 388
 | TrophyLeech
 | $item_trophy_leech
 | Leech trophy
@@ -4468,7 +4895,7 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 20
 | 1
 |-
-| 353
+| 389
 | TrophyLox
 | $item_trophy_lox
 | Lox trophy
@@ -4478,7 +4905,7 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 20
 | 1
 |-
-| 354
+| 390
 | TrophyNeck
 | $item_trophy_neck
 | Neck trophy
@@ -4488,17 +4915,17 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 20
 | 1
 |-
-| 355
+| 391
 | TrophySerpent
 | $item_trophy_serpent
 | Serpent trophy
 | Trophie
 | True
 | None
-| 0
+| 20
 | 1
 |-
-| 356
+| 392
 | TrophySGolem
 | $item_trophy_sgolem
 | Stone Golem trophy
@@ -4508,7 +4935,7 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 20
 | 1
 |-
-| 357
+| 393
 | TrophySkeleton
 | $item_trophy_skeleton
 | Skeleton trophy
@@ -4518,7 +4945,7 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 20
 | 1
 |-
-| 358
+| 394
 | TrophySkeletonPoison
 | $item_trophy_skeletonpoison
 | Rancid remains trophy
@@ -4528,7 +4955,7 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 20
 | 1
 |-
-| 359
+| 395
 | TrophySurtling
 | $item_trophy_surtling
 | Surtling trophy
@@ -4538,7 +4965,7 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 20
 | 1
 |-
-| 360
+| 396
 | TrophyTheElder
 | $item_trophy_elder
 | The Elder trophy
@@ -4548,7 +4975,7 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 20
 | 1
 |-
-| 361
+| 397
 | TrophyWolf
 | $item_trophy_wolf
 | Wolf trophy
@@ -4558,7 +4985,7 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 20
 | 1
 |-
-| 362
+| 398
 | TrophyWraith
 | $item_trophy_wraith
 | Wraith trophy
@@ -4568,7 +4995,7 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 20
 | 1
 |-
-| 363
+| 399
 | Turnip
 | $item_turnip
 | Turnip
@@ -4578,7 +5005,7 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 50
 | 1
 |-
-| 364
+| 400
 | TurnipSeeds
 | $item_turnipseeds
 | Turnip seeds
@@ -4588,7 +5015,7 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 100
 | 1
 |-
-| 366
+| 402
 | VegvisirShard_Bonemass
 | Yagluth thing
 | Yagluth thing
@@ -4598,7 +5025,7 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 30
 | 1
 |-
-| 367
+| 403
 | Wishbone
 | $item_wishbone
 | Wishbone
@@ -4608,7 +5035,7 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 1
 | 1
 |-
-| 368
+| 404
 | WitheredBone
 | $item_witheredbone
 | Withered bone
@@ -4618,7 +5045,7 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 30
 | 1
 |-
-| 372
+| 408
 | WolfFang
 | $item_wolffang
 | Wolf fang
@@ -4628,7 +5055,17 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 50
 | 1
 |-
-| 373
+| 410
+| WolfMeat
+| $item_wolf_meat
+| Wolf meat
+| Material
+| True
+| None
+| 20
+| 1
+|-
+| 412
 | WolfPelt
 | $item_wolfpelt
 | Wolf pelt
@@ -4638,7 +5075,7 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 50
 | 1
 |-
-| 374
+| 413
 | Wood
 | $item_wood
 | Wood
@@ -4648,7 +5085,7 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 50
 | 1
 |-
-| 376
+| 415
 | YagluthDrop
 | Yagluth thing
 | Yagluth thing
@@ -4658,7 +5095,7 @@ https://gist.github.com/xiaoxiao921/8abb6db619bf7df338a8aa14df570c1f
 | 30
 | 1
 |-
-| 377
+| 416
 | YmirRemains
 | $item_ymirremains
 | Ymir flesh
