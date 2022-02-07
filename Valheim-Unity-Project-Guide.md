@@ -59,7 +59,7 @@ Go to Edit -> Project Settings -> Graphics, find "Built-in Shader Settings" and 
 [[https://github.com/BlueAmulet/valheim-wiki-images/blob/main/unity_deferred.png|alt=unity_deferred]]  
 Go to Assets\Materials, select every material, and set the shader to "Standard" in the Inspector. This will make it so everything will be visible and textured.  
 [[https://github.com/BlueAmulet/valheim-wiki-images/blob/main/unity_materials.png|alt=unity_materials]]  
-If you want to open any scenes, you will have to disable the post-processing layer in Unity, since AssetRipper does not export pre-compiled shaders.  
-[[https://github.com/Valheim-Modding/Wiki/blob/main/UnityProjectGuide/unity_disable_postprocessing.png|alt=unity_disable_postprocessing]]
+Go to Window -> Package Manager and install the "Post Processing" package from Unity if you want to open any scenes.  
+[[https://github.com/Valheim-Modding/Wiki/blob/main/UnityProjectGuide/unity_install_postprocessing.png|alt=unity_install_postprocessing]]
 
 After all this you should have a working Unity Project for valheim.
