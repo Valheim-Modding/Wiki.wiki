@@ -3,12 +3,12 @@
 CREDITS: [@BlueAmulet](https://github.com/BlueAmulet/) for teaching me how to do this. [@Charlotte](https://github.com/LottieVixen) for helping me as well! [@GeranisaurusRex](https://github.com/nathangeranis) for getting me to make the guide.  
 Valheim Modding Discord: https://discord.gg/z6urRQ9XBY
 
-## Programs needed:  
-* AssetRipper 0.1.8.1 (instead of uTinyRipper): https://github.com/ds5678/AssetRipper/releases
+## Programs needed (exact version):  
+* AssetRipper 0.1.9.1 (instead of uTinyRipper): https://github.com/AssetRipper/AssetRipper/releases/tag/0.1.9.1
 * ILSpy 7.0: https://github.com/icsharpcode/ILSpy/releases/tag/v7.0
-* Unity Hub: https://unity3d.com/get-unity/download
+* Unity Hub latest: https://unity3d.com/get-unity/download
 * Unity 2019.4.31: https://unity3d.com/unity/whats-new/2019.4.31
-* BepInExPack Valheim: https://valheim.thunderstore.io/package/denikson/BepInExPack_Valheim
+* BepInExPack Valheim latest: https://valheim.thunderstore.io/package/denikson/BepInExPack_Valheim
 
 Download **AssetRipperGUI_(operating system)x64.zip** and **ILSpy\_binaries_(version).zip**. Extract both of these to their own folders.  
 Click the "Download Unity Hub" to get **UnityHubSetup.exe**.  
