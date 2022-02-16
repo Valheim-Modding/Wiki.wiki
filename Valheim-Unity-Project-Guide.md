@@ -30,7 +30,7 @@ Once you have all the Assemblies dumped into their respective folders
 Open the assembly_* folder up and delete the csproj and the properties folder
 Once you have completed this step it is safe to copy all the assembly_* folders into your Assets/scripts/ 
 Windows explorer will warn that you will be overwriting things. Click accept and let it paste into the Unity project folder  
-[[https://github.com/BlueAmulet/valheim-wiki-images/blob/main/ilspy_overwrite.png|alt=ilspy_overwrite]]
+
 
 ### Cleaning scripts
 
