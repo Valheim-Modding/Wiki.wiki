@@ -53,13 +53,10 @@ Open Unity Hub, click "Add", and select the "valheim" folder. Set the project's 
 It will ask if you want to upgrade the Project, click "Confirm". Unity will take a while as it processes all the assets. If Unity says an API Update is Required, click "I Made a Backup. Go Ahead!"
 
 ### Shaders
-AssetRipper does not handle shaders properly and will lead to several shader related errors, and invisible/pink objects.  
 There are some additional steps we should take to make the Unity project more usable.  
 Go to Edit -> Project Settings -> Graphics, find "Built-in Shader Settings" and set Deferred to "Built-in shader".  
 [[https://github.com/BlueAmulet/valheim-wiki-images/blob/main/unity_deferred.png|alt=unity_deferred]]  
-Go to Assets\Materials, select every material, and set the shader to "Standard" in the Inspector. This will make it so everything will be visible and textured.  
-[[https://github.com/BlueAmulet/valheim-wiki-images/blob/main/unity_materials.png|alt=unity_materials]]  
-Go to Window -> Package Manager and install the "Post Processing" package from Unity if you want to open any scenes.  
+Go to Window -> Package Manager and install the "Post Processing" package from Unity.  
 [[https://github.com/Valheim-Modding/Wiki/blob/main/UnityProjectGuide/unity_install_postprocessing.png|alt=unity_install_postprocessing]]
 
 After all this you should have a working Unity Project for valheim.
