@@ -25,12 +25,8 @@ Open ILSpy.exe and set it to `C# 7.3 / VS 2017.7`.
 [[https://github.com/BlueAmulet/valheim-wiki-images/blob/main/ilspy_settings.png|alt=ilspy_settings]]  
 Select all Assemblies in the list if any, right click, and click Remove. Go to Valheim's Managed folder, and drag all the dlls starting with assembly_ (not Assembly-CSharp.dll) into ILSpy's Assemblies list.  
 Go to "denikson-BepInExPack\_Valheim\BepInExPack\_Valheim\unstripped_corlib" and drag "mscorlib.dll" to the Assemblies list.  
-Select all assemblies starting with "assembly_", right click and click "Save Code". Save the "Solution.sln" to a temporary folder I like to put mine in a Folder I made called "Assemblies" on my desktop. This allows for easy updating of scripts in my projects. 
-Once you have all the Assemblies dumped into their respective folders 
-Open the assembly_* folder up and delete the csproj and the properties folder
-Once you have completed this step it is safe to copy all the assembly_* folders into your Assets/scripts/ 
-Windows explorer will warn that you will be overwriting things. Click accept and let it paste into the Unity project folder  
-
+Select all assemblies starting with "assembly_", right click and click "Save Code". Save the "Solution.sln" to your "valheim\Assets\Scripts" folder. ILSpy will complain the target folder is not empty and that files will be overwritten, this is exactly what we want, so click Yes.  
+[[https://github.com/BlueAmulet/valheim-wiki-images/blob/main/ilspy_overwrite.png|alt=ilspy_overwrite]]
 
 ### Cleaning scripts
 
@@ -61,6 +57,10 @@ There are some additional steps we should take to make the Unity project more us
 Go to Edit -> Project Settings -> Graphics, find "Built-in Shader Settings" and set Deferred to "Built-in shader".  
 [[https://github.com/BlueAmulet/valheim-wiki-images/blob/main/unity_deferred.png|alt=unity_deferred]]  
 Go to Window -> Package Manager and install the "Post Processing" package from Unity.  
-[[https://github.com/Valheim-Modding/Wiki/blob/main/UnityProjectGuide/unity_install_postprocessing.png|alt=unity_install_postprocessing]]
+[[https://github.com/Valheim-Modding/Wiki/blob/main/UnityProjectGuide/unity_install_postprocessing.png|alt=unity_install_postprocessing]]  
+Open `Assets/Scene/Scenes/start`, locate the `Main Camera` GameObject and remove the following components from it: `Camera Effects`, `Depth Of Field`, `SunShafts`, `PostProcessing` and save the scene  
+[[https://github.com/Valheim-Modding/Wiki/blob/main/UnityProjectGuide/unity_camera_start.png|alt=unity_camera_start]]  
+Do the same in `Assets/Scene/Scenes/main`  
+[[https://github.com/Valheim-Modding/Wiki/blob/main/UnityProjectGuide/unity_camera_main.png|alt=unity_camera_main]]  
 
 After all this you should have a working Unity Project for valheim.
