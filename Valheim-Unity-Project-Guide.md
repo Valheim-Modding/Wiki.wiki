@@ -25,7 +25,11 @@ Open ILSpy.exe and set it to `C# 7.3 / VS 2017.7`.
 [[https://github.com/BlueAmulet/valheim-wiki-images/blob/main/ilspy_settings.png|alt=ilspy_settings]]  
 Select all Assemblies in the list if any, right click, and click Remove. Go to Valheim's Managed folder, and drag all the dlls starting with assembly_ (not Assembly-CSharp.dll) into ILSpy's Assemblies list.  
 Go to "denikson-BepInExPack\_Valheim\BepInExPack\_Valheim\unstripped_corlib" and drag "mscorlib.dll" to the Assemblies list.  
-Select all assemblies starting with "assembly_", right click and click "Save Code". Save the "Solution.sln" to your "valheim\Assets\Scripts" folder. ILSpy will complain the target folder is not empty and that files will be overwritten, this is exactly what we want, so click Yes.  
+Select all assemblies starting with "assembly_", right click and click "Save Code". Save the "Solution.sln" to a temporary folder I like to put mine in a Folder I made called "Assemblies" on my desktop. This allows for easy updating of scripts in my projects. 
+Once you have all the Assemblies dumped into their respective folders 
+Open the assembly_* folder up and delete the csproj and the properties folder
+Once you have completed this step it is safe to copy all the assembly_* folders into your Assets/scripts/ 
+Windows explorer will warn that you will be overwriting things. Click accept and let it paste into the Unity project folder  
 [[https://github.com/BlueAmulet/valheim-wiki-images/blob/main/ilspy_overwrite.png|alt=ilspy_overwrite]]
 
 ### Cleaning scripts
