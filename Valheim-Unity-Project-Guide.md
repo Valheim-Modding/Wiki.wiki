@@ -56,6 +56,11 @@ It will ask if you want to upgrade the Project, click "Confirm". Unity will take
 There are some additional steps we should take to make the Unity project more usable.  
 Go to Edit -> Project Settings -> Graphics, find "Built-in Shader Settings" and set Deferred to "Built-in shader".  
 [[https://github.com/BlueAmulet/valheim-wiki-images/blob/main/unity_deferred.png|alt=unity_deferred]]  
+While we are here, we should provide compatibility with Vulkan. Click on "Player" found on the left-hand side. Scroll down until you see the section "Other Settings" uncheck "Auto Graphics API for Windows" and "Auto Graphics API for Linux" it should look like what we have below.
+![image](https://user-images.githubusercontent.com/80414405/154412412-c2d46532-9da7-4b8f-950a-23633290f819.png)
+Next, click the plus icon on the right and select Vulkan from the list. Notice that Linux already has Vulkan listed.
+![image](https://user-images.githubusercontent.com/80414405/154412690-b639dfdc-b6ab-4003-a462-3ccc9ee1803f.png)
+
 Go to Window -> Package Manager and install the "Post Processing" package from Unity.  
 [[https://github.com/Valheim-Modding/Wiki/blob/main/UnityProjectGuide/unity_install_postprocessing.png|alt=unity_install_postprocessing]]  
 Open `Assets/Scene/Scenes/start`, locate the `Main Camera` GameObject and remove the following components from it: `Camera Effects`, `Depth Of Field`, `SunShafts`, `PostProcessing` and save the scene  
