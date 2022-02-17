@@ -74,6 +74,8 @@ After all this you should have a working Unity Project for valheim.
 ### Custom Asset Creation Tools
 
 Like most people who have gotten this far, you plan on making your own assets to bring into the game. In order to export the prefabs into an asset bundle, you will need a tool called "Asset Bundle Browser"
-Navigate to Window -> Package Manager and install the "Asset Bundle Browser" package from Unity. This allows for us to click on our prefabs in the object viewer window and add them to an asset bundle to be exported.
+
+Navigate to Window -> Package Manager and install the "Asset Bundle Browser" package from Unity. This allows for us to click on our prefabs in the object viewer window and add them to an asset bundle to be exported. This can later be found by going back to Window -> "Asset Bundle Browser"
 
 ![image](https://user-images.githubusercontent.com/80414405/154413873-c9c65265-b54b-47b6-89af-388cd0c95eba.png)
+
