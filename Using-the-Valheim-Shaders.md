@@ -74,8 +74,37 @@ After this I can compile my asset bundle and go to my preferred IDE and start wo
 # Code Portion
 ***
 
+You will need to install the NuGet package ILRepack.Lib.MSBuild.Task
+
+This will enable you to repack the ShaderReplacer.dll into your mod once it is compiled 
 
 
+Once you have added that NuGet package you should then copy ShaderReplacer.dll into your project 
+![image](https://user-images.githubusercontent.com/67915879/163571681-00a81038-254b-4d58-bfa6-8108bc0140be.png)
+
+For easy copying I have set it as a reference in order to ensure the dll gets copied to my build directory every build
+![image](https://user-images.githubusercontent.com/67915879/163572510-de1bb1f9-78bb-4b12-877e-74368921d004.png)
+
+
+
+Once you have completed those steps create a file called ILRepack.targets in the root of your project folder
+![image](https://user-images.githubusercontent.com/67915879/163571803-288d2fb7-d6e7-4d1b-86e1-2a18d95d276c.png)
+
+
+paste the following code into that file 
+
+`<?xml version="1.0" encoding="utf-8"?>
+<Project xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+    <Target Name="ILRepacker" AfterTargets="Build">
+        <ItemGroup>
+            <InputAssemblies Include="$(TargetPath)" />
+            <InputAssemblies Include="$(OutputPath)\ShaderReplacer.dll" />
+        </ItemGroup>
+        <ILRepack Parallel="true" DebugInfo="true" Internalize="true" InputAssemblies="@(InputAssemblies)" OutputFile="$(TargetPath)" TargetKind="SameAsPrimaryAssembly" LibraryPath="$(OutputPath)" />
+    </Target>
+</Project>`
+
+and shader replacer will be working for you :D 
 
 
 
