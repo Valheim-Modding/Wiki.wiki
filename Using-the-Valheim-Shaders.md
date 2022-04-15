@@ -1,0 +1,82 @@
+# Using Valheim's built in shaders 
+
+***
+
+
+Sometimes in your modding adventures you might wish to use one of Valheims custom built shaders to complete the in game feel of your object
+
+A few of the shaders I have found myself using often are the Custom/Creature, Custom/Piece, Custom/LitParticles
+
+
+So I have written a tool that will allow us to actually make use of these shaders by applying them at runtime to your objects. 
+
+
+This tool comes in the format of a .dll file that will serve a dual purpose:
+1. Will be used in your unity project as a reference on your GameObjects
+2. Will be repacked inside your mod so your GameObjects know how to find the script reference.
+
+
+## Unity Portion
+***
+
+First you will need to download the attached ShaderReplacer.dll file and drag and drop it into your Unity project folder. I chose to put mine into the folder called Assemblies where I keep all my Valheim assemblies (some of you use a scripts folder instead of the assemblies, this technique will work with your style as well)
+
+![image](https://user-images.githubusercontent.com/67915879/163570248-3d0f0c9c-0a3f-400d-9f06-0528faaf363f.png)
+
+As you can see The ShaderReplacer.dll is now in my unity project and it looks like I can fold it down to see the script contents of the dll 
+
+![image](https://user-images.githubusercontent.com/67915879/163570322-9b5a7749-ff5b-4a8d-a740-d278e900dac2.png)
+
+
+Now we have our tool placed in Unity. Lets use it!
+
+For my Example I am working with a weapon item, 
+Weapons in Valheim use the Custom/Creature shader (idk why) 
+You will notice in Unity the object looks VERY off.... that is because the shaders that get exported with asset ripper are merely dummy shaders. They do not actually contain the code to compile into the custom shader that we see in game 
+
+so with that in mind your Unity Preview will look very off 
+
+Let's apply ShaderReplacer to our object
+The way That I am choosing to do this in my object is to find the first rendered item that uses a shader I wish to apply 
+In my hierarchy that is BronzeCestus
+![image](https://user-images.githubusercontent.com/67915879/163570901-3578ab34-86be-44da-a534-87d5faa8ced6.png)
+
+I will go to the "Add Component" button and then choose ShaderReplacer
+![image](https://user-images.githubusercontent.com/67915879/163570974-2ac25b0f-c356-4a13-8937-0a15ea78d54d.png)
+
+
+Once this component is added we need to tell it the total count of Renderer's to use (in my case I have 2 objects so that's 2x renderers an object that goes on left hand and right hand all within my hierarchy) 
+![image](https://user-images.githubusercontent.com/67915879/163571100-c31d95a0-0057-4eb0-940b-5b10a8ab39a6.png)
+
+Next I will click this radio button to the right hand side of each element slot
+![image](https://user-images.githubusercontent.com/67915879/163571132-9826714b-72e6-405f-9725-5804dbbee990.png)
+
+
+You should see a window similar to this pop up
+
+![image](https://user-images.githubusercontent.com/67915879/163571173-d6ba385d-f9ff-43c5-9c09-837374dc49f9.png)
+
+
+Since we are selecting from our own hierarchy we can know that there is 3 renderers 
+
+1x for when the object is on the ground (I dont care about this one) 
+
+and 2x for when the object is worn by player (1 for left hand 1 for right hand) 
+
+So I will elect BronzeCestus and BrnozeCestus.001 as the renderers for my ShaderReplacer as they are the actual in game objects I need the shader replaced on. 
+![image](https://user-images.githubusercontent.com/67915879/163571372-eb8e7567-a61a-4d8e-8042-a05936cbda03.png)
+
+Now you can see that the Component is setup within Unity
+
+After this I can compile my asset bundle and go to my preferred IDE and start working on my mod.
+
+
+# Code Portion
+***
+
+
+
+
+
+
+
