@@ -93,19 +93,20 @@ Once you have completed those steps create a file called ILRepack.targets in the
 
 paste the following code into that file 
 
-`<?xml version="1.0" encoding="utf-8"?>
-<Project xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
-    <Target Name="ILRepacker" AfterTargets="Build">
-        <ItemGroup>
-            <InputAssemblies Include="$(TargetPath)" />
-            <InputAssemblies Include="$(OutputPath)\ShaderReplacer.dll" />
-        </ItemGroup>
-        <ILRepack Parallel="true" DebugInfo="true" Internalize="true" InputAssemblies="@(InputAssemblies)" OutputFile="$(TargetPath)" TargetKind="SameAsPrimaryAssembly" LibraryPath="$(OutputPath)" />
-    </Target>
-</Project>`
+`<?xml version="1.0" encoding="utf-8"?>`
+`<Project xmlns="http://schemas.microsoft.com/developer/msbuild/2003">`
+    `<Target Name="ILRepacker" AfterTargets="Build">`
+        `<ItemGroup>`
+            `<InputAssemblies Include="$(TargetPath)" />`
+            `<InputAssemblies Include="$(OutputPath)\ShaderReplacer.dll" />`
+        `</ItemGroup>`
+        `<ILRepack Parallel="true" DebugInfo="true" Internalize="true" InputAssemblies="@(InputAssemblies)" OutputFile="$(TargetPath)" TargetKind="SameAsPrimaryAssembly" LibraryPath="$(OutputPath)" />`
+    `</Target>`
+`</Project>`
 
 and shader replacer will be working for you :D 
 
 
 
+[ShaderReplacer.zip](https://github.com/Valheim-Modding/Wiki/files/8495961/ShaderReplacer.zip)
 
