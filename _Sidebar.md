@@ -12,6 +12,7 @@
 * [Spawning System](https://github.com/Valheim-Modding/Wiki/wiki/Spawning)
 * [Keybinding Strings](https://github.com/Valheim-Modding/Wiki/wiki/Key-Binding-Strings)
 * [Item Variants](https://github.com/Valheim-Modding/Wiki/wiki/Item-Variants)
+* [Snappoints](https://github.com/Valheim-Modding/Wiki/wiki/Snappoints)
 
 ### RPC
 * [RPC Introduction and Example](https://github.com/Valheim-Modding/Wiki/wiki/Server-Validated-RPC-System)
