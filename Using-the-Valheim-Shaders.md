@@ -107,6 +107,7 @@ paste the following code into that file
 and shader replacer will be working for you :D 
 
 
+https://github.com/sbtoonz/ShaderReplacer
 
 [ShaderReplacer.zip](https://github.com/Valheim-Modding/Wiki/files/8495961/ShaderReplacer.zip)
 
