@@ -1,81 +1,153 @@
-## This is NOT a guide for modding, but a guide for getting started on custom AssetCreation for modding
+<table align="center"><tr></tr><tr><td><dl>
+<dt>:information_source: Note</dt><dd>
 
-CREDITS: [@BlueAmulet](https://github.com/BlueAmulet/) for teaching me how to do this. [@Charlotte](https://github.com/LottieVixen) for helping me as well! [@GeranisaurusRex](https://github.com/nathangeranis) for getting me to make the guide.  
-Valheim Modding Discord: https://discord.gg/z6urRQ9XBY
-
-## Programs needed (exact version):  
-* AssetRipper 0.1.9.1 (instead of uTinyRipper): https://github.com/AssetRipper/AssetRipper/releases/tag/0.1.9.1
-* ILSpy 7.0: https://github.com/icsharpcode/ILSpy/releases/tag/v7.0
-* Unity Hub latest: https://unity3d.com/get-unity/download
-* Unity 2019.4.31: https://unity3d.com/unity/whats-new/2019.4.31
-* BepInExPack Valheim latest: https://valheim.thunderstore.io/package/denikson/BepInExPack_Valheim
-
-Download **AssetRipperGUI_(operating system)x64.zip** and **ILSpy\_binaries_(version).zip**. Extract both of these to their own folders.  
-Click the "Download Unity Hub" to get **UnityHubSetup.exe**.  
-Click on "Manual Download" to get **denikson-BepInExPack_Valheim-(version).zip**  
-
-Install Unity Hub first, then go to the Unity 2019.4.31f1 page and click the "Install this version with **Unity Hub**." link.
-
-### When installing the Unity Editor through Unity Hub, no Build Support modules are needed and they can all be unchecked.
-
-## Instructions:
-Open AssetRipper.exe and drag the whole Valheim folder from Steam into it and `Export -> All files` to your desired folder. AssetRipper will create a new folder called "valheim" in the folder you chose, containing a new Unity project.  
-
-Open ILSpy.exe and set it to `C# 7.3 / VS 2017.7`.  
-[[https://github.com/BlueAmulet/valheim-wiki-images/blob/main/ilspy_settings.png|alt=ilspy_settings]]  
-Select all Assemblies in the list if any, right click, and click Remove. Go to Valheim's Managed folder, and drag all the dlls starting with assembly_ (not Assembly-CSharp.dll) into ILSpy's Assemblies list.  
-Go to "denikson-BepInExPack\_Valheim\BepInExPack\_Valheim\unstripped_corlib" and drag "mscorlib.dll" to the Assemblies list.  
-Select all assemblies starting with "assembly_", right click and click "Save Code". Save the "Solution.sln" to your "valheim\Assets\Scripts" folder. ILSpy will complain the target folder is not empty and that files will be overwritten, this is exactly what we want, so click Yes.  
-[[https://github.com/BlueAmulet/valheim-wiki-images/blob/main/ilspy_overwrite.png|alt=ilspy_overwrite]]
-
-### Cleaning scripts
-
-Now in Windows Explorer, go to the "valheim\Assets\Scripts" folder, and delete the "Solution.sln" file.
-
-Type ```*`*.cs``` into the search bar and delete each result.
-
-![](https://i.imgur.com/stJSY8d.png)
-
-Type ```Properties``` into the search bar and delete all the Properties folders in the search result.
-
-![](https://i.imgur.com/rMDPqyv.png)
-
-In your Scripts folder, search for Heightmap.cs and open the file. Remove the `[ExecuteInEditMode]` annotation from the class and save the file. This prevents an infinite loop from occurring and permanently freezing the editor when you open a scene that has the behaviour enabled.
-
-In your Scripts folder, search for Utils.cs and open the file. Change `CompressionLevel.Fastest` to `System.IO.Compression.CompressionLevel.Fastest` and save the file.
-
-In your Scripts folder, search for Terminal.cs and open the file. Remove all occurrences of `count(` (the function and 3 of its usages).
-
-### Open the project
-
-Open Unity Hub, click "Add", and select the "valheim" folder. Set the project's Unity Version to "2019.4.31f1", and open the project.  
-[[https://github.com/Valheim-Modding/Wiki/blob/main/UnityProjectGuide/unityhub_add_project.png|alt=unityhub_add_project]]  
-It will ask if you want to upgrade the Project, click "Confirm". Unity will take a while as it processes all the assets. If Unity says an API Update is Required, click "I Made a Backup. Go Ahead!"
-
-### Shaders
-There are some additional steps we should take to make the Unity project more usable.  
-Go to Edit -> Project Settings -> Graphics, find "Built-in Shader Settings" and set Deferred to "Built-in shader".  
-[[https://github.com/BlueAmulet/valheim-wiki-images/blob/main/unity_deferred.png|alt=unity_deferred]]  
-While we are here, we should provide compatibility with Vulkan. Click on "Player" found on the left-hand side. Scroll down until you see the section "Other Settings" uncheck "Auto Graphics API for Windows" and "Auto Graphics API for Linux" it should look like what we have below.
-![image](https://user-images.githubusercontent.com/80414405/154412412-c2d46532-9da7-4b8f-950a-23633290f819.png)
-Next, click the plus icon on the right and select Vulkan from the list. Notice that Linux already has Vulkan listed.
-![image](https://user-images.githubusercontent.com/80414405/154412690-b639dfdc-b6ab-4003-a462-3ccc9ee1803f.png)
-
-Go to Window -> Package Manager and install the "Post Processing" package from Unity.  
-[[https://github.com/Valheim-Modding/Wiki/blob/main/UnityProjectGuide/unity_install_postprocessing.png|alt=unity_install_postprocessing]]  
-Open `Assets/Scene/Scenes/start`, locate the `Main Camera` GameObject and remove the following components from it: `Camera Effects`, `Depth Of Field`, `SunShafts`, `PostProcessing` and save the scene  
-[[https://github.com/Valheim-Modding/Wiki/blob/main/UnityProjectGuide/unity_camera_start.png|alt=unity_camera_start]]  
-Do the same in `Assets/Scene/Scenes/main`  
-[[https://github.com/Valheim-Modding/Wiki/blob/main/UnityProjectGuide/unity_camera_main.png|alt=unity_camera_main]]  
-
-After all this you should have a working Unity Project for valheim.
+*This is **NOT** a guide for modding. It is a guide for getting started on custom asset creation for Valheim.*
+</dd></dl></td></tr></table>
 
 
-### Custom Asset Creation Tools
+## Discord
 
-Like most people who have gotten this far, you plan on making your own assets to bring into the game. In order to export the prefabs into an asset bundle, you will need a tool called "Asset Bundle Browser"
+If needed you can find more help in the [Valheim Modding Discord](https://discord.gg/z6urRQ9XBY).
 
-Navigate to Window -> Package Manager and install the "Asset Bundle Browser" package from Unity. This allows for us to click on our prefabs in the object viewer window and add them to an asset bundle to be exported. This can later be found by going back to Window -> "Asset Bundle Browser"
 
-![image](https://user-images.githubusercontent.com/80414405/154413873-c9c65265-b54b-47b6-89af-388cd0c95eba.png)
+## Prerequisites
+
+Download/install the following:
+
+1. [AssetRipperGUI 0.2.1.0](https://github.com/AssetRipper/AssetRipper/releases/tag/0.2.1.0)
+    - Under *Assets*, download <code>AssetRipperGUI_<kbd>Your Operating System</kbd>.zip</code>.
+    - Extract it somewhere for later.
+2. [Unity Hub](https://unity3d.com/get-unity/download)
+    - Click on **Download Unity Hub** and install it.
+3. [Unity 2020.3.33](https://unity3d.com/unity/whats-new/2020.3.33)
+    - Click on the link in *Install this version with <ins>Unity Hub</ins>.*.
+    - When installing Unity, you can uncheck all optional modules.
+
+
+## Unity Project for Valheim Asset Development
+
+
+<table align="center"><tr></tr><tr><td><dl>
+<dt>:information_source: Note</dt><dd>
+
+*This is a minimalistic tutorial for achieving asset creation in Valheim. It will **not** allow scene browsing or play testing.*
+
+*If you want more, follow [the advanced tutorial](#advanced-ripping-assets-for-valheim-data-mining-and-scene-viewing).*
+</dd></dl></td></tr></table>
+
+### Step 1: Rip Assets
+1. Run <kbd>AssetRipper</kbd>.
+2. Set *Script Export Format* to **Dll Export Without Renaming**.  
+   <img width="316" alt="2022-07-26 08_01_33-Asset Ripper GUI" src="https://user-images.githubusercontent.com/1966366/181040958-847ee80b-9dd1-4c44-8342-98d777b5fca2.png">
+
+3. Go to *File* ⟶ *Open Folder* and find your Valheim directory.  
+   <img width="104" alt="2022-07-21 19_15_02-Asset Ripper GUI" src="https://user-images.githubusercontent.com/1966366/181041230-f1747136-079a-40ac-9441-986e9eb99c81.png">
+
+4. Once loaded, go to *Export* ⟶ *Export all Files* and select a new empty directory (*i.e. `valheim_unity`*).  
+   <img width="203" alt="2022-07-21 19_16_21-Asset Ripper GUI" src="https://user-images.githubusercontent.com/1966366/181041370-c204a515-bb1c-4464-bab3-2c82e826abf4.png">
+
+5. Wait for it to finish.
+
+### Step 2: Open in Unity
+1. Run <kbd>Unity Hub</kbd>.
+2. Click on **Open**.  
+   <img width="222" alt="2022-07-26 00_44_02-Unity Hub 3 2 0" src="https://user-images.githubusercontent.com/1966366/181041876-31c2640a-c496-4785-885f-532656d008d1.png">
+
+3. Find and select `valheim_unity/valheim/ExportedProject` and click **Open**.
+4. If the *API Update Required* message box appears, click **I Made a Backup. Go Ahead!**.
+5. <details><summary>If the <i>Enter Safe Mode?</i> message box appears... <i>(click for more)</i></summary>
+   <img width="294" alt="2022-07-26 01_45_50-Enter Safe Mode_" src="https://user-images.githubusercontent.com/1966366/181042065-0e7e456d-c15e-4bf7-9980-324d68bd69d4.png">
+   
+   1. Click **Enter Safe Mode**.
+   2. If you see two error messages involving `Library\PackageCache\com.unity.collab-proxy`...  
+      <img width="379" alt="2022-07-26 01_53_20-ExportedProject - SAFE MODE - 2020 3 33f1 _DX11_" src="https://user-images.githubusercontent.com/1966366/181042284-dd92e215-9b3c-47db-9775-6d6d16657830.png">
+
+      1. Go to *Window* ⟶ *Package Manager*.  
+         <img width="144" alt="2022-07-26 15_43_48-ExportedProject - SAFE MODE - 2020 3 30f1 _DX11_" src="https://user-images.githubusercontent.com/1966366/181164407-b1526918-6a92-40b4-8e20-f6e5a9afab03.png">
+
+      2. Click on the *Packages* dropdown and choose **In Project**.  
+         <img width="149" alt="2022-07-26 01_57_39-Package Manager" src="https://user-images.githubusercontent.com/1966366/181042659-92071acf-bb79-4fb9-97cd-e0dcec96ecb5.png">
+
+      3. Select *Version Control* from the list and click **Remove**.  
+         <img width="603" alt="2022-07-26 08_10_04-Package Manager" src="https://user-images.githubusercontent.com/1966366/181042893-838bfee6-5412-4021-96cb-c1364bda2b79.png">
+
+   3. If you have other problems, consult the [Discord](#discord).
+   </details>
+6. Wait until the project is fully loaded.
+
+### Step 3: Compatibility Fixes
+These changes are to fix compatibility issues with exported assets in Valheim.
+
+1. Click *Edit* ⟶ *Project Settings...*  
+   <img width="149" alt="2022-07-26 01_54_39-" src="https://user-images.githubusercontent.com/1966366/181043968-5cc645b7-e595-4650-b42d-e8f208c6297d.png">
+
+    1. Under *Player* ⟶ *Other Settings* ⟶ *Rendering*...
+       1. Uncheck *Auto Graphics API for Windows*
+       2. Uncheck *Auto Graphics API for Linux*
+    2. Click the **+** under *Graphics APIs for Windows* and choose **Vulkan** to add it to the list.  
+       <img width="584" alt="2022-07-26 21_58_48-AssetBundle - SampleScene - PC, Mac   Linux Standalone - Unity 2020 3 33f1 Perso" src="https://user-images.githubusercontent.com/1966366/181165003-6cfe5729-7a6e-433f-9a83-01a0555b5770.png">  
+       <img width="127" alt="2022-07-26 21_47_01-Project Settings" src="https://user-images.githubusercontent.com/1966366/181163780-42a6f8a2-35b6-480f-ae0c-263a462b2e80.png">
+
+
+
+### Step 4: Final Touches
+1. Follow [Installing Asset Bundle Browser](#installing-asset-bundle-browser).
+2. Optionally follow [Making the Project More Usable](#making-the-project-more-usable-optional).
+
+
+<details><summary>
+
+## (Advanced) Ripping Assets for Valheim Data Mining and Scene Viewing</summary>
+
+
+<table align="center"><tr></tr><tr><td><dl>
+<dt>:warning: Warning</dt><dd>
+
+*This tutorial is for advanced users. It may also quickly become outdated.*
+</dd></dl></td></tr></table>
+
+### Step 1: Rip Assets with Source Code
+Follow [Step 1: Rip Assets](#step-1-rip-assets) from the base tutorial with the following changes:
+- Do **NOT** change *Script Export Format* or any other options. Leave it as *Decompiled* (the default).
+
+### Step 2: Resolving Source Code Issues
+Make the following changes to the source files in your `valheim/ExportedProject/Assets/MonoScript` directory created by the previous step. These can be done easily by opening the directory in a powerful editor (*i.e. [Visual Studio Code](https://code.visualstudio.com/) or similar*).
+
+1. Replace all of the following occurrences in all project files (*Replace in Files*):
+    1. `StructLayout(0` ⟶ `StructLayout(LayoutKind.Sequential`
+    2. `StructLayout(2` ⟶ `StructLayout(LayoutKind.Explicit`
+2. In `assembly_steamworks/Steamworks/Callback.cs`, delete the entire block in `private event DispatchDelegate m_Func { ... }`, replace it with `private event DispatchDelegate m_Func;`.
+3. In `assembly_steamworks/Steamworks/CallResult.cs`, delete the entire block in `private event APIDispatchDelegate m_Func { ... }`, replace it with `private event APIDispatchDelegate m_Func;`.
+4. In `assembly_utils/Utils.cs`, replace `CompressionLevel.Fastest` with `System.IO.Compression.CompressionLevel.Fastest`.
+5. In `assembly_valheim/Heightmap.cs` delete `[ExecuteInEditMode]`.
+
+### Step 3: Open in Unity and Final Touches
+1. Follow [Step 2: Open in Unity](#step-2-open-in-unity) from the base tutorial.
+2. Follow [Step 3: Compatibility Fixes](#step-3-compatibility-fixes) from the base tutorial.
+3. Follow [Installing Asset Bundle Browser](#installing-asset-bundle-browser).
+4. Follow [Making the Project More Usable](#making-the-project-more-usable-optional).
+</details>
+
+
+## Making the Project More Usable (Optional)
+These changes will make the project more usable, otherwise you may not be able to preview all of the assets.
+
+1. Click *Edit* ⟶ *Project Settings...*  
+   <img width="149" alt="2022-07-26 01_54_39-" src="https://user-images.githubusercontent.com/1966366/181043968-5cc645b7-e595-4650-b42d-e8f208c6297d.png">
+
+    1. Under *Graphics* ⟶ *Built-in Shader Settings*, change the *Deferred* option from ~~**Custom shader**~~ to **Built-in shader**.  
+       <img width="313" alt="2022-07-26 08_17_30-Project Settings" src="https://user-images.githubusercontent.com/1966366/181044905-1e140548-6e22-4ef5-b8b9-cfe48d42c3ca.png">
+
+
+
+## Installing Asset Bundle Browser
+The purpose of the [Unity Asset Bundle Browser tool](https://github.com/Unity-Technologies/AssetBundles-Browser) is to export your modded prefabs into a standalone asset bundle. Follow the [installation instructions here](https://docs.unity3d.com/Manual/AssetBundles-Browser.html).
+
+
+## Other Tutorials
+
+### Youtube
+
+#### [Valheim Modding - Ripping the game (Unity Project)](https://www.youtube.com/watch?v=TIKZruMg0k0)
+[![Valheim Modding - Ripping the game (Unity Project)](https://img.youtube.com/vi/TIKZruMg0k0/0.jpg)](https://www.youtube.com/watch?v=TIKZruMg0k0)
 
