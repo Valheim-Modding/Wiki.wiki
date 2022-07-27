@@ -85,7 +85,7 @@ These changes are to fix compatibility issues with exported assets in Valheim.
        1. Uncheck *Auto Graphics API for Windows*
        2. Uncheck *Auto Graphics API for Linux*
     2. Click the **+** under *Graphics APIs for Windows* and choose **Vulkan** to add it to the list.  
-       <img width="584" alt="2022-07-26 21_58_48-AssetBundle - SampleScene - PC, Mac   Linux Standalone - Unity 2020 3 33f1 Perso" src="https://user-images.githubusercontent.com/1966366/181165003-6cfe5729-7a6e-433f-9a83-01a0555b5770.png">  
+       <img width="584" alt="2022-07-26 21_58_48-AssetBundle - SampleScene - PC, Mac   Linux Standalone - Unity 2020 3 33f1 Perso" src="https://user-images.githubusercontent.com/1966366/181167005-c1ef0904-84d3-47b5-8dd6-e8af7e76c7d1.png">  
        <img width="127" alt="2022-07-26 21_47_01-Project Settings" src="https://user-images.githubusercontent.com/1966366/181163780-42a6f8a2-35b6-480f-ae0c-263a462b2e80.png">
 
 
