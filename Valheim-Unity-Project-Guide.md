@@ -91,11 +91,15 @@ These changes are to fix compatibility issues with exported assets in Valheim.
        <img width="313" alt="2022-07-26 08_17_30-Project Settings" src="https://user-images.githubusercontent.com/1966366/181044905-1e140548-6e22-4ef5-b8b9-cfe48d42c3ca.png">
 
 
+## Installing Asset Bundle Browser
+The purpose of the [Unity Asset Bundle Browser tool](https://github.com/Unity-Technologies/AssetBundles-Browser) is to export your modded prefabs into a standalone asset bundle.
 
-
-### Step 4: Final Touches
-1. Follow [Installing Asset Bundle Browser](#installing-asset-bundle-browser).
-2. Optionally follow [Making the Project More Usable](#making-the-project-more-usable-optional).
+1. Go to *Window* ⟶ *Package Manager*.  
+   <img width="133" alt="2022-07-28 00_04_28-" src="https://user-images.githubusercontent.com/1966366/181443680-31277693-00ff-47a5-82ff-46aee7ff8570.png">
+2. Click on the **➕▼** button and choose *Add package from git URL*.  
+   <img width="170" alt="2022-07-28 00_04_56-Package Manager" src="https://user-images.githubusercontent.com/1966366/181443700-896d9e89-a09a-47b3-b31d-fab1ee0f68a4.png">
+3. Paste `https://github.com/Unity-Technologies/AssetBundles-Browser.git` and click **Add**.  
+   <img width="228" alt="2022-07-28 00_05_15-Package Manager" src="https://user-images.githubusercontent.com/1966366/181443714-0cde7934-95a6-4729-ab65-4f2b3ff5a857.png">
 
 
 <details><summary>
@@ -124,16 +128,10 @@ Make the following changes to the source files in your `valheim/ExportedProject/
 4. In `assembly_utils/Utils.cs`, replace `CompressionLevel.Fastest` with `System.IO.Compression.CompressionLevel.Fastest`.
 5. In `assembly_valheim/Heightmap.cs` delete `[ExecuteInEditMode]`.
 
-### Step 3: Open in Unity and Final Touches
-1. Follow [Step 2: Open in Unity](#step-2-open-in-unity) from the base tutorial.
-2. Follow [Step 3: Compatibility Fixes](#step-3-compatibility-fixes) from the base tutorial.
-3. Follow [Installing Asset Bundle Browser](#installing-asset-bundle-browser).
-4. Follow [Making the Project More Usable](#making-the-project-more-usable-optional).
+### Step 3: Continue the Base Tutorial
+Continue the base tutorial as normal from [Step 2: Open in Unity](#step-2-open-in-unity).
 </details>
 
-
-## Installing Asset Bundle Browser
-The purpose of the [Unity Asset Bundle Browser tool](https://github.com/Unity-Technologies/AssetBundles-Browser) is to export your modded prefabs into a standalone asset bundle. Follow the [installation instructions here](https://docs.unity3d.com/Manual/AssetBundles-Browser.html).
 
 
 ## Other Tutorials
