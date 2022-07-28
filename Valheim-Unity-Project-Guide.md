@@ -83,10 +83,13 @@ These changes are to fix compatibility issues with exported assets in Valheim.
 
     1. Under *Player* ⟶ *Other Settings* ⟶ *Rendering*...
        1. Uncheck *Auto Graphics API for Windows*
-       2. Uncheck *Auto Graphics API for Linux*
-    2. Click the **+** under *Graphics APIs for Windows* and choose **Vulkan** to add it to the list.  
+       1. Uncheck *Auto Graphics API for Linux*
+    1. Click the **+** under *Graphics APIs for Windows* and choose **Vulkan** to add it to the list.  
        <img width="584" alt="2022-07-26 21_58_48-AssetBundle - SampleScene - PC, Mac   Linux Standalone - Unity 2020 3 33f1 Perso" src="https://user-images.githubusercontent.com/1966366/181167005-c1ef0904-84d3-47b5-8dd6-e8af7e76c7d1.png">  
        <img width="127" alt="2022-07-26 21_47_01-Project Settings" src="https://user-images.githubusercontent.com/1966366/181163780-42a6f8a2-35b6-480f-ae0c-263a462b2e80.png">
+    1. Under *Graphics* ⟶ *Built-in Shader Settings*, change the *Deferred* option from ~~**Custom shader**~~ to **Built-in shader**.  
+       <img width="313" alt="2022-07-26 08_17_30-Project Settings" src="https://user-images.githubusercontent.com/1966366/181044905-1e140548-6e22-4ef5-b8b9-cfe48d42c3ca.png">
+
 
 
 
@@ -127,17 +130,6 @@ Make the following changes to the source files in your `valheim/ExportedProject/
 3. Follow [Installing Asset Bundle Browser](#installing-asset-bundle-browser).
 4. Follow [Making the Project More Usable](#making-the-project-more-usable-optional).
 </details>
-
-
-## Making the Project More Usable (Optional)
-These changes will make the project more usable, otherwise you may not be able to preview all of the assets.
-
-1. Click *Edit* ⟶ *Project Settings...*  
-   <img width="149" alt="2022-07-26 01_54_39-" src="https://user-images.githubusercontent.com/1966366/181043968-5cc645b7-e595-4650-b42d-e8f208c6297d.png">
-
-    1. Under *Graphics* ⟶ *Built-in Shader Settings*, change the *Deferred* option from ~~**Custom shader**~~ to **Built-in shader**.  
-       <img width="313" alt="2022-07-26 08_17_30-Project Settings" src="https://user-images.githubusercontent.com/1966366/181044905-1e140548-6e22-4ef5-b8b9-cfe48d42c3ca.png">
-
 
 
 ## Installing Asset Bundle Browser
