@@ -17,14 +17,63 @@ Download/install the following:
 1. [AssetRipperGUI 0.2.1.0](https://github.com/AssetRipper/AssetRipper/releases/tag/0.2.1.0)
     - Under *Assets*, download <code>AssetRipperGUI_<kbd>Your Operating System</kbd>.zip</code>.
     - Extract it somewhere for later.
-2. [Unity Hub](https://unity3d.com/get-unity/download)
+1. [ValheimExportHelper 1.0.1](https://github.com/heinermann/ValheimExportHelper/releases/tag/1.0.1)
+    - Under *Assets*, download <code>ValheimExportHelper1.0.1.zip</code>.
+    - Extract it to your `AssetRipper/Plugins` directory (create a `Plugins` folder if it is missing).
+1. [Unity Hub](https://unity3d.com/get-unity/download)
     - Click on **Download Unity Hub** and install it.
-3. [Unity 2020.3.33](https://unity3d.com/unity/whats-new/2020.3.33)
+1. [Unity 2020.3.33](https://unity3d.com/unity/whats-new/2020.3.33)
     - Click on the link in *Install this version with <ins>Unity Hub</ins>.*.
     - When installing Unity, you can uncheck all optional modules.
 
+## Step 1: Rip Assets
 
-## Unity Project for Valheim Asset Development
+1. Run <kbd>AssetRipper</kbd>.
+2. Set *Shader Export Format* to **Yaml Asset**.  
+   <img width="308" alt="2022-08-04 01_39_01-Asset Ripper GUI" src="https://user-images.githubusercontent.com/1966366/182806124-af4f4765-66c7-4469-8ad7-07880914ddd2.png">
+
+3. Go to *File* ⟶ *Open Folder* and find your Valheim directory.  
+   <img width="104" alt="2022-07-21 19_15_02-Asset Ripper GUI" src="https://user-images.githubusercontent.com/1966366/181041230-f1747136-079a-40ac-9441-986e9eb99c81.png">
+
+4. The AssetRipper console should contain the Valheim logo. If not, verify that you have the correct version of AssetRipper and ValheimExportHelper, and that it's placed in the AssetRipper `Plugins` directory.  
+   <img width="464" alt="2022-08-04 01_39_45-C__Users_heine_Downloads_AssetRipperGUI_win64 (2 1 0)_AssetRipper exe" src="https://user-images.githubusercontent.com/1966366/182807165-c9f07b84-f16a-4ddc-be54-e3743683a50b.png">
+
+5. Once loaded, go to *Export* ⟶ *Export all Files* and select a new empty directory (*i.e. `valheim_unity`*).  
+   <img width="203" alt="2022-07-21 19_16_21-Asset Ripper GUI" src="https://user-images.githubusercontent.com/1966366/181041370-c204a515-bb1c-4464-bab3-2c82e826abf4.png">
+
+6. Wait for it to finish.
+
+
+## Step 2: Open in Unity
+
+1. Run <kbd>Unity Hub</kbd>.
+2. Click on **Open**.  
+   <img width="222" alt="2022-07-26 00_44_02-Unity Hub 3 2 0" src="https://user-images.githubusercontent.com/1966366/181041876-31c2640a-c496-4785-885f-532656d008d1.png">
+
+3. Find and select `valheim_unity/valheim/ExportedProject` and click **Open**.
+4. If the *API Update Required* message box appears, click **I Made a Backup. Go Ahead!**.
+5. Wait until the project is fully loaded.
+
+That's it. You should now be able to fully play the entire game in the Unity Editor if needed. 🥳
+
+
+## Installing Asset Bundle Browser
+The purpose of the [Unity Asset Bundle Browser tool](https://github.com/Unity-Technologies/AssetBundles-Browser) is to export your modded prefabs into a standalone asset bundle.
+
+1. Go to *Window* ⟶ *Package Manager*.  
+   <img width="133" alt="2022-07-28 00_04_28-" src="https://user-images.githubusercontent.com/1966366/181443680-31277693-00ff-47a5-82ff-46aee7ff8570.png">
+2. Click on the **➕▼** button and choose *Add package from git URL*.  
+   <img width="170" alt="2022-07-28 00_04_56-Package Manager" src="https://user-images.githubusercontent.com/1966366/181443700-896d9e89-a09a-47b3-b31d-fab1ee0f68a4.png">
+3. Paste `https://github.com/Unity-Technologies/AssetBundles-Browser.git` and click **Add**.  
+   <img width="228" alt="2022-07-28 00_05_15-Package Manager" src="https://user-images.githubusercontent.com/1966366/181443714-0cde7934-95a6-4729-ab65-4f2b3ff5a857.png">
+
+
+<details><summary>
+
+## Old Guides
+</summary>
+
+### Unity Project for Valheim Asset Development
 
 
 <table align="center"><tr></tr><tr><td><dl>
@@ -35,7 +84,7 @@ Download/install the following:
 *If you want more, follow [the advanced tutorial](#advanced-ripping-assets-for-valheim-data-mining-and-scene-viewing).*
 </dd></dl></td></tr></table>
 
-### Step 1: Rip Assets
+#### Step 1: Rip Assets
 1. Run <kbd>AssetRipper</kbd>.
 2. Set *Script Export Format* to **Dll Export Without Renaming**.  
    <img width="316" alt="2022-07-26 08_01_33-Asset Ripper GUI" src="https://user-images.githubusercontent.com/1966366/181040958-847ee80b-9dd1-4c44-8342-98d777b5fca2.png">
@@ -48,7 +97,7 @@ Download/install the following:
 
 5. Wait for it to finish.
 
-### Step 2: Open in Unity
+#### Step 2: Open in Unity
 1. Run <kbd>Unity Hub</kbd>.
 2. Click on **Open**.  
    <img width="222" alt="2022-07-26 00_44_02-Unity Hub 3 2 0" src="https://user-images.githubusercontent.com/1966366/181041876-31c2640a-c496-4785-885f-532656d008d1.png">
@@ -75,7 +124,7 @@ Download/install the following:
    </details>
 6. Wait until the project is fully loaded.
 
-### Step 3: Compatibility Fixes
+#### Step 3: Compatibility Fixes
 These changes are to fix compatibility issues with exported assets in Valheim.
 
 1. Click *Edit* ⟶ *Project Settings...*  
@@ -91,20 +140,8 @@ These changes are to fix compatibility issues with exported assets in Valheim.
        <img width="313" alt="2022-07-26 08_17_30-Project Settings" src="https://user-images.githubusercontent.com/1966366/181044905-1e140548-6e22-4ef5-b8b9-cfe48d42c3ca.png">
 
 
-## Installing Asset Bundle Browser
-The purpose of the [Unity Asset Bundle Browser tool](https://github.com/Unity-Technologies/AssetBundles-Browser) is to export your modded prefabs into a standalone asset bundle.
 
-1. Go to *Window* ⟶ *Package Manager*.  
-   <img width="133" alt="2022-07-28 00_04_28-" src="https://user-images.githubusercontent.com/1966366/181443680-31277693-00ff-47a5-82ff-46aee7ff8570.png">
-2. Click on the **➕▼** button and choose *Add package from git URL*.  
-   <img width="170" alt="2022-07-28 00_04_56-Package Manager" src="https://user-images.githubusercontent.com/1966366/181443700-896d9e89-a09a-47b3-b31d-fab1ee0f68a4.png">
-3. Paste `https://github.com/Unity-Technologies/AssetBundles-Browser.git` and click **Add**.  
-   <img width="228" alt="2022-07-28 00_05_15-Package Manager" src="https://user-images.githubusercontent.com/1966366/181443714-0cde7934-95a6-4729-ab65-4f2b3ff5a857.png">
-
-
-<details><summary>
-
-## (Advanced) Ripping Assets for Valheim Data Mining and Scene Viewing</summary>
+### (Advanced) Ripping Assets for Valheim Data Mining and Scene Viewing</summary>
 
 
 <table align="center"><tr></tr><tr><td><dl>
@@ -113,11 +150,11 @@ The purpose of the [Unity Asset Bundle Browser tool](https://github.com/Unity-Te
 *This tutorial is for advanced users. It may also quickly become outdated.*
 </dd></dl></td></tr></table>
 
-### Step 1: Rip Assets with Source Code
+#### Step 1: Rip Assets with Source Code
 Follow [Step 1: Rip Assets](#step-1-rip-assets) from the base tutorial with the following changes:
 - Do **NOT** change *Script Export Format* or any other options. Leave it as *Decompiled* (the default).
 
-### Step 2: Resolving Source Code Issues
+#### Step 2: Resolving Source Code Issues
 Make the following changes to the source files in your `valheim/ExportedProject/Assets/MonoScript` directory created by the previous step. These can be done easily by opening the directory in a powerful editor (*i.e. [Visual Studio Code](https://code.visualstudio.com/) or similar*).
 
 1. Replace all of the following occurrences in all project files (*Replace in Files*):
@@ -128,16 +165,15 @@ Make the following changes to the source files in your `valheim/ExportedProject/
 4. In `assembly_utils/Utils.cs`, replace `CompressionLevel.Fastest` with `System.IO.Compression.CompressionLevel.Fastest`.
 5. In `assembly_valheim/Heightmap.cs` delete `[ExecuteInEditMode]`.
 
-### Step 3: Continue the Base Tutorial
+#### Step 3: Continue the Base Tutorial
 Continue the base tutorial as normal from [Step 2: Open in Unity](#step-2-open-in-unity).
-</details>
 
 
+### Other Tutorials
 
-## Other Tutorials
+#### Youtube
 
-### Youtube
-
-#### [Valheim Modding - Ripping the game (Unity Project)](https://www.youtube.com/watch?v=TIKZruMg0k0)
+##### [Valheim Modding - Ripping the game (Unity Project)](https://www.youtube.com/watch?v=TIKZruMg0k0)
 [![Valheim Modding - Ripping the game (Unity Project)](https://img.youtube.com/vi/TIKZruMg0k0/0.jpg)](https://www.youtube.com/watch?v=TIKZruMg0k0)
 
+</details>
