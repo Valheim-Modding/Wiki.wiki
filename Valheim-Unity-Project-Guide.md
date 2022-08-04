@@ -51,7 +51,9 @@ Download/install the following:
    <img width="222" alt="2022-07-26 00_44_02-Unity Hub 3 2 0" src="https://user-images.githubusercontent.com/1966366/181041876-31c2640a-c496-4785-885f-532656d008d1.png">
 
 3. Find and select `valheim_unity/valheim/ExportedProject` and click **Open**.
-4. If the *API Update Required* message box appears, click **I Made a Backup. Go Ahead!**.
+4. If the *API Update Required* message box appears, click **I Made a Backup. Go Ahead!**.  
+   <img width="291" alt="2022-08-04 02_09_59-API Update Required" src="https://user-images.githubusercontent.com/1966366/182809760-ab72995d-27a2-4fa9-a0d9-15edf4ed6d74.png">
+
 5. Wait until the project is fully loaded.
 
 That's it. You should now be able to fully play the entire game in the Unity Editor if needed. 🥳
