@@ -56,7 +56,9 @@ Download/install the following:
 
 5. Wait until the project is fully loaded.
 
-That's it. You should now be able to fully play the entire game in the Unity Editor if needed. 🥳
+🥳 That's it. You should now be able to fully play the entire game in the Unity Editor if needed. To do so, select all scenes, right click on one ⟶ **Open Scene Additive**. Then select all open scenes in the *Hierarchy* on the left (except for *loading*) and right click ⟶ **Unload Scene**. Click the play button at the top.  
+<img width="800" alt="2022-08-04 02_23_41-ExportedProject - start - PC, Mac   Linux Standalone - Unity 2020 3 33f1 Persona" src="https://user-images.githubusercontent.com/1966366/182812604-56375909-fdbc-4e47-b772-64ef17cdce9e.png">
+
 
 
 ## Installing Asset Bundle Browser
