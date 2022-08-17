@@ -79,7 +79,7 @@ Unity will corrupt the exported shaders from AssetRipper. ValheimExportHelper ha
 #### Common Issues
 - Mouse does not get locked to the playtest window.
 - Some UI elements like the stamina bar don't disappear or will flash.
-
+- The scene looks blurry/fuzzy - Disable ***Motion Blur*** in Valheim's Graphics Settings (in-game).
 
 
 
