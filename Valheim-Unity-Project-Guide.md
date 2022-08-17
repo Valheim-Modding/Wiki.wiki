@@ -14,11 +14,11 @@ If needed you can find more help in the [Valheim Modding Discord](https://discor
 
 Download/install the following:
 
-1. [AssetRipperGUI 0.2.1.0](https://github.com/AssetRipper/AssetRipper/releases/tag/0.2.1.0)
+1. [AssetRipperGUI 0.2.2.0](https://github.com/AssetRipper/AssetRipper/releases/tag/0.2.2.0)
     - Under *Assets*, download <code>AssetRipperGUI_<kbd>Your Operating System</kbd>.zip</code>.
     - Extract it somewhere for later.
-1. [ValheimExportHelper 1.0.1](https://github.com/heinermann/ValheimExportHelper/releases/tag/1.0.1)
-    - Under *Assets*, download <code>ValheimExportHelper1.0.1.zip</code>.
+1. [ValheimExportHelper 1.1.0](https://github.com/heinermann/ValheimExportHelper/releases/tag/1.1.0)
+    - Under *Assets*, download <code>ValheimExportHelper.zip</code>.
     - Extract it to your `AssetRipper/Plugins` directory (create a `Plugins` folder if it is missing).
 1. [Unity Hub](https://unity3d.com/get-unity/download)
     - Click on **Download Unity Hub** and install it.
@@ -59,7 +59,27 @@ Download/install the following:
 🥳 That's it. You should now be able to fully play the entire game in the Unity Editor if needed. To do so, select all scenes, right click on one ⟶ **Open Scene Additive**. Then select all open scenes in the *Hierarchy* on the left (except for *loading*) and right click ⟶ **Unload Scene**. Click the play button at the top.  
 <img width="800" alt="2022-08-04 02_23_41-ExportedProject - start - PC, Mac   Linux Standalone - Unity 2020 3 33f1 Persona" src="https://user-images.githubusercontent.com/1966366/182812604-56375909-fdbc-4e47-b772-64ef17cdce9e.png">
 
+### Notes on Current Issues
 
+#### Common Errors
+These common error logs can be ignored for now.
+
+> Destroy may not be called from edit mode! Use DestroyImmediate instead.  
+Destroying an object in edit mode destroys it permanently.
+
+> Assertion failed on expression: 'CurrentThreadIsMainThread()'
+
+#### Common Issues
+- Mouse does not get locked to the playtest window.
+- Some UI elements like the stamina bar don't disappear or will flash.
+
+
+
+
+<details><summary>
+
+## Old Guides
+</summary>
 
 ## Installing Asset Bundle Browser
 The purpose of the [Unity Asset Bundle Browser tool](https://github.com/Unity-Technologies/AssetBundles-Browser) is to export your modded prefabs into a standalone asset bundle.
@@ -71,11 +91,6 @@ The purpose of the [Unity Asset Bundle Browser tool](https://github.com/Unity-Te
 3. Paste `https://github.com/Unity-Technologies/AssetBundles-Browser.git` and click **Add**.  
    <img width="228" alt="2022-07-28 00_05_15-Package Manager" src="https://user-images.githubusercontent.com/1966366/181443714-0cde7934-95a6-4729-ab65-4f2b3ff5a857.png">
 
-
-<details><summary>
-
-## Old Guides
-</summary>
 
 ### Unity Project for Valheim Asset Development
 
