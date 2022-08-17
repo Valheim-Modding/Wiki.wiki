@@ -69,6 +69,13 @@ Destroying an object in edit mode destroys it permanently.
 
 > Assertion failed on expression: 'CurrentThreadIsMainThread()'
 
+##### For Shaders
+Unity will corrupt the exported shaders from AssetRipper. ValheimExportHelper has a script to restore them but it cannot currently prevent these from appearing. Unless there are visible shader problems when play testing, they can be ignored.
+
+> Unable to parse file Assets/Shader/\<shader name\>.asset: [Parser Failure at line #####: Expect ':' between key and value within mapping]
+
+> Partial constant buffer not found.
+
 #### Common Issues
 - Mouse does not get locked to the playtest window.
 - Some UI elements like the stamina bar don't disappear or will flash.
