@@ -14,10 +14,10 @@ If needed you can find more help in the [Valheim Modding Discord](https://discor
 
 Download/install the following:
 
-1. [AssetRipperGUI 0.2.2.0](https://github.com/AssetRipper/AssetRipper/releases/tag/0.2.2.0)
+1. [AssetRipperGUI 0.2.3.0](https://github.com/AssetRipper/AssetRipper/releases/tag/0.2.3.0)
     - Under *Assets*, download <code>AssetRipperGUI_<kbd>Your Operating System</kbd>.zip</code>.
     - Extract it somewhere for later.
-1. [ValheimExportHelper 1.1.0](https://github.com/heinermann/ValheimExportHelper/releases/tag/1.1.0)
+1. [ValheimExportHelper 1.2.0](https://github.com/heinermann/ValheimExportHelper/releases/tag/1.2.0)
     - Under *Assets*, download <code>ValheimExportHelper.zip</code>.
     - Extract it to your `AssetRipper/Plugins` directory (create a `Plugins` folder if it is missing).
 1. [Unity Hub](https://unity3d.com/get-unity/download)
@@ -50,13 +50,13 @@ Download/install the following:
 2. Click on **Open**.  
    <img width="222" alt="2022-07-26 00_44_02-Unity Hub 3 2 0" src="https://user-images.githubusercontent.com/1966366/181041876-31c2640a-c496-4785-885f-532656d008d1.png">
 
-3. Find and select `valheim_unity/valheim/ExportedProject` and click **Open**.
+3. Find and select `valheim_unity/valheim/Valheim <version> - <date>` and click **Open**.
 4. If the *API Update Required* message box appears, click **I Made a Backup. Go Ahead!**.  
    <img width="291" alt="2022-08-04 02_09_59-API Update Required" src="https://user-images.githubusercontent.com/1966366/182809760-ab72995d-27a2-4fa9-a0d9-15edf4ed6d74.png">
 
 5. Wait until the project is fully loaded.
 
-🥳 That's it. You should now be able to fully play the entire game in the Unity Editor if needed. To do so, select all scenes, right click on one ⟶ **Open Scene Additive**. Then select all open scenes in the *Hierarchy* on the left (except for *loading*) and right click ⟶ **Unload Scene**. Click the play button at the top.  
+🥳 That's it. You should now be able to fully play the entire game in the Unity Editor if needed. To do so, open the ***loading*** scene, then click the play button at the top.  
 <img width="800" alt="2022-08-04 02_23_41-ExportedProject - start - PC, Mac   Linux Standalone - Unity 2020 3 33f1 Persona" src="https://user-images.githubusercontent.com/1966366/182812604-56375909-fdbc-4e47-b772-64ef17cdce9e.png">
 
 ### Notes on Current Issues
@@ -69,17 +69,9 @@ Destroying an object in edit mode destroys it permanently.
 
 > Assertion failed on expression: 'CurrentThreadIsMainThread()'
 
-##### For Shaders
-Unity will corrupt the exported shaders from AssetRipper. ValheimExportHelper has a script to restore them but it cannot currently prevent these from appearing. Unless there are visible shader problems when play testing, they can be ignored.
-
-> Unable to parse file Assets/Shader/\<shader name\>.asset: [Parser Failure at line #####: Expect ':' between key and value within mapping]
-
-> Partial constant buffer not found.
-
 #### Common Issues
 - Mouse does not get locked to the playtest window.
 - Some UI elements like the stamina bar don't disappear or will flash.
-- The scene looks blurry/fuzzy - Disable ***Motion Blur*** in Valheim's in-game Graphics Settings (`start` scene in Unity editor).
 
 
 
