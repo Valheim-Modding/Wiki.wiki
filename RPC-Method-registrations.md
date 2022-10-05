@@ -1,9 +1,9 @@
 **BaseAI**
 
-| Name                | Method                  | Params                | Registers to |
-|---------------------|-------------------------|-----------------------|--------------|
-| Alert               | RPC_Alert               | _NONE_                | ZNetView     |
-| OnNearProjectileHit | RPC_OnNearProjectileHit | Vector3, Float, ZDOID | ZNetView     |
+| Name                | Method                  | Params                | Registers to | Hash        |
+|---------------------|-------------------------|-----------------------|--------------|-------------|
+| Alert               | RPC_Alert               | _NONE_                | ZNetView     |   304512636 |
+| OnNearProjectileHit | RPC_OnNearProjectileHit | Vector3, Float, ZDOID | ZNetView     |    22808997 |
 
 **Beehive**
 
@@ -13,20 +13,20 @@
 
 **Character**
 
-| Name       | Method         | Params      | Registers to |
-|------------|----------------|-------------|--------------|
-| Damage     | RPC_Damage     | HitData     | ZNetView     |
-| Heal       | RPC_Heal       | Float, Bool | ZNetView     |
-| AddNoise   | RPC_AddNoise   | Float       | ZNetView     |
-| Stagger    | RPC_Stagger    | Vector3     | ZNetView     |
-| ResetCloth | RPC_ResetCloth | _NONE_      | ZNetView     |
-| SetTamed   | RPC_SetTamed   | Bool        | ZNetView     |
+| Name       | Method         | Params      | Registers to | Hash        |
+|------------|----------------|-------------|--------------|-------------|
+| Damage     | RPC_Damage     | HitData     | ZNetView     | -2024040277 |
+| Heal       | RPC_Heal       | Float, Bool | ZNetView     |             |
+| AddNoise   | RPC_AddNoise   | Float       | ZNetView     |   491146795 |
+| Stagger    | RPC_Stagger    | Vector3     | ZNetView     |             |
+| ResetCloth | RPC_ResetCloth | _NONE_      | ZNetView     | -1395165107 |
+| SetTamed   | RPC_SetTamed   | Bool        | ZNetView     |   769263479 |
 
 **Chat**
 
-| Name        | Method          | Params                       | Registers to |
-|-------------|-----------------|------------------------------|--------------|
-| ChatMessage | RPC_ChatMessage | Vector3, Int, String, String | ZRoutedRpc   |
+| Name        | Method          | Params                       | Registers to | Hash        |
+|-------------|-----------------|------------------------------|--------------|-------------|
+| ChatMessage | RPC_ChatMessage | Vector3, Int, String, String | ZRoutedRpc   | -1182660091 |
 
 **Container**
 
@@ -47,16 +47,16 @@
 
 **DamageText**
 
-| Name       | Method         | Params   | Registers to |
-|------------|----------------|----------|--------------|
-| DamageText | RPC_DamageText | ZPackage | ZRoutedRpc   |
+| Name       | Method         | Params   | Registers to | Hash        |
+|------------|----------------|----------|--------------|-------------|
+| DamageText | RPC_DamageText | ZPackage | ZRoutedRpc   |  1659340188 |
 
 **Destructible**
 
-| Name            | Method              | Params  | Registers to |
-|-----------------|---------------------|---------|--------------|
-| Damage          | RPC_Damage          | HitData | ZNetView     |
-| CreateFragments | RPC_CreateFragments | _NONE_  | ZNetView     |
+| Name            | Method              | Params  | Registers to | Hash        |
+|-----------------|---------------------|---------|--------------|-------------|
+| Damage          | RPC_Damage          | HitData | ZNetView     | -2024040277 |
+| CreateFragments | RPC_CreateFragments | _NONE_  | ZNetView     |   338731859 |
 
 **Door**
 
@@ -92,26 +92,26 @@
 
 **FootStep**
 
-| Name | Method   | Params       | Registers to |
-|------|----------|--------------|--------------|
-| Step | RPC_Step | Int, Vector3 | ZNetView     |
+| Name | Method   | Params       | Registers to | Hash        |
+|------|----------|--------------|--------------|-------------|
+| Step | RPC_Step | Int, Vector3 | ZNetView     |  -461013576 |
 
 **Game**
 
-| Name                    | Method                      | Params                       | Registers to |
-|-------------------------|-----------------------------|------------------------------|--------------|
-| SleepStart              | SleepStart                  | _NONE_                       | ZRoutedRpc   |
-| SleepStop               | SleepStop                   | _NONE_                       | ZRoutedRpc   |
-| Ping                    | RPC_Ping                    | Float                        | ZRoutedRpc   |
-| Pong                    | RPC_Pong                    | Float                        | ZRoutedRpc   |
-| DiscoverLocationRespons | RPC_DiscoverLocationRespons | String, Int, Vector3         | ZRoutedRpc   |
-| DiscoverClosestLocation | RPC_DiscoverClosestLocation | String, Vector3, String, Int | ZRoutedRpc   |
+| Name                    | Method                      | Params                       | Registers to | Hash        |
+|-------------------------|-----------------------------|------------------------------|--------------|-------------|
+| SleepStart              | SleepStart                  | _NONE_                       | ZRoutedRpc   |  1187504791 |
+| SleepStop               | SleepStop                   | _NONE_                       | ZRoutedRpc   |  -543064489 |
+| Ping                    | RPC_Ping                    | Float                        | ZRoutedRpc   | -2000246286 |
+| Pong                    | RPC_Pong                    | Float                        | ZRoutedRpc   | -1717921284 |
+| DiscoverLocationRespons | RPC_DiscoverLocationRespons | String, Int, Vector3         | ZRoutedRpc   |  -726972594 |
+| DiscoverClosestLocation | RPC_DiscoverClosestLocation | String, Vector3, String, Int | ZRoutedRpc   |  1627803659 |
 
 **ItemDrop**
 
-| Name       | Method         | Params | Registers to |
-|------------|----------------|--------|--------------|
-| RequestOwn | RPC_RequestOwn | _NONE_ | ZNetView     |
+| Name       | Method         | Params | Registers to | Hash        |
+|------------|----------------|--------|--------------|-------------|
+| RequestOwn | RPC_RequestOwn | _NONE_ | ZNetView     |  -692401309 |
 
 **ItemStand**
 
@@ -124,15 +124,15 @@
 
 **MasterClient**
 
-| Name       | Method         | Params   | Registers to |
-|------------|----------------|----------|--------------|
-| ServerList | RPC_ServerList | ZPackage | ZRpc         |
+| Name       | Method         | Params   | Registers to | Hash        |
+|------------|----------------|----------|--------------|-------------|
+| ServerList | RPC_ServerList | ZPackage | ZRpc         |   841970203 |
 
 **MessageHud**
 
-| Name        | Method          | Params      | Registers to |
-|-------------|-----------------|-------------|--------------|
-| ShowMessage | RPC_ShowMessage | Int, String | ZRoutedRpc   |
+| Name        | Method          | Params      | Registers to | Hash        |
+|-------------|-----------------|-------------|--------------|-------------|
+| ShowMessage | RPC_ShowMessage | Int, String | ZRoutedRpc   | -1699443910 |
 
 **MineRock**
 
@@ -163,12 +163,12 @@
 
 **Player**
 
-| Name       | Method         | Params           | Registers to |
-|------------|----------------|------------------|--------------|
-| OnDeath    | RPC_OnDeath    | _NONE_           | ZNetView     |
-| Message    | RPC_Message    | Int, String, Int | ZNetView     |
-| OnTargeted | RPC_OnTargeted | Bool, Bool       | ZNetView     |
-| UseStamina | RPC_UseStamina | Float            | ZNetView     |
+| Name       | Method         | Params           | Registers to | Hash        |
+|------------|----------------|------------------|--------------|-------------|
+| OnDeath    | RPC_OnDeath    | _NONE_           | ZNetView     | -1703963031 |
+| Message    | RPC_Message    | Int, String, Int | ZNetView     |   360502915 |
+| OnTargeted | RPC_OnTargeted | Bool, Bool       | ZNetView     |  1765990397 |
+| UseStamina | RPC_UseStamina | Float            | ZNetView     |   505680894 |
 
 **PrivateArea**
 
@@ -186,15 +186,15 @@
 
 **RandEventSystem**
 
-| Name     | Method       | Params                 | Registers to |
-|----------|--------------|------------------------|--------------|
-| SetEvent | RPC_SetEvent | String, Float, Vector3 | ZRoutedRpc   |
+| Name     | Method       | Params                 | Registers to | Hash        |
+|----------|--------------|------------------------|--------------|-------------|
+| SetEvent | RPC_SetEvent | String, Float, Vector3 | ZRoutedRpc   | -1550530018 |
 
 **SEMan**
 
-| Name            | Method              | Params       | Registers to |
-|-----------------|---------------------|--------------|--------------|
-| AddStatusEffect | RPC_AddStatusEffect | String, Bool | ZNetView     |
+| Name            | Method              | Params       | Registers to | Hash        |
+|-----------------|---------------------|--------------|--------------|-------------|
+| AddStatusEffect | RPC_AddStatusEffect | String, Bool | ZNetView     |  1733802466 |
 
 **Ship**
 
@@ -223,27 +223,27 @@
 
 **Talker**
 
-| Name | Method  | Params              | Registers to |
-|------|---------|---------------------|--------------|
-| Say  | RPC_Say | Int, String, String | ZNetView     |
+| Name | Method  | Params              | Registers to | Hash        |
+|------|---------|---------------------|--------------|-------------|
+| Say  | RPC_Say | Int, String, String | ZNetView     |   696031011 |
 
 **Tameable**
 
-| Name    | Method      | Params | Registers to |
-|---------|-------------|--------|--------------|
-| Command | RPC_Command | ZDOID  | ZNetView     |
+| Name    | Method      | Params | Registers to | Hash        |
+|---------|-------------|--------|--------------|-------------|
+| Command | RPC_Command | ZDOID  | ZNetView     |   453702939 |
 
 **TeleportWorld**
 
-| Name   | Method     | Params | Registers to |
-|--------|------------|--------|--------------|
-| SetTag | RPC_SetTag | String | ZNetView     |
+| Name   | Method     | Params | Registers to | Hash        |
+|--------|------------|--------|--------------|-------------|
+| SetTag | RPC_SetTag | String | ZNetView     |  -453096510 |
 
 **TerrainComp**
 
-| Name           | Method             | Params   | Registers to |
-|----------------|--------------------|----------|--------------|
-| ApplyOperation | RPC_ApplyOperation | ZPackage | ZNetView     |
+| Name           | Method             | Params   | Registers to | Hash        |
+|----------------|--------------------|----------|--------------|-------------|
+| ApplyOperation | RPC_ApplyOperation | ZPackage | ZNetView     |  1344636125 |
 
 **TreeBase**
 
@@ -306,9 +306,9 @@
 
 **ZNetScene**
 
-| Name        | Method          | Params                   | Registers to |
-|-------------|-----------------|--------------------------|--------------|
-| SpawnObject | RPC_SpawnObject | Vector3, Quaternion, Int | ZRoutedRpc   |
+| Name        | Method          | Params                   | Registers to | Hash        |
+|-------------|-----------------|--------------------------|--------------|-------------|
+| SpawnObject | RPC_SpawnObject | Vector3, Quaternion, Int | ZRoutedRpc   |  1902238846 |
 
 **ZoneSystem**
 
@@ -326,6 +326,6 @@
 
 **ZSyncAnimation**
 
-| Name       | Method         | Params | Registers to |
-|------------|----------------|--------|--------------|
-| SetTrigger | RPC_SetTrigger | String | ZNetView     |
+| Name       | Method         | Params | Registers to | Hash        |
+|------------|----------------|--------|--------------|-------------|
+| SetTrigger | RPC_SetTrigger | String | ZNetView     |   531685242 |
