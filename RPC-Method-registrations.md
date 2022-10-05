@@ -278,31 +278,31 @@
 
 **ZDOMan**
 
-| Name       | Method         | Params   | Registers to |
-|------------|----------------|----------|--------------|
-| DestroyZDO | RPC_DestroyZDO | ZPackage | ZRoutedRpc   |
-| RequestZDO | RPC_RequestZDO | ZDOID    | ZRoutedRpc   |
-| ZDOData    | RPC_ZDOData    | ZPackage | ZRpc         |
+| Name       | Method         | Params   | Registers to | Hash        |
+|------------|----------------|----------|--------------|-------------|
+| DestroyZDO | RPC_DestroyZDO | ZPackage | ZRoutedRpc   |   199378019 |
+| RequestZDO | RPC_RequestZDO | ZDOID    | ZRoutedRpc   |  -362763758 |
+| ZDOData    | RPC_ZDOData    | ZPackage | ZRpc         | -1975616347 |
 
 **ZNet**
 
-| Name            | Method              | Params        | Registers to |
-|-----------------|---------------------|---------------|--------------|
-| PeerInfo        | RPC_PeerInfo        | ZPackage      | ZRpc         |
-| Disconnect      | RPC_Disconnect      | _NONE_        | ZRpc         |
-| ServerHandshake | RPC_ServerHandshake | _NONE_        | ZRpc         |
-| Error           | RPC_Error           | Int           | ZRpc         |
-| ClientHandshake | RPC_ClientHandshake | Bool          | ZRpc         |
-| RefPos          | RPC_RefPos          | Vector3, Bool | ZRpc         |
-| PlayerList      | RPC_PlayerList      | ZPackage      | ZRpc         |
-| RemotePrint     | RPC_RemotePrint     | String        | ZRpc         |
-| CharacterID     | RPC_CharacterID     | ZDOID         | ZRpc         |
-| Kick            | RPC_Kick            | String        | ZRpc         |
-| Ban             | RPC_Ban             | String        | ZRpc         |
-| Unban           | RPC_Unban           | String        | ZRpc         |
-| Save            | RPC_Save            | _NONE_        | ZRpc         |
-| PrintBanned     | RPC_PrintBanned     | _NONE_        | ZRpc         |
-| NetTime         | RPC_NetTime         | Double        | ZRpc         |
+| Name            | Method              | Params        | Registers to | Hash        |
+|-----------------|---------------------|---------------|--------------|-------------|
+| PeerInfo        | RPC_PeerInfo        | ZPackage      | ZRpc         |  -725574882 |
+| Disconnect      | RPC_Disconnect      | _NONE_        | ZRpc         |   838896224 |
+| ServerHandshake | RPC_ServerHandshake | _NONE_        | ZRpc         |  1233642074 |
+| Error           | RPC_Error           | Int           | ZRpc         |    22442200 |
+| ClientHandshake | RPC_ClientHandshake | Bool          | ZRpc         |  1021693670 |
+| RefPos          | RPC_RefPos          | Vector3, Bool | ZRpc         |  1664081997 |
+| PlayerList      | RPC_PlayerList      | ZPackage      | ZRpc         |  -265949079 |
+| RemotePrint     | RPC_RemotePrint     | String        | ZRpc         |   -23454927 |
+| CharacterID     | RPC_CharacterID     | ZDOID         | ZRpc         |  1191884308 |
+| Kick            | RPC_Kick            | String        | ZRpc         |   325352240 |
+| Ban             | RPC_Ban             | String        | ZRpc         |   696030461 |
+| Unban           | RPC_Unban           | String        | ZRpc         |  -508691474 |
+| Save            | RPC_Save            | _NONE_        | ZRpc         | -1966746939 |
+| PrintBanned     | RPC_PrintBanned     | _NONE_        | ZRpc         | -1263364653 |
+| NetTime         | RPC_NetTime         | Double        | ZRpc         | -2045981424 |
 
 **ZNetScene**
 
@@ -312,17 +312,17 @@
 
 **ZoneSystem**
 
-| Name          | Method            | Params       | Registers to |
-|---------------|-------------------|--------------|--------------|
-| SetGlobalKey  | RPC_SetGlobalKey  | String       | ZRoutedRpc   |
-| GlobalKeys    | RPC_GlobalKeys    | List<string> | ZRoutedRpc   |
-| LocationIcons | RPC_LocationIcons | ZPackage     | ZRoutedRpc   |
+| Name          | Method            | Params       | Registers to | Hash        |
+|---------------|-------------------|--------------|--------------|-------------|
+| SetGlobalKey  | RPC_SetGlobalKey  | String       | ZRoutedRpc   | -1215329460 |
+| GlobalKeys    | RPC_GlobalKeys    | List<string> | ZRoutedRpc   | -1090292557 |
+| LocationIcons | RPC_LocationIcons | ZPackage     | ZRoutedRpc   | -1100589719 |
 
 **ZRoutedRpc**
 
-| Name      | Method        | Params   | Registers to |
-|-----------|---------------|----------|--------------|
-| RoutedRPC | RPC_RoutedRPC | ZPackage | ZRpc         |
+| Name      | Method        | Params   | Registers to | Hash        |
+|-----------|---------------|----------|--------------|-------------|
+| RoutedRPC | RPC_RoutedRPC | ZPackage | ZRpc         |  -667652280 |
 
 **ZSyncAnimation**
 
