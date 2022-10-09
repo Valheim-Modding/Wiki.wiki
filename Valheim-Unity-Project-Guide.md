@@ -14,10 +14,10 @@ If needed you can find more help in the [Valheim Modding Discord](https://discor
 
 Download/install the following:
 
-1. [AssetRipperGUI 0.2.3.0](https://github.com/AssetRipper/AssetRipper/releases/tag/0.2.3.0)
+1. [AssetRipperGUI 0.2.4.2](https://github.com/AssetRipper/AssetRipper/releases/tag/0.2.4.2)
     - Under *Assets*, download <code>AssetRipperGUI_<kbd>Your Operating System</kbd>.zip</code>.
     - Extract it somewhere for later.
-1. [ValheimExportHelper 1.2.0](https://github.com/heinermann/ValheimExportHelper/releases/tag/1.2.0)
+1. [ValheimExportHelper 1.3.0](https://github.com/heinermann/ValheimExportHelper/releases/tag/1.3.0)
     - Under *Assets*, download <code>ValheimExportHelper.zip</code>.
     - Extract it to your `AssetRipper/Plugins` directory (create a `Plugins` folder if it is missing).
 1. [Unity Hub](https://unity3d.com/get-unity/download)
