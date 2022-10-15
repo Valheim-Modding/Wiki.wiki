@@ -29,7 +29,7 @@ Download/install the following:
 ## Step 1: Rip Assets
 
 1. Run <kbd>AssetRipper</kbd>.
-2. Set *Shader Export Format* to **Yaml Asset**.  
+2. Set *Shader Export Format* to **Yaml Asset**, and *Script Export Format* to **Dll Export Without Renaming**  
    <img width="308" alt="2022-08-04 01_39_01-Asset Ripper GUI" src="https://user-images.githubusercontent.com/1966366/182806124-af4f4765-66c7-4469-8ad7-07880914ddd2.png">
 
 3. Go to *File* ⟶ *Open Folder* and find your Valheim directory.  
