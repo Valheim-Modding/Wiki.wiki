@@ -7,13 +7,22 @@
 
 ## Discord
 
-If needed you can find more help in the [Valheim Modding Discord](https://discord.gg/z6urRQ9XBY).
+If needed you can find more help in the following discords:
+
+[OdinPlus](https://discord.gg/odinplus)
+
+[Azumatt Mod Hub](https://discord.gg/KNvbUjWTxr)
+
+[Valheim Modding Discord](https://discord.gg/z6urRQ9XBY).
 
 
 ## Prerequisites
 
 Download/install the following:
 
+1. [Git](https://github.com/git-guides/install-git)
+    - Choose the version for your machine. Here is a quicklink to the windows download [Install Git on Windows](https://gitforwindows.org)
+    - Once Git is installed, reboot your machine and continue through this guide! Rebooting might not be needed in some cases, but it's advised to do so.
 1. [AssetRipperGUI 0.2.4.2](https://github.com/AssetRipper/AssetRipper/releases/tag/0.2.4.2)
     - Under *Assets*, download <code>AssetRipperGUI_<kbd>Your Operating System</kbd>.zip</code>.
     - Extract it somewhere for later.
