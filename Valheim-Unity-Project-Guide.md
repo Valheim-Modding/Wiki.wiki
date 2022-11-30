@@ -9,10 +9,6 @@
 
 If needed you can find more help in the following discords:
 
-[OdinPlus](https://discord.gg/odinplus)
-
-[Azumatt Mod Hub](https://discord.gg/KNvbUjWTxr)
-
 [Valheim Modding Discord](https://discord.gg/z6urRQ9XBY).
 
 
