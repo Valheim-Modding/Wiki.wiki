@@ -2,6 +2,7 @@
 * [Unity Project Guide](https://github.com/Valheim-Modding/Wiki/wiki/Valheim-Unity-Project-Guide)
 * [BepInEx Best Practices](https://github.com/Valheim-Modding/Wiki/wiki/BepInEx-Plugin-Best-Practices)
 * [Debugging Setup](https://github.com/Valheim-Modding/Wiki/wiki/Debugging-Plugins-via-IDE)
+* [Modding Discords](https://github.com/Valheim-Modding/Wiki/wiki/Modding-Discords)
 
 ### Advanced Tutorials
 * [Custom Sounds](https://github.com/Valheim-Modding/Wiki/wiki/Custom-Sounds)
