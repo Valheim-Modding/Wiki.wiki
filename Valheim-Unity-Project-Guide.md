@@ -4,14 +4,6 @@
 *This is **NOT** a guide for modding. It is a guide for getting started on custom asset creation for Valheim.*
 </dd></dl></td></tr></table>
 
-
-## Discord
-
-If needed you can find more help in the following discords:
-
-[Valheim Modding Discord](https://discord.gg/z6urRQ9XBY).
-
-
 ## Prerequisites
 
 Download/install the following:
