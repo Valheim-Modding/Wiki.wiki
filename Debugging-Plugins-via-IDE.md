@@ -1,14 +1,7 @@
 # Introduction
-This article is based upon [Debugging-Unity-Games](https://github.com/dnSpy/dnSpy/wiki/Debugging-Unity-Games), and [Debugging Unity Games](https://bepinex.github.io/bepinex_docs/master/articles/advanced/debug/plugins_vs.html). As described in the dnSpy article, you have two options for debugging a mono/unity game.
+This article is based upon [Debugging-Unity-Games](https://github.com/dnSpy/dnSpy/wiki/Debugging-Unity-Games), and [Debugging Unity Games](https://bepinex.github.io/bepinex_docs/master/articles/advanced/debug/plugins_vs.html).
 
 ## Step 1: Enabling the game's debug mode:
-
-### Option A: Debugging the release build
-Thanks to mono and unity-mono being open source, you can patch and compile our own mono runtime and enable actual live debugging of the game and the mod itself with dnSpy, Visual Studio or Rider. All you have to do is to download and copy the [patched mono-2.0-bdwgc.dll](https://github.com/Valheim-Modding/Wiki/blob/main/Debugging.Plugins/mono-2.0-bdwgc.dll) to `<valheim-install-dir>\MonoBleedingEdge\EmbedRuntime` overwriting the existing file.
-
-proceed to: [Step 2](https://github.com/Valheim-Modding/Wiki/wiki/Debugging-Plugins-via-IDE#step-2-compiling-symbols)
-
-### Option B: Converting Valheim into a Development Build
 To be able to debug Valheim, the first step is to turn it into a Development Build. This enables IDEs to attach to it and follow code execution.
 
 * Follow the instructions required to apply [BepInEx to Valheim](https://valheim.thunderstore.io/package/denikson/BepInExPack_Valheim/).
@@ -26,8 +19,6 @@ To be able to debug Valheim, the first step is to turn it into a Development Bui
 If you have followed all steps correctly, you should be able to observe a text at the bottom right hand corner of the screen that reads **Development Build**:
 
 ![Image Valheim Development Build](https://github.com/Valheim-Modding/Wiki/blob/main/Debugging.Plugins/Development.Build.png)
-
-
 
 ## Step 2: Compiling symbols
 The second step is to compile Symbols for your plugins. This allows IDEs to recognize your code when the Development Build executes it. **IF you are using the Jotunn ModStub, you may skip this step, as it has been automated upon your behalf.**
@@ -65,24 +56,15 @@ MonoBehaviour derived types should now resolve correctly in the debugger.
 
 ## Step 4: Debugging your plugin
 
-### Testing with Option A
-* Create a breakpoint somewhere in your code
-* Launch the game
-* (VS 2019) Click Debug > Attach Unity Debugger
-* Click on `Input IP` (it should fill in your local IP automatically)
-* Change the port to `55555` and accept.
-* When your breakpoint is hit, the game will freeze and you will be able to proceed with debugging your plugin.
-
-### Testing with Option B
 * Create a breakpoint
 * Launch the game
 * Attach the process
-  * (VS2019) Click Debug > Attach Unity Debugger and select the only process available.
+  * (VS2022) Click Debug > Attach Unity Debugger and select the only process available.
   * (Rider) Click the Unity symbol at the top: ![Rider's "attach to Unity process button"](https://github.com/paddywaan/Wiki/blob/main/Debugging.Plugins/Rider.AttachToUnityProcess.png), and attach to Valheim:![](https://github.com/Valheim-Modding/Wiki/blob/main/Debugging.Plugins/Rider.AttachDebug.png)
 * When your breakpoint is hit, the game will freeze and you will be able to proceed with debugging your plugin.
 
 ## Known Issues
-* ### VS2019 "Attach Unity Debugger" button not appearing
+* ### VS2022 "Attach Unity Debugger" button not appearing
 
 Some users (paddy) have experienced extreme difficulty attempting to get visual studio to debug BepInEx plugins, and in some cases VS2019 simply refuses to attach to a unity process. Supposedly you just have to download "Visual Studio Tools for Unity", as shown here:
 
