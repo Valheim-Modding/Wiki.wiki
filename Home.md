@@ -6,5 +6,4 @@ Please check the sidebar for available pages!
 
 Any contributions are welcome. Anybody can add new pages.
 
-If there are topics you want to see added, or have further questions, meet and greet other mod authors on a discord server for mod authors :
-https://discord.gg/SWgpkY5b6w
+You can engage with the community at various [discord servers](https://github.com/Valheim-Modding/Wiki/wiki/Modding-Discords)
