@@ -25,6 +25,7 @@
 * [Game Table Dumps (external)](https://valheim-modding.github.io/Jotunn/data/intro.html)
 * [ZDO Hashes](https://github.com/Valheim-Modding/Wiki/wiki/ZDO-Hashes)
 * [RPC Method Registrations](https://github.com/Valheim-Modding/Wiki/wiki/RPC-Method-registrations)
+* [Layers](https://github.com/Valheim-Modding/Wiki/wiki/Layers)
 
 ### MonoBehaviors
 * [How to use Monoscripts from assetstore in Valheim](https://github.com/Valheim-Modding/Wiki/wiki/How-to-use-MonoBehaviors-from-Paid-AssetBundles-with-Valheim)
