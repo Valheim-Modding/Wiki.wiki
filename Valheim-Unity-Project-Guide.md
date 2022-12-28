@@ -11,10 +11,10 @@ Download/install the following:
 1. [Git](https://github.com/git-guides/install-git)
     - Choose the version for your machine. Here is a quicklink to the windows download [Install Git on Windows](https://gitforwindows.org)
     - Once Git is installed, reboot your machine and continue through this guide! Rebooting might not be needed in some cases, but it's advised to do so.
-1. [AssetRipperGUI 0.2.4.2](https://github.com/AssetRipper/AssetRipper/releases/tag/0.2.4.2)
+1. [AssetRipperGUI 0.3.0.0](https://github.com/AssetRipper/AssetRipper/releases/tag/0.3.0.0)
     - Under *Assets*, download <code>AssetRipperGUI_<kbd>Your Operating System</kbd>.zip</code>.
     - Extract it somewhere for later.
-1. [ValheimExportHelper 1.3.0](https://github.com/heinermann/ValheimExportHelper/releases/tag/1.3.0)
+1. [ValheimExportHelper 1.4.0](https://github.com/heinermann/ValheimExportHelper/releases/tag/1.4.0)
     - Under *Assets*, download <code>ValheimExportHelper.zip</code>.
     - Extract it to your `AssetRipper/Plugins` directory (create a `Plugins` folder if it is missing).
 1. [Unity Hub](https://unity3d.com/get-unity/download)
