@@ -7,7 +7,7 @@ This is a collection of common problems and solutions for not working modded ser
 
 If you get this error window, it probably means you could not reach the server. Make sure the server is running and the URL/IP address is correct. If you switched between crossplay and non-crossplay, Valheim sometimes remembers this and wants to connect to the old server. Remove the server from your recent connection list and add it again refresh it.
 
-## Backscreen After Connection Attempt
+## Blackscreen After Connection Attempt
 This can mean a mod uses an outdated ServerSync version internally. You can try to use the [ServerSyncFix](https://valheim.thunderstore.io/package/JereKuusela/Server_Sync_Fix/) by Jere, which patches and write the causing mods to your console. Be aware that this is only a short term workaround, the causing mods are no longer supported by their authors and could break at any time.
 
 ## Mods are not Loading
