@@ -26,16 +26,21 @@ Download/install the following:
 ## Step 1: Rip Assets
 
 1. Run <kbd>AssetRipper</kbd>.
-2. Set *Shader Export Format* to **Yaml Asset**
+
+2. Set *Shader Export Format* to Yaml Asset.
+
    <img width="308" alt="2022-08-04 01_39_01-Asset Ripper GUI" src="https://user-images.githubusercontent.com/1966366/182806124-af4f4765-66c7-4469-8ad7-07880914ddd2.png">
 
 3. Go to *File* ⟶ *Open Folder* and find your Valheim directory.  
+
    <img width="104" alt="2022-07-21 19_15_02-Asset Ripper GUI" src="https://user-images.githubusercontent.com/1966366/181041230-f1747136-079a-40ac-9441-986e9eb99c81.png">
 
 4. The AssetRipper console should contain the Valheim logo. If not, verify that you have the correct version of AssetRipper and ValheimExportHelper, and that it's placed in the AssetRipper `Plugins` directory.  
+
    <img width="464" alt="2022-08-04 01_39_45-C__Users_heine_Downloads_AssetRipperGUI_win64 (2 1 0)_AssetRipper exe" src="https://user-images.githubusercontent.com/1966366/182807165-c9f07b84-f16a-4ddc-be54-e3743683a50b.png">
 
 5. Once loaded, go to *Export* ⟶ *Export all Files* and select a new empty directory (*i.e. `valheim_unity`*).  
+
    <img width="203" alt="2022-07-21 19_16_21-Asset Ripper GUI" src="https://user-images.githubusercontent.com/1966366/181041370-c204a515-bb1c-4464-bab3-2c82e826abf4.png">
 
 6. Wait for it to finish.
@@ -45,16 +50,19 @@ Download/install the following:
 
 1. Run <kbd>Unity Hub</kbd>.
 2. Click on **Open**.  
+
    <img width="222" alt="2022-07-26 00_44_02-Unity Hub 3 2 0" src="https://user-images.githubusercontent.com/1966366/181041876-31c2640a-c496-4785-885f-532656d008d1.png">
 
 3. Find and select `valheim_unity/valheim/Valheim <version> - <date>` and click **Open**.
 4. If the *API Update Required* message box appears, click **I Made a Backup. Go Ahead!**.  
+
    <img width="291" alt="2022-08-04 02_09_59-API Update Required" src="https://user-images.githubusercontent.com/1966366/182809760-ab72995d-27a2-4fa9-a0d9-15edf4ed6d74.png">
 
 5. Wait until the project is fully loaded.
 
-🥳 That's it. You should now be able to fully play the entire game in the Unity Editor if needed. To do so, open the ***loading*** scene, then click the play button at the top.  
-<img width="800" alt="2022-08-04 02_23_41-ExportedProject - start - PC, Mac   Linux Standalone - Unity 2020 3 33f1 Persona" src="https://user-images.githubusercontent.com/1966366/182812604-56375909-fdbc-4e47-b772-64ef17cdce9e.png">
+🥳 That's it. You should now be able to fully play the entire game in the Unity Editor if needed. To do so, open the ***loading*** scene, then click the play button at the top. 
+ 
+   <img width="800" alt="2022-08-04 02_23_41-ExportedProject - start - PC, Mac   Linux Standalone - Unity 2020 3 33f1 Persona" src="https://user-images.githubusercontent.com/1966366/182812604-56375909-fdbc-4e47-b772-64ef17cdce9e.png">
 
 ### Notes on Current Issues
 
