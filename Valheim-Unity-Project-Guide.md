@@ -14,7 +14,7 @@ Download/install the following:
 1. [AssetRipperGUI 0.3.0.0](https://github.com/AssetRipper/AssetRipper/releases/tag/0.3.0.0)
     - Under *Assets*, download <code>AssetRipperGUI_<kbd>Your Operating System</kbd>.zip</code>.
     - Extract it somewhere for later.
-1. [ValheimExportHelper 1.4.0](https://github.com/heinermann/ValheimExportHelper/releases/tag/1.4.0)
+1. [ValheimExportHelper 1.5.0](https://github.com/heinermann/ValheimExportHelper/releases/tag/1.5.0)
     - Under *Assets*, download <code>ValheimExportHelper.zip</code>.
     - Extract it to your `AssetRipper/Plugins` directory (create a `Plugins` folder if it is missing).
 1. [Unity Hub](https://unity3d.com/get-unity/download)
