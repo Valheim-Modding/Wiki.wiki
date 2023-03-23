@@ -4,7 +4,7 @@ This article is based upon [Debugging-Unity-Games](https://github.com/dnSpy/dnSp
 ## Step 1: Enabling the game's debug mode:
 
 ### Option A: Debugging the release build
-Thanks to mono and unity-mono being open source, you can patch and compile our own mono runtime and enable actual live debugging of the game and the mod itself with dnSpy, Visual Studio or Rider. All you have to do is to download and copy the patched [patched mono-2.0-bdwgc.dll](https://github.com/Neoshrimp/dnSpy-Unity-mono-unity2021.xx/blob/unity2021/builds/Release/unity-2020.3.43/win64/mono-2.0-bdwgc.dll) to `<valheim-install-dir>\MonoBleedingEdge\EmbedRuntime` overwriting the existing file.
+Thanks to mono and unity-mono being open source, you can patch and compile our own mono runtime and enable actual live debugging of the game and the mod itself with dnSpy, Visual Studio or Rider. All you have to do is to download and copy the [patched mono-2.0-bdwgc.dll](https://github.com/Neoshrimp/dnSpy-Unity-mono-unity2021.xx/blob/unity2021/builds/Release/unity-2020.3.43/win64/mono-2.0-bdwgc.dll) to `<valheim-install-dir>\MonoBleedingEdge\EmbedRuntime` overwriting the existing file.
 
 proceed to: [Step 2](https://github.com/Valheim-Modding/Wiki/wiki/Debugging-Plugins-via-IDE#step-2-compiling-symbols)
 
