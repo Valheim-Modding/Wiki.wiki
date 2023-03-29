@@ -19,7 +19,7 @@ Download/install the following:
     - Extract it to your `AssetRipper/Plugins` directory (create a `Plugins` folder if it is missing).
 1. [Unity Hub](https://unity3d.com/get-unity/download)
     - Click on **Download Unity Hub** and install it.
-1. [Unity 2020.3.33](https://unity3d.com/unity/whats-new/2020.3.33)
+1. [Unity 2020.3.45](https://unity.com/releases/editor/whats-new/2020.3.45) (!! NEW VERSION !! 3/28/2023)
     - Click on the link in *Install this version with <ins>Unity Hub</ins>.*.
     - When installing Unity, you can uncheck all optional modules.
 
