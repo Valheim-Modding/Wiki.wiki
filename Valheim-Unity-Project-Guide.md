@@ -31,20 +31,23 @@ Download/install the following:
 
    <img width="308" alt="2022-08-04 01_39_01-Asset Ripper GUI" src="https://user-images.githubusercontent.com/1966366/182806124-af4f4765-66c7-4469-8ad7-07880914ddd2.png">
 
-3. Go to *File* ⟶ *Open Folder* and find your Valheim directory.  
+3. Set *Decompiled* to DLL Export Without Renaming.
+
+   <img width="308" alt="2022-08-04 01_39_01-Asset Ripper GUI" src="https://i.imgur.com/5BDs1Yb.png">
+
+4. Go to *File* ⟶ *Open Folder* and find your Valheim directory.  
 
    <img width="104" alt="2022-07-21 19_15_02-Asset Ripper GUI" src="https://user-images.githubusercontent.com/1966366/181041230-f1747136-079a-40ac-9441-986e9eb99c81.png">
 
-4. The AssetRipper console should contain the Valheim logo. If not, verify that you have the correct version of AssetRipper and ValheimExportHelper, and that it's placed in the AssetRipper `Plugins` directory.  
+5. The AssetRipper console should contain the Valheim logo. If not, verify that you have the correct version of AssetRipper and ValheimExportHelper, and that it's placed in the AssetRipper `Plugins` directory.  
 
    <img width="464" alt="2022-08-04 01_39_45-C__Users_heine_Downloads_AssetRipperGUI_win64 (2 1 0)_AssetRipper exe" src="https://user-images.githubusercontent.com/1966366/182807165-c9f07b84-f16a-4ddc-be54-e3743683a50b.png">
 
-5. Once loaded, go to *Export* ⟶ *Export all Files* and select a new empty directory (*i.e. `valheim_unity`*).  
+6. Once loaded, go to *Export* ⟶ *Export all Files* and select a new empty directory (*i.e. `valheim_unity`*).  
 
    <img width="203" alt="2022-07-21 19_16_21-Asset Ripper GUI" src="https://user-images.githubusercontent.com/1966366/181041370-c204a515-bb1c-4464-bab3-2c82e826abf4.png">
 
-6. Wait for it to finish.
-
+7. Wait for it to finish.
 
 ## Step 2: Open in Unity
 
@@ -60,9 +63,9 @@ Download/install the following:
 
 5. Wait until the project is fully loaded.
 
-🥳 That's it. You should now be able to fully play the entire game in the Unity Editor if needed. To do so, open the ***loading*** scene, then click the play button at the top. 
- 
-   <img width="800" alt="2022-08-04 02_23_41-ExportedProject - start - PC, Mac   Linux Standalone - Unity 2020 3 33f1 Persona" src="https://user-images.githubusercontent.com/1966366/182812604-56375909-fdbc-4e47-b772-64ef17cdce9e.png">
+6. Delete the Unity.Input.dll and install Unity Input package via Package Manager.
+
+🥳 That's it. Happy modding!
 
 ### Notes on Current Issues
 
@@ -77,8 +80,6 @@ Destroying an object in edit mode destroys it permanently.
 #### Common Issues
 - Mouse does not get locked to the playtest window.
 - Some UI elements like the stamina bar don't disappear or will flash.
-
-
 
 <details><summary>
 
