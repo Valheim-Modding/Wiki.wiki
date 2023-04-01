@@ -69,7 +69,7 @@ Download/install the following:
 
 7. Wait until the project is fully loaded.
 
-8. Delete the Unity.Input.dll and install Unity Input package via Package Manager.
+8. Delete the Unity.InputSystem.dll found in Assets/Plugins and install Unity Input package via Package Manager.
 
 🥳 That's it. Happy modding!
 
