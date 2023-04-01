@@ -83,7 +83,7 @@ Both methods require shader replacer.
 
 ### Notes about Decompile vs no Decompile
 
-Use Decompile if you want to be able to have all the Dlls in a decompile form and easy access to all scripts.
+Use Decompile if you want to be able to have all the DLLs in a decompile form and easy access to all scripts.
 
 Use DLL Export Without Renaming if you want all your DLLs in a compiled form and don't need easy access to all scripts.
 
