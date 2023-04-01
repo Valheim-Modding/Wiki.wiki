@@ -52,18 +52,24 @@ Download/install the following:
 ## Step 2: Open in Unity
 
 1. Run <kbd>Unity Hub</kbd>.
+
 2. Click on **Open**.  
 
    <img width="222" alt="2022-07-26 00_44_02-Unity Hub 3 2 0" src="https://user-images.githubusercontent.com/1966366/181041876-31c2640a-c496-4785-885f-532656d008d1.png">
 
-3. Find and select `valheim_unity/valheim/Valheim <version> - <date>` and click **Open**.
-4. If the *API Update Required* message box appears, click **I Made a Backup. Go Ahead!**.  
+3. Delete the folder *AssetRiper* and then rename `valheim_unity/valheim/Valheim <version> - <date>` to whatever you like.
+
+4. Move the folder to a permanent location.
+
+5. Find and select `valheim_unity/valheim/Valheim <version> - <date>` or what you renamed it to and click **Open**.
+
+6. If the *API Update Required* message box appears, click **I Made a Backup. Go Ahead!**.  
 
    <img width="291" alt="2022-08-04 02_09_59-API Update Required" src="https://user-images.githubusercontent.com/1966366/182809760-ab72995d-27a2-4fa9-a0d9-15edf4ed6d74.png">
 
-5. Wait until the project is fully loaded.
+7. Wait until the project is fully loaded.
 
-6. Delete the Unity.Input.dll and install Unity Input package via Package Manager.
+8. Delete the Unity.Input.dll and install Unity Input package via Package Manager.
 
 🥳 That's it. Happy modding!
 
