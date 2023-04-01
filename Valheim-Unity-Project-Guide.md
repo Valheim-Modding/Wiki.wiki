@@ -76,12 +76,15 @@ Download/install the following:
 ### Notes about Shaders
 
 Use Dummy if you want to be able to edit the shaders in Unity and don't care that they don't look correct.
+
 Use Yaml if you want to be able to see correct shaders in Unity and don't plan on editing them.
+
 Both methods require shader replacer.
 
 ### Notes about Decompile vs no Decompile
 
 Use Decompile if you want to be able to have all the Dlls in a decompile form and easy access to all scripts.
+
 Use DLL Export Without Renaming if you want all your DLLs in a compiled form and don't need easy access to all scripts.
 
 In the most recent rips, picking Decompile will throw errors about TextMeshPro while picking DLL Export Without Renaming does not.
