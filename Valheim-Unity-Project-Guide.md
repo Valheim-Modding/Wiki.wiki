@@ -79,7 +79,7 @@ Use Dummy if you want to be able to edit the shaders in Unity and don't care tha
 
 Use Yaml if you want to be able to see correct shaders in Unity and don't plan on editing them.
 
-Both methods require shader replacer.
+Both methods require Shader Replacer (Included in all Azumatts templates) if used.
 
 ### Notes about Decompile vs no Decompile
 
