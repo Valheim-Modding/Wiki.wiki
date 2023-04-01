@@ -57,7 +57,7 @@ Download/install the following:
 
    <img width="222" alt="2022-07-26 00_44_02-Unity Hub 3 2 0" src="https://user-images.githubusercontent.com/1966366/181041876-31c2640a-c496-4785-885f-532656d008d1.png">
 
-3. Delete the folder *AssetRiper* and then rename `valheim_unity/valheim/Valheim <version> - <date>` to whatever you like.
+3. Delete the folder *AssetRipper* and then rename `valheim_unity/valheim/Valheim <version> - <date>` to whatever you like.
 
 4. Move the folder to a permanent location.
 
@@ -72,6 +72,19 @@ Download/install the following:
 8. Delete the Unity.Input.dll and install Unity Input package via Package Manager.
 
 🥳 That's it. Happy modding!
+
+### Notes about Shaders
+
+Use Dummy if you want to be able to edit the shaders in Unity and don't care that they don't look correct.
+Use Yaml if you want to be able to see correct shaders in Unity and don't plan on editing them.
+Both methods require shader replacer.
+
+### Notes about Decompile vs no Decompile
+
+Use Decompile if you want to be able to have all the Dlls in a decompile form and easy access to all scripts.
+Use DLL Export Without Renaming if you want all your DLLs in a compiled form and don't need easy access to all scripts.
+
+In the most recent rips, picking Decompile will throw errors about TextMeshPro while picking DLL Export Without Renaming does not.
 
 ### Notes on Current Issues
 
