@@ -5,6 +5,9 @@
 * [Modding Discords](https://github.com/Valheim-Modding/Wiki/wiki/Modding-Discords)
 * [Server Troubleshooting](https://github.com/Valheim-Modding/Wiki/wiki/Server-Troubleshooting)
 
+### Intermediate Tutorials
+* [Attaching Weapons & Armor](https://github.com/Valheim-Modding/Wiki/wiki/Attaching-Weapons-&-Armor)
+
 ### Advanced Tutorials
 * [Custom Sounds](https://github.com/Valheim-Modding/Wiki/wiki/Custom-Sounds)
 * [Replacing Valheim Animations](https://github.com/Valheim-Modding/Wiki/wiki/Replacing-Valheim-Animations)
