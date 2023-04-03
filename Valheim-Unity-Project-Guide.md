@@ -87,7 +87,7 @@ Use Decompile if you want to be able to have all the DLLs in a decompile form an
 
 Use DLL Export Without Renaming if you want all your DLLs in a compiled form and don't need easy access to all scripts.
 
-In the most recent rips, picking Decompile will throw errors about TextMeshPro while picking DLL Export Without Renaming does not.
+In the most recent Valheim version, ripping using Decompiled results in TMP compilation errors, this does not happen with DLL Export Without Renaming.
 
 ### Notes on Current Issues
 
