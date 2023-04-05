@@ -55,6 +55,8 @@ Skinned Meshes allow rigging your mesh to the character avatar. This gives you a
 
     ![child_of_constraint](https://i.imgur.com/dGQW0SQ.png)
 
+    If your weapon/armor does not snap to the attachment point after setting this modifier click "set inverse" then "clear inverse", your item should now have snapped to the attachment point.
+
 3. Setting up the armature modifier
     * In order to setup an armature constraint which will transfer kinetics to your attached piece you will first need to create a vertext group with all pieces of the model selected. If you have multiple models or models attached to different parts, each attachment area will need its own vertext group. Vertext groups should use the same name (and casing) as their target bone attachment. All bones are listed in the Armature, in the example we are attaching a weapon so we are attaching to the _LeftHand_. Vertext groups are found on object properties by selecting the parent empty or directly selecting the mesh.
 
