@@ -79,9 +79,9 @@ Dummy shaders are editable and can be used with Shader Replacer but they will lo
 
 Yaml shaders are not editable and will spam shader warnings if not replaced but they look correct in Unity.
 
-Pick dummy if you want to use Valheims shaders with Shader Replacer.
+Pick Dummy if you want to use Valheims shaders with Shader Replacer.
 
-Pick Yaml if you plan on replacing the shaders with something else like Standard, Legacy.
+Pick Yaml if you plan on replacing the shaders with something else like Standard, Legacy, custom.
 
 ### Notes about Decompile vs no Decompile
 
