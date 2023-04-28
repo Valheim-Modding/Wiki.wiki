@@ -75,11 +75,13 @@ Download/install the following:
 
 ### Notes about Shaders
 
-Use Dummy if you want to be able to edit the shaders in Unity and don't care that they don't look correct.
+Dummy shaders are editable and can be used with Shader Replacer but they will look broken in Unity.
 
-Use Yaml if you want to be able to see correct shaders in Unity and don't plan on editing them.
+Yaml shaders are not editable and will spam shader warnings if not replaced but they look correct in Unity.
 
-Both methods require Shader Replacer (Included in all Azumatts templates) if used.
+Pick dummy if you want to use Valheims shaders with Shader Replacer.
+
+Pick Yaml if you plan on replacing the shaders with something else like Standard, Legacy.
 
 ### Notes about Decompile vs no Decompile
 
