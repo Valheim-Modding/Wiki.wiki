@@ -1,9 +1,20 @@
+**ArmorStand**
+| Name                  | Method                | Params           | Registers to | Hash        |
+|-----------------------|-----------------------|------------------|--------------|-------------|
+| RPC_DropItem          | RPC_Alert             | Int              | ZNetView     |   304512636 |
+| RPC_DropItemByName    | RPC_DropItemByName    | String           | ZNetView     | |
+| RPC_RequestOwn        | RPC_RequestOwn        | _NONE_           | ZNetView     | |
+| RPC_DestroyAttachment | RPC_DestroyAttachment | Int              | ZNetView     | | 
+| RPC_SetVisualItem     | RPC_SetVisualItem     | Int, String, Int | ZNetView     | |
+| RPC_SetPose           | RPC_SetPose           | Int              | ZNetView     | |
+
 **BaseAI**
 
 | Name                | Method                  | Params                | Registers to | Hash        |
 |---------------------|-------------------------|-----------------------|--------------|-------------|
 | Alert               | RPC_Alert               | _NONE_                | ZNetView     |   304512636 |
 | OnNearProjectileHit | RPC_OnNearProjectileHit | Vector3, Float, ZDOID | ZNetView     |    22808997 |
+| SetAggravated       | RPC_SetAggravated       | Bool, Int             | ZNetView     | |
 
 **Beehive**
 
@@ -13,20 +24,23 @@
 
 **Character**
 
-| Name       | Method         | Params      | Registers to | Hash        |
-|------------|----------------|-------------|--------------|-------------|
-| Damage     | RPC_Damage     | HitData     | ZNetView     | -2024040277 |
-| Heal       | RPC_Heal       | Float, Bool | ZNetView     |             |
-| AddNoise   | RPC_AddNoise   | Float       | ZNetView     |   491146795 |
-| Stagger    | RPC_Stagger    | Vector3     | ZNetView     |             |
-| ResetCloth | RPC_ResetCloth | _NONE_      | ZNetView     | -1395165107 |
-| SetTamed   | RPC_SetTamed   | Bool        | ZNetView     |   769263479 |
+| Name           | Method          | Params                    | Registers to | Hash        |
+|----------------|-----------------|---------------------------|--------------|-------------|
+| Damage         | RPC_Damage      | HitData                   | ZNetView     | -2024040277 |
+| Heal           | RPC_Heal        | Float, Bool               | ZNetView     |             |
+| AddNoise       | RPC_AddNoise    | Float                     | ZNetView     |   491146795 |
+| Stagger        | RPC_Stagger     | Vector3                   | ZNetView     |             |
+| ResetCloth     | RPC_ResetCloth  | _NONE_                    | ZNetView     | -1395165107 |
+| SetTamed       | RPC_SetTamed    | Bool                      | ZNetView     |   769263479 |
+| FreezeFrame    | RPC_FreezeFrame | Float                     | ZNetView     |             |
+| RPC_TeleportTo | RPC_TeleportTo  | Vector3, Quaternion, Bool | ZNetView     |             |
 
 **Chat**
 
-| Name        | Method          | Params                       | Registers to | Hash        |
-|-------------|-----------------|------------------------------|--------------|-------------|
-| ChatMessage | RPC_ChatMessage | Vector3, Int, String, String | ZRoutedRpc   | -1182660091 |
+| Name               | Method             | Params                                 | Registers to | Hash        |
+|--------------------|--------------------|----------------------------------------|--------------|-------------|
+| ChatMessage        | RPC_ChatMessage    | Vector3, Int, UserInfo, String, String | ZRoutedRpc   | -1182660091 |
+| RPC_TeleportPlayer | RPC_TeleportPlayer | Vector3, Quaternion, Bool              | ZRoutedRpc   | |
 
 **Container**
 
@@ -180,15 +194,39 @@
 
 **Projectile**
 
-| Name  | Method    | Params | Registers to |
-|-------|-----------|--------|--------------|
-| OnHit | RPC_OnHit | _NONE_ | ZNetView     |
+| Name       | Method     | Params | Registers to |
+|------------|------------|--------|--------------|
+| RPC_OnHit  | RPC_OnHit  | _NONE_ | ZNetView     |
+| RPC_Attach | RPC_Attach |  ZDOID | ZNetView     |
 
 **RandEventSystem**
 
 | Name     | Method       | Params                 | Registers to | Hash        |
 |----------|--------------|------------------------|--------------|-------------|
 | SetEvent | RPC_SetEvent | String, Float, Vector3 | ZRoutedRpc   | -1550530018 |
+
+**ResourceRoot**
+
+| Name      | Method    | Params | Registers to | Hash        |
+|-----------|-----------|--------|--------------|-------------|
+| RPC_Drain | RPC_Drain | Float  | ZRoutedRpc   | |
+
+**Sadle**
+
+| Name           | Method             | Params              | Registers to | Hash        |
+|----------------|--------------------|---------------------|--------------|-------------|
+| RequestControl | RPC_RequestControl | ZDOID               | ZRoutedRpc   |             |
+| ReleaseControl | RPC_ReleaseControl | ZDOID               | ZRoutedRpc   |             |
+| RequestRespons | RPC_RequestRespons | Bool                | ZRoutedRpc   | |
+| RemoveSaddle   | RPC_RemoveSaddle   | Vector3             | ZRoutedRpc   | |
+| Controls       | RPC_Controls       | Vector3, Int, Float | ZRoutedRpc   | |
+
+**SapCollector**
+
+| Name              | Method            | Params                 | Registers to | Hash        |
+|-------------------|-------------------|------------------------|--------------|-------------|
+| RPC_Extract       | RPC_Extract       | _NONE_                 | ZRoutedRpc   |             |
+| RPC_UpdateEffects | RPC_UpdateEffects | _NONE_                 | ZRoutedRpc   |             |
 
 **SEMan**
 
@@ -223,15 +261,19 @@
 
 **Talker**
 
-| Name | Method  | Params              | Registers to | Hash        |
-|------|---------|---------------------|--------------|-------------|
-| Say  | RPC_Say | Int, String, String | ZNetView     |   696031011 |
+| Name | Method  | Params                        | Registers to | Hash        |
+|------|---------|-------------------------------|--------------|-------------|
+| Say  | RPC_Say | Int, UserInfo, String, String | ZNetView     |   696031011 |
 
 **Tameable**
 
-| Name    | Method      | Params | Registers to | Hash        |
-|---------|-------------|--------|--------------|-------------|
-| Command | RPC_Command | ZDOID  | ZNetView     |   453702939 |
+| Name         | Method        | Params         | Registers to | Hash        |
+|--------------|---------------|----------------|--------------|-------------|
+| Command      | RPC_Command   | ZDOID          | ZNetView     |   453702939 |
+| SetName      | RPC_SetName   | String, String | ZNetView     | |
+| RPC_UnSummon | RPC_UnSummon  | _NONE_         | ZNetView     | |
+| AddSaddle    | RPC_AddSaddle | _NONE_         | ZNetView     | |
+| SetSaddle    | RPC_SetSaddle | Bool           | ZNetView     | |
 
 **TeleportWorld**
 
@@ -244,6 +286,12 @@
 | Name           | Method             | Params   | Registers to | Hash        |
 |----------------|--------------------|----------|--------------|-------------|
 | ApplyOperation | RPC_ApplyOperation | ZPackage | ZNetView     |  1344636125 |
+
+**Trap**
+
+| Name           | Method       | Params | Registers to | Hash        |
+|----------------|--------------|--------|--------------|-------------|
+| RPC_SetState   | RPC_SetState | Int    | ZNetView     | |
 
 **TreeBase**
 
@@ -258,6 +306,18 @@
 | Name   | Method     | Params  | Registers to |
 |--------|------------|---------|--------------|
 | Damage | RPC_Damage | HitData | ZNetView     |
+
+**TriggerSpawner**
+| Name    | Method      | Params  | Registers to |
+|---------|-------------|---------|--------------|
+| Trigger | RPC_Trigger | _NONE   | ZNetView     |
+
+**Turret**
+
+| Name          | Method        | Params | Registers to | Hash        |
+|---------------|---------------|--------|--------------|-------------|
+| RPC_AddAmmo   | RPC_SetTarget | String | ZNetView     | |
+| RPC_SetTarget | RPC_SetTarget | ZDOID  | ZNetView     | |
 
 **Vagon**
 
@@ -291,6 +351,7 @@
 | PeerInfo        | RPC_PeerInfo        | ZPackage      | ZRpc         |  -725574882 |
 | Disconnect      | RPC_Disconnect      | _NONE_        | ZRpc         |   838896224 |
 | ServerHandshake | RPC_ServerHandshake | _NONE_        | ZRpc         |  1233642074 |
+| Kicked          | RPC_Kicked          | _NONE_        | ZRpc         |   197523735 |
 | Error           | RPC_Error           | Int           | ZRpc         |    22442200 |
 | ClientHandshake | RPC_ClientHandshake | Bool          | ZRpc         |  1021693670 |
 | RefPos          | RPC_RefPos          | Vector3, Bool | ZRpc         |  1664081997 |
