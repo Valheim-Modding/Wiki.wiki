@@ -35,7 +35,7 @@ Download/install the following:
 
    <img width="308" alt="2022-08-04 01_39_01-Asset Ripper GUI" src="https://i.imgur.com/5BDs1Yb.png">
 
-4. Go to *File* ⟶ *Open Folder* and find your Valheim directory.  
+4. Go to *File* ⟶ *Open Folder* and find your Valheim directory and select valheim_Data.  
 
    <img width="104" alt="2022-07-21 19_15_02-Asset Ripper GUI" src="https://user-images.githubusercontent.com/1966366/181041230-f1747136-079a-40ac-9441-986e9eb99c81.png">
 
