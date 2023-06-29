@@ -4,7 +4,7 @@ This article is based upon [Debugging-Unity-Games](https://github.com/dnSpy/dnSp
 ## Step 1: Enabling the game's debug mode:
 
 ### Option A: Debugging the release build
-Thanks to mono and unity-mono being open source, you can patch and compile our own mono runtime and enable actual live debugging of the game and the mod itself with dnSpy, Visual Studio or Rider. All you have to do is to download and copy the [patched mono-2.0-bdwgc.dll](https://github.com/Neoshrimp/dnSpy-Unity-mono-unity2021.xx/blob/unity2021/builds/Release/unity-2020.3.43/win64/mono-2.0-bdwgc.dll) to `<valheim-install-dir>\MonoBleedingEdge\EmbedRuntime` overwriting the existing file.
+Thanks to mono and unity-mono being open source, you can patch and compile our own mono runtime and enable actual live debugging of the game and the mod itself with dnSpy, Visual Studio, or Rider. All you have to do is to download and copy the [patched mono-2.0-bdwgc.dll](https://github.com/Neoshrimp/dnSpy-Unity-mono-unity2021.xx/blob/unity2021/builds/Release/unity-2020.3.43/win64/mono-2.0-bdwgc.dll) to `<valheim-install-dir>\MonoBleedingEdge\EmbedRuntime` overwriting the existing file.
 
 proceed to: [Step 2](https://github.com/Valheim-Modding/Wiki/wiki/Debugging-Plugins-via-IDE#step-2-compiling-symbols)
 
@@ -23,7 +23,7 @@ To be able to debug Valheim, the first step is to turn it into a Development Bui
 * Open `<valheim-install-dir>\valheim_Data\boot.config` and append the line: `player-connection-debug=1` and save.
 * Launch the game
 
-If you have followed all steps correctly, you should be able to observe a text at the bottom right hand corner of the screen that reads **Development Build**:
+If you have followed all steps correctly, you should be able to observe a text at the bottom right-hand corner of the screen that reads **Development Build**:
 
 ![Image Valheim Development Build](https://github.com/Valheim-Modding/Wiki/blob/main/Debugging.Plugins/Development.Build.png)
 
@@ -32,8 +32,8 @@ The second step is to compile Symbols for your plugins. This allows IDEs to reco
 
 * Download [pdb2mdb](https://gist.github.com/jbevain/ba23149da8369e4a966f#file-pdb2mdb-exe) and place it in the root of your solution.
   * If you are using [this Rider template](https://github.com/Valheim-Modding/Wiki/blob/main/Debugging.Plugins/ValheimPluginTemplate.zip), then the PostBuild should already be setup, and you can skip the following step.
-  * If not, the code bellow is meant to automate the debug and release process. If you structure your binary/build directories such that the various metadata required for upload are present and in the correct location for archiving, the build events bellow should be able to be tailored to your needs.
-* Add a property group which contains the following PostBuild:
+  * If not, the code below is meant to automate the debug and release process. If you structure your binary/build directories such that the various metadata required for upload are present and in the correct location for archiving, the build events below should be able to be tailored to your needs.
+* Add a property group that contains the following PostBuild:
 ```xml
   <PropertyGroup>
     <PostBuildEvent>
@@ -59,7 +59,7 @@ The fix is to have BepInEx dump the modified version to disk as another dll, so 
 2. Run the game like normal, then quit again once you reach the main menu.
 3. **Only do this if it doesn't already work after step 2**: replace your reference to `UnityEngine.CoreModule.dll` with the one now found in `BepInEx\DumpedAssemblies`.
 
-MonoBehaviour derived types should now resolve correctly in the debugger.
+MonoBehaviour-derived types should now resolve correctly in the debugger.
 
 ## Step 4: Debugging your plugin
 
@@ -90,13 +90,13 @@ But "Attach Unity Debugger" button won't appear in Debug menu:
 
 ![Image showing visual studio's debug menu, absent the "Attach to Unity Debug" option](https://github.com/Valheim-Modding/Wiki/blob/main/Debugging.Plugins/VSAttachUnity.png)
 
-**RESOLVED!:** The above issue has been resolved by purging visual studio from the system and re-installing.
+**RESOLVED!:** The above issue has been resolved by purging visual studio from the system and re-installing it.
 
 * ### Failed to load Mono
 
   * **Solution 1.** If you were trying to convert Valheim into a Development Build try to copy `<unity-install-dir>\Editor\Data\PlaybackEngines\windowsstandalonesupport\Variations\win64_development_mono\MonoBleedingEdge` and paste it into `<valheim-install-dir>`, overwriting everything.
 
-  * **Solution 2.** Uninstall **Unity Hub** and/or **Unity 2020.3.33**. Install a fresh copy of Valheim or revert back to your backup. Reinstall [Unity Hub](https://unity3d.com/get-unity/download). Follow the steps of [Option A](https://github.com/Valheim-Modding/Wiki/wiki/Debugging-Plugins-via-IDE#option-a-converting-valheim-into-a-development-build). Remember to install **Unity 2020.3.33** through **Unity Hub**.
+  * **Solution 2.** Uninstall **Unity Hub** and/or **Unity 2020.3.45**. Install a fresh copy of Valheim or revert back to your backup. Reinstall [Unity Hub](https://unity3d.com/get-unity/download). Follow the steps of [Option A](https://github.com/Valheim-Modding/Wiki/wiki/Debugging-Plugins-via-IDE#option-a-converting-valheim-into-a-development-build). Remember to install **Unity 2020.3.45** through **Unity Hub**.
 
 * ### Breakpoints are not being hit
 This may be caused by attaching the process too early. Try to attach it after Main Menu finish loading.
