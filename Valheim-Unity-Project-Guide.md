@@ -11,12 +11,13 @@ Download/install the following:
 1. [Git](https://github.com/git-guides/install-git)
     - Choose the version for your machine. Here is a quicklink to the windows download [Install Git on Windows](https://gitforwindows.org)
     - Once Git is installed, reboot your machine and continue through this guide! Rebooting might not be needed in some cases, but it's advised to do so.
-1. [AssetRipperGUI 0.3.0.0](https://github.com/AssetRipper/AssetRipper/releases/tag/0.3.0.0)
+1. [AssetRipper 0.3.0.0](https://github.com/AssetRipper/AssetRipper/releases/tag/0.3.0.0)
+    - This version **is** a December pre-release, not the latest version.
     - Under *Assets*, download <code>AssetRipperGUI_<kbd>Your Operating System</kbd>.zip</code>.
     - Extract it somewhere for later.
 1. [ValheimExportHelper 1.5.0](https://github.com/heinermann/ValheimExportHelper/releases/tag/1.5.0)
     - Under *Assets*, download <code>ValheimExportHelper.zip</code>.
-    - Extract it to your `AssetRipper/Plugins` directory (create a `Plugins` folder if it is missing).
+    - Extract all (4) files to the `AssetRipper/Plugins` directory (create a `Plugins` folder if it is missing).
 1. [Unity Hub](https://unity3d.com/get-unity/download)
     - Click on **Download Unity Hub** and install it.
 1. [Unity 2020.3.45](https://unity.com/releases/editor/whats-new/2020.3.45) (!! NEW VERSION !! 3/28/2023)
@@ -27,19 +28,19 @@ Download/install the following:
 
 1. Run <kbd>AssetRipper</kbd>.
 
-2. Set *Shader Export Format* to Yaml Asset.
+2. Set *Shader Export Format* to **Yaml Asset**.
 
    <img width="308" alt="2022-08-04 01_39_01-Asset Ripper GUI" src="https://user-images.githubusercontent.com/1966366/182806124-af4f4765-66c7-4469-8ad7-07880914ddd2.png">
 
-3. Set *Decompiled* to DLL Export Without Renaming.
+3. Set *Script Export Format* to **DLL Export Without Renaming**.
 
    <img width="308" alt="2022-08-04 01_39_01-Asset Ripper GUI" src="https://i.imgur.com/5BDs1Yb.png">
 
-4. Go to *File* ⟶ *Open Folder* and find your Valheim directory and select valheim_Data.  
+4. Go to *File* ⟶ *Open Folder*. Find your Valheim directory and select valheim_Data.  
 
    <img width="104" alt="2022-07-21 19_15_02-Asset Ripper GUI" src="https://user-images.githubusercontent.com/1966366/181041230-f1747136-079a-40ac-9441-986e9eb99c81.png">
 
-5. The AssetRipper console should contain the Valheim logo. If not, verify that you have the correct version of AssetRipper and ValheimExportHelper, and that it's placed in the AssetRipper `Plugins` directory.  
+5. The AssetRipper console should contain ascii art of the Valheim logo. If not, verify that you have the correct version of AssetRipper and ValheimExportHelper, and that it's placed in the AssetRipper `Plugins` directory.  
 
    <img width="464" alt="2022-08-04 01_39_45-C__Users_heine_Downloads_AssetRipperGUI_win64 (2 1 0)_AssetRipper exe" src="https://user-images.githubusercontent.com/1966366/182807165-c9f07b84-f16a-4ddc-be54-e3743683a50b.png">
 
@@ -57,39 +58,41 @@ Download/install the following:
 
    <img width="222" alt="2022-07-26 00_44_02-Unity Hub 3 2 0" src="https://user-images.githubusercontent.com/1966366/181041876-31c2640a-c496-4785-885f-532656d008d1.png">
 
-3. Delete the folder *AssetRipper* and then rename `valheim_unity/valheim/Valheim <version> - <date>` to whatever you like.
+3. Delete the folder *AssetRipper* from `valheim_unity/valheim/Valheim <version> - <date>`.
 
-4. Move the folder to a permanent location.
+4. Rename your export folder `valheim_unity/valheim/Valheim <version> - <date>` to whatever you like, i.e. `valheim_export`.
 
-5. Find and select `valheim_unity/valheim/Valheim <version> - <date>` or what you renamed it to and click **Open**.
+5. Move the folder to a permanent location.
 
-6. If the *API Update Required* message box appears, click **I Made a Backup. Go Ahead!**.  
+6. Find and select `valheim_unity/valheim/valheim_export` and click **Open**.
+
+7. If the *API Update Required* message box appears, click **I Made a Backup. Go Ahead!**.  
 
    <img width="291" alt="2022-08-04 02_09_59-API Update Required" src="https://user-images.githubusercontent.com/1966366/182809760-ab72995d-27a2-4fa9-a0d9-15edf4ed6d74.png">
 
-7. Wait until the project is fully loaded.
+8. Wait until the project is fully loaded.
 
-8. Delete the Unity.InputSystem.dll found in Assets/Plugins and install Unity Input package via Package Manager.
+9. Delete the Unity.InputSystem.dll found in Assets/Plugins and install Unity Input package via Package Manager.
 
 🥳 That's it. Happy modding!
 
 ### Notes about Shaders
 
-Dummy shaders are editable and can be used with Shader Replacer but they will look broken in Unity.
+- Dummy shaders are editable and can be used with Shader Replacer but they will look broken in Unity.
 
-Yaml shaders are not editable and will spam shader warnings if not replaced but they look correct in Unity.
+- Yaml shaders are not editable and will spam shader warnings if not replaced but they look correct in Unity.
 
-Pick Dummy if you want to use Valheims shaders with Shader Replacer.
+- Pick Dummy if you want to use Valheims shaders with Shader Replacer.
 
-Pick Yaml if you plan on replacing the shaders with something else like Standard, Legacy, custom.
+- Pick Yaml if you plan on replacing the shaders with something else like Standard, Legacy, custom.
 
 ### Notes about Decompile vs no Decompile
 
-Use Decompile if you want to be able to have all the DLLs in a decompile form and easy access to all scripts.
+- Use Decompile if you want to be able to have all the DLLs in a decompile form and easy access to all scripts.
 
-Use DLL Export Without Renaming if you want all your DLLs in a compiled form and don't need easy access to all scripts.
+- Use DLL Export Without Renaming if you want all your DLLs in a compiled form and don't need easy access to all scripts.
 
-In the most recent Valheim version, ripping using Decompiled results in TMP compilation errors, this does not happen with DLL Export Without Renaming.
+- In the most recent Valheim version, ripping using Decompiled results in TMP compilation errors, this does not happen with DLL Export Without Renaming.
 
 ### Notes on Current Issues
 
