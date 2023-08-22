@@ -28,7 +28,7 @@ Download/install the following:
 
 1. Run <kbd>AssetRipper</kbd>.
 
-2. Set *Shader Export Format* to **Yaml Asset**.
+2. Set *Shader Export Format* to **Yaml Asset** (or dummy shader will work too).
 
    <img width="308" alt="2022-08-04 01_39_01-Asset Ripper GUI" src="https://user-images.githubusercontent.com/1966366/182806124-af4f4765-66c7-4469-8ad7-07880914ddd2.png">
 
@@ -36,7 +36,7 @@ Download/install the following:
 
    <img width="308" alt="2022-08-04 01_39_01-Asset Ripper GUI" src="https://i.imgur.com/5BDs1Yb.png">
 
-4. Go to *File* ⟶ *Open Folder*. Find your Valheim directory and select valheim_Data.  
+4. Go to *File* ⟶ *Open Folder*. Find your Valheim directory and select the top level "Valheim" folder.  
 
    <img width="104" alt="2022-07-21 19_15_02-Asset Ripper GUI" src="https://user-images.githubusercontent.com/1966366/181041230-f1747136-079a-40ac-9441-986e9eb99c81.png">
 
