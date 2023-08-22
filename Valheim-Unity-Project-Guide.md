@@ -72,7 +72,8 @@ Download/install the following:
 
 8. Wait until the project is fully loaded.
 
-9. Delete the Unity.InputSystem.dll found in Assets/Plugins and install Unity Input package via Package Manager.
+9. Delete the Unity.InputSystem.dll & Unity.TextMeshPro.dll found in Assets/Plugins and install Unity Input/TMP package via Package Manager.
+(If you picked Decompile then delete Unity.InputSystem & Unity.TextMeshPro folders found in Assets/Scripts and install Unity Input/TMP package via PackageManager.)
 
 🥳 That's it. Happy modding!
 
@@ -92,7 +93,12 @@ Download/install the following:
 
 - Use DLL Export Without Renaming if you want all your DLLs in a compiled form and don't need easy access to all scripts.
 
-- In the most recent Valheim version, ripping using Decompiled results in TMP compilation errors, this does not happen with DLL Export Without Renaming.
+- 
+
+### Playing Valheim in the Unity Editor.
+
+- In order to successfully load a scene and play via the Editor you need to have picked Decompile when ripping.
+TextMeshPro related stuff such as menus, text will look broken but you can still click and load your Character.
 
 ### Notes on Current Issues
 
