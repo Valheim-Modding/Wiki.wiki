@@ -58,21 +58,22 @@ Download/install the following:
 
    <img width="222" alt="2022-07-26 00_44_02-Unity Hub 3 2 0" src="https://user-images.githubusercontent.com/1966366/181041876-31c2640a-c496-4785-885f-532656d008d1.png">
 
-3. Delete the folder *AssetRipper* from `valheim_unity/valheim/Valheim <version> - <date>`.
+3. Delete the folder *AssetRipper* from `valheim/Valheim <version> - <date>`.
 
-4. Rename your export folder `valheim_unity/valheim/Valheim <version> - <date>` to whatever you like, i.e. `valheim_export`.
+4. Rename your export folder `valheim/Valheim <version> - <date>` to whatever you like, i.e. `ValheimRIP`.
 
-5. Move the folder to a permanent location.
+5. Move the folder `ValheimRIP` to a permanent location. You can now delete the `valheim` folder.
 
-6. Find and select `valheim_unity/valheim/valheim_export` and click **Open**.
+6. Find and select `ValheimRIP` (or whatever you named it) and click **Open**. This will take up to 20-30 mins.
 
-7. If the *API Update Required* message box appears, click **I Made a Backup. Go Ahead!**.  
+7. If the *API Update Required* message box appears, click **I Made a Backup. Go Ahead!**. (This only occur when picking Decompiled.)
 
    <img width="291" alt="2022-08-04 02_09_59-API Update Required" src="https://user-images.githubusercontent.com/1966366/182809760-ab72995d-27a2-4fa9-a0d9-15edf4ed6d74.png">
 
 8. Wait until the project is fully loaded.
 
 9. Delete the Unity.InputSystem.dll & Unity.TextMeshPro.dll found in Assets/Plugins and install Unity Input/TMP package via Package Manager.
+
 (If you picked Decompile then delete Unity.InputSystem & Unity.TextMeshPro folders found in Assets/Scripts and install Unity Input/TMP package via PackageManager.)
 
 🥳 That's it. Happy modding!
@@ -93,11 +94,9 @@ Download/install the following:
 
 - Use DLL Export Without Renaming if you want all your DLLs in a compiled form and don't need easy access to all scripts.
 
-- 
-
 ### Playing Valheim in the Unity Editor.
 
-- In order to successfully load a scene and play via the Editor you need to have picked Decompile when ripping.
+- In order to successfully load a scene and play via the Editor you need to have picked Decompiled when ripping.
 TextMeshPro related stuff such as menus, text will look broken but you can still click and load your Character.
 
 ### Notes on Current Issues
