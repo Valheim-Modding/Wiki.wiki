@@ -88,16 +88,11 @@ Download/install the following:
 
 - Pick Yaml if you plan on replacing the shaders with something else like Standard, Legacy, custom.
 
-### Notes about Decompile vs no Decompile
+### Notes about Decompiled vs Compiled.
 
 - Use Decompile if you want to be able to have all the DLLs in a decompile form and easy access to all scripts.
 
 - Use DLL Export Without Renaming if you want all your DLLs in a compiled form and don't need easy access to all scripts.
-
-### Playing Valheim in the Unity Editor.
-
-- In order to successfully load a scene and play via the Editor you need to have picked Decompiled when ripping.
-TextMeshPro related stuff such as menus, text will look broken but you can still click and load your Character.
 
 ### Notes on Current Issues
 
