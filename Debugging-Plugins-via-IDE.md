@@ -40,7 +40,7 @@ The second step is to compile Symbols for your plugins. This allows IDEs to reco
       if $(ConfigurationName) == Release (
       powershell Compress-Archive -Path '$(ProjectDir)Package\*' -DestinationPath '$(SolutionDir)PublishOutput\$(ProjectName).zip' -Force)
       if $(ConfigurationName) == Debug del "$(TargetPath).mdb"
-      if $(ConfigurationName) == Debug $(SolutionDir)pdb2mdb.exe "$(TargetPath)"
+      if $(ConfigurationName) == Debug "$(SolutionDir)pdb2mdb.exe" "$(TargetPath)"
       xcopy "$(TargetDir)" "$(GameDir)\Bepinex\plugins\$(ProjectName)\" /q /s /y /i
       xcopy "$(ProjectDir)README.md" "$(ProjectDir)Package\" /q /y /i
     </PostBuildEvent>
