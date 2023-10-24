@@ -113,6 +113,8 @@ In some cases the publicizer may fail due to file permission settings. You can t
 
 When making patches in the game you have the ability to later [unpatch your code](https://harmony.pardeike.net/articles/basics.html#unpatching). This can be useful when you want to disable your patches during runtime after PatchAll has been called. A common mistake people make is, when utilizing UnpatchAll, they use the wrong method and accidentally unpatch ALL mods. You will never want to unpatch all mods, as it is considered a bad practice and will cause other mods to shut down too soon and in worse case corrupt player and game saves. Never use UnpatchAll() with a null parameter. Only use the UnpatchAll("your.harmony.id") method that targets specific mods, or the other specific variations of this method.
 
+It is NOT recommended to call UnpatchAll on game shutdown (or the plugin Destroy() function). There is no real benefit to doing so, and if done incorrectly can cause the above stated issues.
+
 ### Logging
 
 When logging with BepInEx plugins, especially with Valheim, you have many options for how you want to log. BepInEx offers a very robust Logging API. When using something like `Debug.Log()` or `ZLog.Log()`, your print statements are indistinguishable from actual game logs and will make it difficult for users and other developers to know where the message came from. Using the BepInEx Logging API will prefix your statements with the source (your mod's name) and prefixes the log level so you can specify which logs to show up through your BepInEx configuration.
