@@ -1,5 +1,18 @@
 # Best Practices
 
+Table of Contents:
+- [Introduction to BepInEx](#introduction-to-bepinex)
+- [Introduction to Harmony](#introduction-to-harmony)
+- [Referencing Assemblies](#referencing-assemblies)
+- [Using Private Functions and Properties](#using-private-functions-and-properties)
+  - [Harmony](#harmony)
+  - [Publicize the Game Assemblies](#publicize-the-game-assemblies)
+- [BepInEx/Harmony Best Practices](#bepinexharmony-best-practices)
+  - [UnpatchAll](#unpatchall)
+  - [Logging](#logging)
+  - [BepInEx Dependencies and Incompatibilities](#bepinex-dependencies-and-incompatibilities)
+  - [BepInEx Configuration](#bepinex-configuration)
+
 ## Introduction to BepInEx
 
 BepInEx is the mod loader we use for making valheim mods. Other solutions exist, but as a community we highly recommend learning and using BepInEx to create your mods. This will make it easier for users to install and use your mod, since they will know what to expect. If you have never created a mod using BepInEx before this [guide](https://docs.bepinex.dev/articles/dev_guide/plugin_tutorial/index.html) can help you get started. That guide also helps you set up your development environment for the first time. Once you have a basic project set up this page can help you with specific setup instructions and tips for Valheim modding.
