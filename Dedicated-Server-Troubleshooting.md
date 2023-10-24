@@ -1,11 +1,11 @@
-# Server Troubleshooting
-This is a collection of common problems and solutions for not working modded servers.
+# Dedicated Server Troubleshooting
+This is a collection of common problems and solutions for not working modded dedicated servers.
 
 
 ## TL;DR
 1. Make sure BepInEx loads. Check that the log under `BepInEx/LogOutput.log` has been recreated since the last server start-up. If not, no mods have loaded on the server at all
-2. If you use a server host and there is a V+ toggle somewhere, make sure to turn it on. Delete the ValheimPlus.dll or install [Valheim Minus](https://valheim.thunderstore.io/package/Azumatt/Valheim_Minus/) if V+ is not wanted
-3. If you start from R2MM/TMM you need to edit the `start_headless_server.bat` inside the Steam Valheim Dedicated Server folder and append `%*` at the line where the server is launched
+2. If you use a server host and there is a BepInEx toggle somewhere, make sure to turn it on. If there is not a BepInEx toggle, but one for Valheim Plus you must turn that on. If you do not want to use the V+ mod, delete the ValheimPlus.dll or install [Valheim Minus](https://valheim.thunderstore.io/package/Azumatt/Valheim_Minus/).
+3. If you start from R2MM/TMM you need to edit the `start_headless_server.bat` inside the Steam Valheim Dedicated Server folder and append `%*` at the line where the server is launched. However, be aware that the mod manager uses the same folder location for both the server and client, so if you use the mod manager to launch both you may run into issues with some mods.
 
 
 ## Failed to Connect
@@ -27,17 +27,16 @@ Secondly, make sure no errors are appearing as these could cause further issues 
 
 
 ## BepInEx is not Starting
-A common issue with some Valheim server hosts is that ValheimPlus must to be enabled in order to start BepInEx. Even if BepInEx is manually installed this can be the case. If you have a web interface and a V+ switch, make sure to turn it on and restart the server. If you don't want to run V+ you can delete the `ValheimPlus.dll` or install [Valheim Minus](https://valheim.thunderstore.io/package/Azumatt/Valheim_Minus/). This is no offence to the ValheimPlus mod itself but the host companies, nobody should be forced to use a mod they don't want.
+Many server host support mods, but require you to toggle on a setting for the BepInEx mod loader. You may have added your mod files to the server but they will not start unless this toggle is on. A common issue with some Valheim server hosts is that ValheimPlus must to be enabled in order to start BepInEx. Even if BepInEx is manually installed this can be the case. If you have a web interface and a V+ switch, make sure to turn it on and restart the server. If you don't want to run V+ you can delete the `ValheimPlus.dll` or install [Valheim Minus](https://valheim.thunderstore.io/package/Azumatt/Valheim_Minus/). This is no offence to the ValheimPlus mod itself but the host companies, nobody should be forced to use a mod they don't want.
 
 Also make sure BepInEx is up to date. It can be downloaded from here [BepInExPack Valheim](https://valheim.thunderstore.io/package/denikson/BepInExPack_Valheim). Do not use the BepInEx release from GitHub as it isn't configured to work with Valheim.
 
 
-## R2MM/TMM is not Starting
-The Valheim script to start a server cuts off all additional parameters set by the mod managers. Edit the `start_headless_server.bat` inside the Steam Valheim Dedicated Server folder and append `%*` at the line where the server is launched
+## R2MM/TMM is Launching Vanilla
+The Valheim script to start a server cuts off all additional parameters set by the mod managers. Edit the `start_headless_server.bat` inside the Steam Valheim Dedicated Server folder and append `%*` at the line where the server is launched:
 
 ![image](https://user-images.githubusercontent.com/39767545/227964979-9c7f2fb1-c50b-4470-94aa-9020aad9a417.png)
 
 
 ## Specific Valheim Server Hosts
-### GPORTAL
-- the V+ toggle in the web interface needs to be enabled, otherwise no mods can start. Read the [BepInEx is not starting](#bepinex-is-not-starting) section for further information
+No information at this time.
