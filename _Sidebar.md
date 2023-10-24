@@ -1,6 +1,6 @@
 ### Getting Started
 * [Unity Project Guide](https://github.com/Valheim-Modding/Wiki/wiki/Valheim-Unity-Project-Guide)
-* [BepInEx Best Practices](https://github.com/Valheim-Modding/Wiki/wiki/BepInEx-Plugin-Best-Practices)
+* [Best Practices](https://github.com/Valheim-Modding/Wiki/wiki/Best-Practices)
 * [Debugging Setup](https://github.com/Valheim-Modding/Wiki/wiki/Debugging-Plugins-via-IDE)
 * [Modding Discords](https://github.com/Valheim-Modding/Wiki/wiki/Modding-Discords)
 * [Server Troubleshooting](https://github.com/Valheim-Modding/Wiki/wiki/Server-Troubleshooting)
