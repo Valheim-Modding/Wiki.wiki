@@ -6,6 +6,7 @@
 * [Server Troubleshooting](https://github.com/Valheim-Modding/Wiki/wiki/Server-Troubleshooting)
 
 ### Intermediate Tutorials
+* [Advanced Practices & Tools](https://github.com/Valheim-Modding/Wiki/wiki/Advanced-Practices-and-Tools).
 * [Attaching Weapons & Armor](https://github.com/Valheim-Modding/Wiki/wiki/Attaching-Weapons-&-Armor)
 
 ### Advanced Tutorials
