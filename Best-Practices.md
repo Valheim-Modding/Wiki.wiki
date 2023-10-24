@@ -173,3 +173,86 @@ public class ExamplePlugin : BaseUnityPlugin
 ```
 
 The [documentation for Harmony basics](https://harmony.pardeike.net/articles/basics.html) covers more information on these topics.
+
+### BepInEx Configuration
+
+BepInEx has a built in feature to provide configurations for your mod that the user can customize. It is recommend to use this feature over a custom solution since most mod users already understand how this feature works. You will also have more options for using community tools. Here is a link to the [official documentation](https://docs.bepinex.dev/articles/user_guide/configuration.html).
+
+Many people use the official BepInEx configuration manager to change their mod configurations from in-game. It is important to consider this when designing your mod. Users also like the ability to make live changes to configuration files and see that data update live and saved when they shut down the game. Here is a basic example of a plugin using configurations with these extra features:
+
+```cs
+using BepInEx;
+using BepInEx.Configuration;
+using BepInEx.Logging;
+
+namespace MyBepInExPlugin
+{
+    [BepInPlugin(pluginGUID, pluginName, pluginVersion)]
+    public class Main : BaseUnityPlugin
+    {
+        const string pluginGUID = "com.example.GUID";
+        const string pluginName = "MyPlugin";
+        const string pluginVersion = "1.0.0";
+        public static ManualLogSource logger = BepInEx.Logging.Logger.CreateLogSource(pluginName);
+
+        private static string ConfigFileName = pluginGUID + ".cfg";
+        private static string ConfigFileFullPath = BepInEx.Paths.ConfigPath + Path.DirectorySeparatorChar + ConfigFileName;
+
+        private static ConfigEntry<bool> ConfigurationExample = null!;
+
+        // Getter function for reading this value throughout your mod
+        public static bool GetConfigurationExample() => ConfigurationExample.Value;
+
+        public void Awake()
+        {
+            Main.logger.LogInfo("Thank you for using my mod!");
+
+            // Binds the configuration, the passed variable will always reflect the current value set
+            ConfigurationExample = Config.Bind("General", "ExampleConfig", true, "This is my boolean config!");
+
+            SetupWatcher();
+        }
+
+        private void OnDestroy()
+        {
+            Config.Save();
+        }
+
+        private void SetupWatcher()
+        {
+            FileSystemWatcher watcher = new(BepInEx.Paths.ConfigPath, ConfigFileName);
+            watcher.Changed += ReadConfigValues;
+            watcher.Created += ReadConfigValues;
+            watcher.Renamed += ReadConfigValues;
+            watcher.IncludeSubdirectories = true;
+            watcher.SynchronizingObject = ThreadingHelper.SynchronizingObject;
+            watcher.EnableRaisingEvents = true;
+        }
+
+        private void ReadConfigValues(object sender, FileSystemEventArgs e)
+        {
+            if (!File.Exists(ConfigFileFullPath)) return;
+            try
+            {
+                Main.Logger.LogDebug("Attempting to reload configuration...");
+                Config.Reload();
+            }
+            catch
+            {
+                Main.Logger.LogError($"There was an issue loading {ConfigFileName}");
+            }
+        }
+    }
+}
+```
+
+#### Configuration Syncing
+
+There is no officially supported way to enforce BepInEx configurations in a multiplayer game. Usually users all have individual control over their own config files. There are two well known community supported tools you can use to sync your mod configurations and enforce one version for all clients. To learn more about how to set this up and how it works please see each project's documentation. The right solution for your project will often vary from person to person.
+
+* [Jotunn](https://valheim-modding.github.io/Jotunn/tutorials/config.html): External library users install separately as a mod dependency.
+  * Benefits: You do not have to update or support this external package.
+  * Drawbacks: You do not have personal control over this code, and must work with the Jotunn team to add content.
+* [ServeSync](https://github.com/blaxxun-boop/ServerSync): Internal library you bundle inside your mod, requiring no external dependency installs.
+  * Benefits: You can easily customize this code if needed for your solution.
+  * Drawbacks: No automatic updates, you must recompile and publish mod updates to use newer versions of this package.
