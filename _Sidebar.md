@@ -1,11 +1,12 @@
 ### Using Mods
+* [Modding Discords](https://github.com/Valheim-Modding/Wiki/wiki/Modding-Discords)
 * [Server Troubleshooting](https://github.com/Valheim-Modding/Wiki/wiki/Server-Troubleshooting)
+* [Client Troubleshooting](https://github.com/Valheim-Modding/Wiki/wiki/Client-Troubleshooting)
 
 ### Getting Started Creating Mods
 * [Unity Project Guide](https://github.com/Valheim-Modding/Wiki/wiki/Valheim-Unity-Project-Guide)
 * [Best Practices](https://github.com/Valheim-Modding/Wiki/wiki/Best-Practices)
 * [Debugging Setup](https://github.com/Valheim-Modding/Wiki/wiki/Debugging-Plugins-via-IDE)
-* [Modding Discords](https://github.com/Valheim-Modding/Wiki/wiki/Modding-Discords)
 
 ### Intermediate/Advanced Tutorials
 * [Advanced Practices & Tools](https://github.com/Valheim-Modding/Wiki/wiki/Advanced-Practices-and-Tools)
