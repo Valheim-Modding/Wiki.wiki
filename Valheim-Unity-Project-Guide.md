@@ -50,7 +50,7 @@ Download/install the following:
 
 7. Wait for it to finish.
 
-8. Find the manifest.json in Packages and add these values. This should prevent the need for step 9 in part 2 below.
+8. Find the manifest.json in Packages and add these values.
    ```
    "com.unity.inputsystem": "1.7.0",
    "com.unity.textmeshpro": "3.2.0-pre.5"
@@ -78,7 +78,7 @@ Download/install the following:
 
 8. Wait until the project is fully loaded.
 
-9. If you encounter issues with text references: Delete the Unity.InputSystem.dll & Unity.TextMeshPro.dll found in Assets/Plugins and install Unity Input/TMP package version via Package Manager. You have to enable preview packages to see all available versions.
+9. You should see errors about duplicate assemblies. Delete the Unity.InputSystem.dll, Unity.InputSystem.ForUI.dll, & Unity.TextMeshPro.dll found in Assets/Plugins. If missing these packages install them via Package Manager. You have to enable preview packages to see all available versions.
    * InputSystem: 1.7.0
    * TextMeshPro: 3.2.0-pre.5
 
