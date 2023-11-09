@@ -17,7 +17,7 @@ Download/install the following:
     - Extract it somewhere for later.
 3. [ValheimExportHelper](https://github.com/heinermann/ValheimExportHelper/releases/tag/2.0.0)
     - Unpack the content of the zip into the root directory of AssetRipper (next to .exe)
-    - If you opt to not use the helper you will need to manually change projectsettings and use NG Script Recovery
+    - If you opt to not use the helper you will need to manually change the projectsettings and use NG Script Recovery.
 4. [Unity Hub](https://unity3d.com/get-unity/download)
     - Click on **Download Unity Hub** and install it.
 5. [Unity 2022.3.12](https://unity.com/releases/editor/whats-new/2022.3.12)
