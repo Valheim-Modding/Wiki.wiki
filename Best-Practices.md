@@ -23,7 +23,7 @@ Valheim utilizes HarmonyX for our patching solution. There are minor differences
 
 ## Referencing Assemblies
 
-Currently, the game ships stripped versions of the unity assemblies which reduces package size by removing methods that are not used by valheim. If your mod requires a method missing from these assemblies you will have issues compiling your code. The [BepInEx pack](https://valheim.thunderstore.io/package/denikson/BepInExPack_Valheim/) maintained for the game contains the unstriped library files, and should be referenced in your project rather than the core game files. (This is subject to change in a future game update as it has been requested by the modding community to change this practice of stripping game assemblies).
+The game is no longer shipping stripped versions of the unity assemblies and these assemblies have now been removed from the bepinex pack. You may need to update your project references if creating mods before the 0.217.27 game patch. If there are assemblies missing that were once included in the pack you will now need to package these directly in your project (such as using ilrepack).
 
 Another best practice, especially when working with other developers, is to dynamically assign your referenced paths. The Jotunn project stub, for example, provides a nice [template](https://valheim-modding.github.io/Jotunn/guides/guide.html?tabs=tabid-3) to set this up for you. Another solution is to use a choose statement in your .csproj files to assign the game path. If you are setting up a project manually this is the general format to assign the game directory:
 
@@ -58,7 +58,7 @@ If you have placed the BepInEx pack inside your game directory your references w
         <HintPath>$(GamePath)\BepInEx\core\BepInEx.dll</HintPath>
     </Reference>
     <Reference Include="UnityEngine, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
-        <HintPath>$(GamePath)\unstripped_corlib\UnityEngine.dll</HintPath>
+        <HintPath>$(GamePath)\valheim_Data\Managed\UnityEngine.dll</HintPath>
     </Reference>
     ...etc
 </ItemGroup>
@@ -118,7 +118,7 @@ NOTE: Every time the game updates you will have to use the publicizer and update
 
 #### Troubleshooting:
 
-In some cases the publicizer may fail due to file permission settings. You can try moving the .exe into the same folder as the game assemblies you are trying to publicize, and try again. If this does not work copy your game assemblies to a local folder for your user, and try using the .exe there. Once you have the files move the publicized_assemblies folder into the original location of the game assemblies (if using the choose example above), or to your desired development setup location.
+In some cases the publicizer may fail due to file permission settings, commonly creating publicized assemblies of size 0. You can try moving the .exe into the same folder as the game assemblies you are trying to publicize, and try again. If this does not work copy your game assemblies to a local folder for your user, and try using the .exe there. Once you have the files move the publicized_assemblies folder into the original location of the game assemblies (if using the choose example above), or to your desired development setup location.
 
 ## BepInEx/Harmony Best Practices
 
