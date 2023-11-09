@@ -15,9 +15,9 @@ Download/install the following:
     - This version a pre-release, not the latest supported version. We are waiting on an official release that will work with our unity version.
     - Download <code>AssetRipperGUI_<kbd>Your Operating System</kbd>.zip</code>.
     - Extract it somewhere for later.
-3. [ValheimExportHelper](https://github.com/heinermann/ValheimExportHelper)
-    - To use the export helper you must build the project locally and follow the installation instructions.
-    - If you opt to not use the helper be aware some steps in this guide may differ.
+3. [ValheimExportHelper](https://github.com/heinermann/ValheimExportHelper/releases/tag/2.0.0)
+    - Unpack the content of the zip into the root directory of AssetRipper (next to .exe)
+    - If you opt to not use the helper you will need to manually change projectsettings and use NG Script Recovery
 4. [Unity Hub](https://unity3d.com/get-unity/download)
     - Click on **Download Unity Hub** and install it.
 5. [Unity 2022.3.12](https://unity.com/releases/editor/whats-new/2022.3.12)
@@ -26,7 +26,7 @@ Download/install the following:
 
 ## Step 1: Rip Assets
 
-1. Run <kbd>AssetRipper</kbd> by launching the ValheimExportHelper.
+1. Run <kbd>AssetRipper</kbd> by launching the ValheimExportHelper you unpacked in previous step.
 
 2. Set *Shader Export Format* to either **Yaml Asset** or **Dummy Asset** (see notes).
 
@@ -78,21 +78,25 @@ Download/install the following:
 
 8. Wait until the project is fully loaded.
 
-9. You should see errors about duplicate assemblies. Delete the Unity.InputSystem.dll, Unity.InputSystem.ForUI.dll, & Unity.TextMeshPro.dll found in Assets/Plugins. If missing these packages install them via Package Manager. You have to enable preview packages to see all available versions.
+9. You should see errors about duplicate assemblies. Delete the Unity.InputSystem.dll, Unity.InputSystem.ForUI.dll, & Unity.TextMeshPro.dll (this can be done before opening the project too) found in Assets/Plugins. If missing these packages install them via Package Manager. You have to enable preview packages to see all available versions.
    * InputSystem: 1.7.0
    * TextMeshPro: 3.2.0-pre.5
 
 10. Perform a script recovery if needed. It is likely that all TextMeshPro scripts did not populate correctly. You can check this by opening the "Sign" prefab and seeing if it looks wrong or blank.
-    1.  Install ng script recovery with package manager from the [asset store](https://assetstore.unity.com/packages/tools/utilities/ng-missing-script-recovery-102272)
-    2.  Open ng script recovery from the inspector where the missing script is, or from the menu Window -> NG Tools -> NG Missing Script Recovery
+    1.  Install NG Script Recovery via Package Manager from the [asset store](https://assetstore.unity.com/packages/tools/utilities/ng-missing-script-recovery-102272)
+    2.  Open NG Script Recovery from the inspector where the missing script is, or from the menu Window -> NG Tools -> NG Missing Script Recovery
     3.  In the Project tab select "Prefab", "Asset", and "GameObject in Scenes". Hit the Scan button.
     4.  Hit "Start Recovery" to perform an automatic recovery.
     5.  You may see a pop-up asking you to import TMP Essentials. Click "Import TMP Essentials" and close the pop-up.
     6.  Finish the script recovery by manually picking the best match for any remaining broken object until the process is finished.
 
+11. In the 2022 rip, shaders needs to be manually restored as they don't get properly imported when launching the project.
+For this you will need a 2020 rip's shaders that you overwrite the 2022 ones with (DO NOT COPY THE META FILES).
+
+
 🥳 That's it. Happy modding!
 
-### Notes about Shaders
+### Notes about Shaders 
 
 - Dummy shaders are editable and can be used with Shader Replacer but they will look broken in Unity.
 
