@@ -82,6 +82,14 @@ Download/install the following:
    * InputSystem: 1.7.0
    * TextMeshPro: 3.2.0-pre.5
 
+10. Perform a script recovery if needed. It is likely that all TextMeshPro scripts did not populate correctly. You can check this by opening the "Sign" prefab and seeing if it looks wrong or blank.
+    1.  Install ng script recovery with package manager from the [asset store](https://assetstore.unity.com/packages/tools/utilities/ng-missing-script-recovery-102272)
+    2.  Open ng script recovery from the inspector where the missing script is, or from the menu Window -> NG Tools -> NG Missing Script Recovery
+    3.  In the Project tab select "Prefab", "Asset", and "GameObject in Scenes". Hit the Scan button.
+    4.  Hit "Start Recovery" to perform an automatic recovery.
+    5.  You may see a pop-up asking you to import TMP Essentials. Click "Import TMP Essentials" and close the pop-up.
+    6.  Finish the script recovery by manually picking the best match for any remaining broken object until the process is finished.
+
 🥳 That's it. Happy modding!
 
 ### Notes about Shaders
