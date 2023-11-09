@@ -91,7 +91,7 @@ Download/install the following:
     6.  Finish the script recovery by manually picking the best match for any remaining broken object until the process is finished.
 
 11. In the 2022 rip, shaders needs to be manually restored as they don't get properly imported when launching the project.
-For this you will need a 2020 rip's shaders that you overwrite the 2022 ones with (DO NOT COPY THE META FILES).
+For this you will need a 2020 rip's shaders that you overwrite the 2022 ones with. (DO NOT COPY THE META FILES)
 
 
 🥳 That's it. Happy modding!
