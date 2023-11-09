@@ -9,24 +9,24 @@
 Download/install the following:
 
 1. [Git](https://github.com/git-guides/install-git)
-    - Choose the version for your machine. Here is a quicklink to the windows download [Install Git on Windows](https://gitforwindows.org)
+    - Choose the version for your machine. Here is a quick-link to the windows download [Install Git on Windows](https://gitforwindows.org)
     - Once Git is installed, reboot your machine and continue through this guide! Rebooting might not be needed in some cases, but it's advised to do so.
-1. [AssetRipper 0.3.0.0](https://github.com/AssetRipper/AssetRipper/releases/tag/0.3.0.0)
-    - This version **is** a December pre-release, not the latest version.
-    - Under *Assets*, download <code>AssetRipperGUI_<kbd>Your Operating System</kbd>.zip</code>.
+2. [AssetRipper 0.3.4.x](https://nightly.link/AssetRipper/AssetRipper/workflows/publish/master)
+    - This version a pre-release, not the latest supported version. We are waiting on an official release that will work with our unity version.
+    - Download <code>AssetRipperGUI_<kbd>Your Operating System</kbd>.zip</code>.
     - Extract it somewhere for later.
-1. [ValheimExportHelper 1.5.0](https://github.com/heinermann/ValheimExportHelper/releases/tag/1.5.0)
-    - Under *Assets*, download <code>ValheimExportHelper.zip</code>.
-    - Extract all (4) files to the `AssetRipper/Plugins` directory (create a `Plugins` folder if it is missing).
-1. [Unity Hub](https://unity3d.com/get-unity/download)
+3. [ValheimExportHelper](https://github.com/heinermann/ValheimExportHelper)
+    - To use the export helper you must build the project locally and follow the installation instructions.
+    - If you opt to not use the helper be aware some steps in this guide may differ.
+4. [Unity Hub](https://unity3d.com/get-unity/download)
     - Click on **Download Unity Hub** and install it.
-1. [Unity 2020.3.45](https://unity.com/releases/editor/whats-new/2020.3.45)
+5. [Unity 2022.3.12](https://unity.com/releases/editor/whats-new/2022.3.12)
     - Click on the link in *Install this version with <ins>Unity Hub</ins>.*.
     - When installing Unity, you can uncheck all optional modules.
 
 ## Step 1: Rip Assets
 
-1. Run <kbd>AssetRipper</kbd>.
+1. Run <kbd>AssetRipper</kbd> by launching the ValheimExportHelper.
 
 2. Set *Shader Export Format* to either **Yaml Asset** or **Dummy Asset** (see notes).
 
@@ -40,7 +40,7 @@ Download/install the following:
 
    <img width="104" alt="2022-07-21 19_15_02-Asset Ripper GUI" src="https://user-images.githubusercontent.com/1966366/181041230-f1747136-079a-40ac-9441-986e9eb99c81.png">
 
-5. The AssetRipper console should contain ascii art of the Valheim logo. If not, verify that you have the correct version of AssetRipper and ValheimExportHelper, and that it's placed in the AssetRipper `Plugins` directory.  
+5. The AssetRipper console should contain ascii art of the Valheim logo. If not, you did not launch AssetRipper with the ValheimExportHelper.  
 
    <img width="464" alt="2022-08-04 01_39_45-C__Users_heine_Downloads_AssetRipperGUI_win64 (2 1 0)_AssetRipper exe" src="https://user-images.githubusercontent.com/1966366/182807165-c9f07b84-f16a-4ddc-be54-e3743683a50b.png">
 
@@ -49,6 +49,12 @@ Download/install the following:
    <img width="203" alt="2022-07-21 19_16_21-Asset Ripper GUI" src="https://user-images.githubusercontent.com/1966366/181041370-c204a515-bb1c-4464-bab3-2c82e826abf4.png">
 
 7. Wait for it to finish.
+
+8. Find the manifest.json in Packages and add these values. This should prevent the need for step 9 in part 2 below.
+   ```
+   "com.unity.inputsystem": "1.7.0",
+   "com.unity.textmeshpro": "3.2.0-pre.5"
+   ```
 
 ## Step 2: Open in Unity
 
@@ -72,9 +78,9 @@ Download/install the following:
 
 8. Wait until the project is fully loaded.
 
-9. Delete the Unity.InputSystem.dll & Unity.TextMeshPro.dll found in Assets/Plugins and install Unity Input/TMP package via Package Manager.
-
-(If you picked Decompile then delete Unity.InputSystem & Unity.TextMeshPro folders found in Assets/Scripts and install Unity Input/TMP package via PackageManager.)
+9. If you encounter issues with text references: Delete the Unity.InputSystem.dll & Unity.TextMeshPro.dll found in Assets/Plugins and install Unity Input/TMP package version via Package Manager. You have to enable preview packages to see all available versions.
+   * InputSystem: 1.7.0
+   * TextMeshPro: 3.2.0-pre.5
 
 🥳 That's it. Happy modding!
 
@@ -110,7 +116,27 @@ Destroying an object in edit mode destroys it permanently.
 
 <details><summary>
 
-## Old Guides
+## Game Versions 0.214.3 - 0.217.25
+</summary>
+
+Use these versions when ripping the older game version:
+
+* [AssetRipper 0.3.0.0](https://github.com/AssetRipper/AssetRipper/releases/tag/0.3.0.0)
+    - This version **is** a December pre-release, not the latest version.
+    - Under *Assets*, download <code>AssetRipperGUI_<kbd>Your Operating System</kbd>.zip</code>.
+    - Extract it somewhere for later.
+* [ValheimExportHelper 1.5.0](https://github.com/heinermann/ValheimExportHelper/releases/tag/1.5.0)
+    - Under *Assets*, download <code>ValheimExportHelper.zip</code>.
+    - Extract all (4) files to the `AssetRipper/Plugins` directory (create a `Plugins` folder if it is missing).
+* [Unity 2020.3.45](https://unity.com/releases/editor/whats-new/2020.3.45)
+    - Click on the link in *Install this version with <ins>Unity Hub</ins>.*.
+    - When installing Unity, you can uncheck all optional modules.
+
+</details>
+
+<details><summary>
+
+## Old Guides 2022
 </summary>
 
 ## Installing Asset Bundle Browser
