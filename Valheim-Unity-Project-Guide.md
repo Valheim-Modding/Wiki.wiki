@@ -91,8 +91,7 @@ Download/install the following:
     6.  Finish the script recovery by manually picking the best match for any remaining broken object until the process is finished.
 
 11. In the 2022 rip, shaders needs to be manually restored as they don't get properly imported when launching the project.
-For this you will need a 2020 rip's shaders that you overwrite the 2022 ones with. (DO NOT COPY THE META FILES)
-
+For this you will need a 2020 rip's shaders that you overwrite the 2022 ones with (DO NOT COPY THE META FILES).
 First you need Upgrade your current 2020 into a 2022 version.
 
 - In the Unity Hub, locate your project and click 2020.3.45f1 and change it to 2022.3.12f1.
