@@ -92,20 +92,23 @@ Download/install the following:
 
 11. In the 2022 rip, shaders needs to be manually restored as they don't get properly imported when launching the project.
 For this you will need a 2020 rip's shaders that you overwrite the 2022 ones with. (DO NOT COPY THE META FILES)
+
 First you need Upgrade your current 2020 into a 2022 version.
-- On the right side of Unity Hub there's *EDITOR VERSION*, click 2020.3.45f1 and change it to 2022.3.12f1.
+
+- In the Unity Hub, locate your project and click 2020.3.45f1 and change it to 2022.3.12f1.
 - Click yes when it asks you if you want to change and then launch.
 - Click yes when it asks you if you want to update the API's.
-- Let the project fully load and then check if the shaders survived (uou can check portal_wood and play the effects).
-- If everything looks good you can close the project and then go to the projects folder (Asset/Shader)
+- Let the project fully load and then check if the shaders survived (you can check portal_wood and play the effects).
+- If everything looks good you can close the project and then go to the projects folder (Asset/Shader).
 - Locate the *Shader* folder and copy it to your desktop.
 - Open it and search for *.meta* and delete all of it so there's only *.asset* files left.
 - Copy all of the remaining *.asset* files.
-- Open your 2022 rip and go to the same folder (Assets/Shader) and then paste, overwrite.
+- Open your 2022 rip and go to the same folder (Assets/Shader) and then paste and overwrite.
 - Launch your 2022 rip via Unity Hub and let it fully load, check if it looks good (you can check portal_wood and play the effects).
 - If it looks good then you're done and now have a 2022 rip with good looking shaders! 
 
-**NOTE* Please keep in mind that these are YAML and will not work in game as described in the notes below.
+*NOTE* 
+Please keep in mind that these are YAML and will not work in game as described in the notes below.
 The exact same steps can be done for Dummy.
 
 
