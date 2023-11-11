@@ -122,7 +122,7 @@ In some cases the publicizer may fail due to file permission settings, commonly 
 
 ## BepInEx/Harmony Best Practices
 
-### UnpatchAll
+### Don't Use UnpatchAll
 
 When making patches in the game you have the ability to later [unpatch your code](https://harmony.pardeike.net/articles/basics.html#unpatching). This can be useful when you want to disable your patches during runtime after PatchAll has been called. A common mistake people make is, when utilizing UnpatchAll, they use the wrong method and accidentally unpatch ALL mods. You will never want to unpatch all mods, as it is considered a bad practice and will cause other mods to shut down too soon and in worse case corrupt player and game saves. Never use UnpatchAll() with a null parameter. Only use the UnpatchAll("your.harmony.id") method that targets specific mods, or the other specific variations of this method.
 
