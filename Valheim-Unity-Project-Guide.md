@@ -106,13 +106,13 @@ Download/install the following:
 
 Currently, to use shaders In the 2022 rip they need to be manually restored from a previous 2020 project. Shaders currently do not get properly imported. To do this you can grab the shaders from a 2020 rip and copy the assets to your new project rip with the following steps. If you have never made a 2020 game rip see the [old guide](#game-versions-02143---021725).
 
-1. Make a copy of your old 2020 unity rip project if you wish to keep a backup (highly recommended).
+1. Make a copy of your old 2020 Unity rip project if you wish to keep a backup (highly recommended).
 2. In the Unity Hub, locate your project and click 2020.3.45f1 and upgrade it to 2022.3.12f1.
    1. Click yes when it asks you if you want to change and then launch.
    2. Click yes when it asks you if you want to update the API's.
 3. Open the project and then open the portal_wood prefab. Check that it looks correct.
 4. Close the project and copy the following files from the upgraded project to your new rip project
-   1. Asset/Shader: Copy all files except the .meta files, these will be created for you when you launch the project
+   1. Assets/Shader: Copy all files except the .meta files (It's very important you don't overwrite the original).
 
 ### Notes about Shaders 
 
