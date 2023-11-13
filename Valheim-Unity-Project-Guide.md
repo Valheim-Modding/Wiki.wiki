@@ -30,26 +30,26 @@ Download/install the following:
 
 2. Set *Shader Export Format* to either **Yaml Asset** or **Dummy Asset** (see notes).
 
-![a](https://imgur.com/WWwcBf7)
+![](https://i.imgur.com/WWwcBf7.png)
 
 3. Set *Script Export Format* to either **DLL Export Without Renaming** or **Decompiled** (See notes).
 
-![](https://imgur.com/9uIfvIV)
+![](https://i.imgur.com/9uIfvIV.png)
 
-4. Leave all other options turned off, as doing so will make you unable to recover shaders.
+4. Leave all other options turned off or you wont be able to recover shaders later on.
 
-![](https://imgur.com/lyftoDz)
+![](https://i.imgur.com/lyftoDz.png)
 
 5. Go to *File* ⟶ *Open Folder*. Find your Valheim directory and select the top level "Valheim" folder. (You can also drag the folder into AssetRipper). 
 
-![](https://imgur.com/uGUIJua)
+![](https://i.imgur.com/uGUIJua.png)
 
 6. The AssetRipper console should contain ascii art of the Valheim logo. If not, you did not launch AssetRipper with the ValheimExportHelper.  
 
    <img width="464" alt="2022-08-04 01_39_45-C__Users_heine_Downloads_AssetRipperGUI_win64 (2 1 0)_AssetRipper exe" src="https://user-images.githubusercontent.com/1966366/182807165-c9f07b84-f16a-4ddc-be54-e3743683a50b.png">
 
 7. Once loaded, go to *Export* ⟶ *Export all Files* and select a new empty directory (*i.e. `valheim_unity`*).  
-![](https://imgur.com/pJi4wHn)
+![](https://i.imgur.com/pJi4wHn.png)
 
 8. Wait for it to finish.
 
