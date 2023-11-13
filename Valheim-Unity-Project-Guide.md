@@ -28,11 +28,11 @@ Download/install the following:
 
 1. Run <kbd>AssetRipper</kbd> by launching the ValheimExportHelper you unpacked in previous step.
 
-2. Set *Shader Export Format* to either **Yaml Asset** or **Dummy Asset** (see notes).
+2. Set *Shader Export Format* to either **Yaml Asset** or **Dummy Asset** ([See notes](#notes-about-shaders)).
 
 ![](https://i.imgur.com/WWwcBf7.png)
 
-3. Set *Script Export Format* to either **DLL Export Without Renaming** or **Decompiled** (See notes).
+3. Set *Script Export Format* to either **DLL Export Without Renaming** or **Decompiled** ([See notes](#notes-about-decompiled-vs-compiled)).
 
 ![](https://i.imgur.com/9uIfvIV.png)
 
@@ -93,28 +93,26 @@ Download/install the following:
     5.  You may see a pop-up asking you to import TMP Essentials. Click "Import TMP Essentials" and close the pop-up.
     6.  Finish the script recovery by manually picking the best match for any remaining broken object until the process is finished.
 
-11. In the 2022 rip, shaders needs to be manually restored as they don't get properly imported when launching the project.
-For this you will need a 2020 rip's shaders that you overwrite the 2022 ones with (DO NOT COPY THE META FILES).
-First you need Upgrade your current 2020 into a 2022 version.
+11. Fix shaders not displaying correctly:
+    1.  Open a prefab such as portal_wood. The material should look blank.
+    2.  Go to Edit -> Project Settings.
+    3.  In the Graphics tab find the "Built-in shader settings".
+    4.  Set "Deferred" to "Built-in Shader".
+    5.  Confirm the portal_wood prefab you opened now looks okay.
 
-- In the Unity Hub, locate your project and click 2020.3.45f1 and change it to 2022.3.12f1.
-- Click yes when it asks you if you want to change and then launch.
-- Click yes when it asks you if you want to update the API's.
-- Let the project fully load and then check if the shaders survived (you can check portal_wood and play the effects).
-- If everything looks good you can close the project and then go to the projects folder (Asset/Shader).
-- Locate the *Shader* folder and copy it to your desktop.
-- Open it and search for *.meta* and delete all of it so there's only *.asset* files left.
-- Copy all of the remaining *.asset* files.
-- Open your 2022 rip and go to the same folder (Assets/Shader) and then paste and overwrite.
-- Launch your 2022 rip via Unity Hub and let it fully load, check if it looks good (you can check portal_wood and play the effects).
-- If it looks good then you're done and now have a 2022 rip with good looking shaders! 
+🥳 That's it. Happy modding! Keep reading for more information.
 
-*NOTE* 
-Please keep in mind that these are YAML and will not work in game as described in the notes below.
-The exact same steps can be done for Dummy.
+### Notes about 2022 unity rip
 
+Currently, to use shaders In the 2022 rip they need to be manually restored from a previous 2020 project. Shaders currently do not get properly imported. To do this you can grab the shaders from a 2020 rip and copy the assets to your new project rip with the following steps. If you have never made a 2020 game rip see the [old guide](#game-versions-02143---021725).
 
-🥳 That's it. Happy modding!
+1. Make a copy of your old 2020 unity rip project if you wish to keep a backup (highly recommended).
+2. In the Unity Hub, locate your project and click 2020.3.45f1 and upgrade it to 2022.3.12f1.
+   1. Click yes when it asks you if you want to change and then launch.
+   2. Click yes when it asks you if you want to update the API's.
+3. Open the project and then open the portal_wood prefab. Check that it looks correct.
+4. Close the project and copy the following files from the upgraded project to your new rip project
+   1. Asset/Shader: Copy all files except the .meta files, these will be created for you when you launch the project
 
 ### Notes about Shaders 
 
@@ -131,6 +129,18 @@ The exact same steps can be done for Dummy.
 - Use Decompile if you want to be able to have all the DLLs in a decompile form and easy access to all scripts.
 
 - Use DLL Export Without Renaming if you want all your DLLs in a compiled form and don't need easy access to all scripts.
+
+### Notes on Setting up Graphics APIs
+
+If you are creating assets for the game you will want to make sure your build is compatible with Vulkan graphics. If you do not do this for your project then items in the game can display pink for some players.
+
+1. Open your unity development project.
+2. Go to Edit -> Project Settings.
+3. In the Player tab find the "Other settings".
+   1. Uncheck "Auto Graphics API for Windows".
+   2. Under "Graphics APIs for Windows" make sure both "Direct3D11" and "Vulkan" are added.
+   3. Uncheck "Auto Graphics API for Linux".
+   4. Under "Graphics APIs for Linux" make sure both "OpenGLCore" and "Vulkan" are added.
 
 ### Notes on Current Issues
 
