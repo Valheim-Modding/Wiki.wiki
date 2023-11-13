@@ -30,7 +30,7 @@ Download/install the following:
 
 2. Set *Shader Export Format* to either **Yaml Asset** or **Dummy Asset** (see notes).
 
-![](https://imgur.com/WWwcBf7)
+![a](https://imgur.com/WWwcBf7)
 
 3. Set *Script Export Format* to either **DLL Export Without Renaming** or **Decompiled** (See notes).
 
