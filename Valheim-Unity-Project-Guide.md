@@ -11,7 +11,7 @@ Download/install the following:
 1. [Git](https://github.com/git-guides/install-git)
     - Choose the version for your machine. Here is a quick-link to the windows download [Install Git on Windows](https://gitforwindows.org)
     - Once Git is installed, reboot your machine and continue through this guide! Rebooting might not be needed in some cases, but it's advised to do so.
-2. [AssetRipper 0.3.0.4.x](https://github.com/CookiexMilk/AssetRipper/releases/tag/0.3.0.4.x)
+2. [AssetRipper 0.3.4.x](https://github.com/CookiexMilk/AssetRipper/releases/tag/0.3.4.x)
     - Download *only* this version, no other version will work until ExportHelper supports AssetRipper 1.0
     - Extract it somewhere for later.
 3. [ValheimExportHelper](https://github.com/heinermann/ValheimExportHelper/releases/tag/2.0.0)
