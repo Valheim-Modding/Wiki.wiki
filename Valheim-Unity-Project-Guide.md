@@ -11,9 +11,8 @@ Download/install the following:
 1. [Git](https://github.com/git-guides/install-git)
     - Choose the version for your machine. Here is a quick-link to the windows download [Install Git on Windows](https://gitforwindows.org)
     - Once Git is installed, reboot your machine and continue through this guide! Rebooting might not be needed in some cases, but it's advised to do so.
-2. [AssetRipper 0.3.4.x](https://nightly.link/AssetRipper/AssetRipper/workflows/publish/master)
-    - This version a pre-release, not the latest supported version. We are waiting on an official release that will work with our unity version.
-    - Download <code>AssetRipperGUI_<kbd>Your Operating System</kbd>.zip</code>.
+2. [AssetRipper 0.3.4.x](https://github.com/CookiexMilk/AssetRipper/releases/download/AssetRipper/AssetRipper-2022.3.12f1.rar)
+    - Download *only* this version, no other version will work until ExportHelper supports AssetRipper 1.0
     - Extract it somewhere for later.
 3. [ValheimExportHelper](https://github.com/heinermann/ValheimExportHelper/releases/tag/2.0.0)
     - Unpack the content of the zip into the root directory of AssetRipper (next to .exe)
