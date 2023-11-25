@@ -111,7 +111,7 @@ Download/install the following:
 
 ### Notes about 2022 Unity Rip Shaders.
 
-To use Yaml shaders In the 2022 rip they need to be manually restored from a previous 2020 project, this was not the case with a 2020 rip. Yaml Shaders does not get imported properly. To do this you you will need a 2020 rip that has been upgraded to 2022. Follow the below steps to successfully restore the Yaml shaders in your 2022 rip. If you have never made a 2020 game rip see the [old guide](#game-versions-02143---021725).
+To use Yaml shaders In the 2022 rip they need to be manually restored from a previous 2020 project (this was not the case with a 2020 rip). To do this you you will need a 2020 rip that has been upgraded to 2022. Follow the below steps to successfully restore the Yaml shaders in your 2022 rip. If you have never made a 2020 game rip see the [old guide](#game-versions-02143---021725).
 
 1. Make a copy of your old 2020 Unity rip project if you wish to keep a backup (highly recommended).
 2. In the Unity Hub, locate your project and click 2020.3.45f1 and upgrade it to 2022.3.12f1.
