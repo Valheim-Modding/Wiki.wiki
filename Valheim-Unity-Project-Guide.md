@@ -24,6 +24,7 @@ Download/install the following:
     - Extract it somewhere for later.
 3. [ValheimExportHelper](https://github.com/heinermann/ValheimExportHelper/releases/tag/2.0.0)
     - Unpack the content of the zip into the root directory of AssetRipper (next to .exe)
+    - If a window flashes when you try and open ExportHelper.exe or you don't see the Valheim logo, try and install [Net.7](https://dotnet.microsoft.com/en-us/download/dotnet/thank-you/runtime-aspnetcore-7.0.14-windows-x64-installer).
     - If you opt to not use the helper you will need to manually change the projectsettings and use NG Script Recovery.
 4. [Unity Hub](https://unity3d.com/get-unity/download)
     - Click on **Download Unity Hub** and install it.
