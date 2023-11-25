@@ -93,7 +93,7 @@ Download/install the following:
    * TextMeshPro: 3.2.0-pre.5
 
 10. Perform a script recovery if needed. It is likely that all TextMeshPro scripts did not populate correctly. You can check this by opening the "Sign" prefab and seeing if it looks wrong or blank.
-    1.  Install NG Script Recovery via Package Manager from the [asset store](https://assetstore.unity.com/packages/tools/utilities/ng-missing-script-recovery-102272)
+    1.  Install NG Script Recovery via Package Manager from the [Unity Asset Store](https://assetstore.unity.com/packages/tools/utilities/ng-missing-script-recovery-102272)
     2.  Open NG Script Recovery from the inspector where the missing script is, or from the menu Window -> NG Tools -> NG Missing Script Recovery
     3.  In the Project tab select "Prefab", "Asset", and "GameObject in Scenes". Hit the Scan button.
     4.  Hit "Start Recovery" to perform an automatic recovery.
