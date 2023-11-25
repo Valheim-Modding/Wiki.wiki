@@ -4,6 +4,10 @@
 *This is **NOT** a guide for modding. It is a guide for getting started on custom asset creation for Valheim.*
 </dd></dl></td></tr></table>
 
+# This guide is based around a specific version of AssetRipper combined with ExportHelper.
+# Using a newer version of AssetRipper OR not using ExportHelper will result in a different outcome.
+# ExportHelper automates fixing of shaders, settings and other and not using it will require manual work.
+
 ## Prerequisites
 
 Download/install the following:
