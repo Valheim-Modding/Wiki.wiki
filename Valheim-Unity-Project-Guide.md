@@ -5,7 +5,7 @@
 
 This guide is based around a specific version of [AssetRipper](https://github.com/CookiexMilk/AssetRipper/releases/tag/0.3.4.x) combined with [ExportHelper](https://github.com/heinermann/ValheimExportHelper/releases/tag/2.0.0).
 
-Using a newer version of AssetRipper OR not using ExportHelper will result in a different outcome.
+Using a newer version of AssetRipper or not using ExportHelper will result in a different outcome.
 
 ExportHelper automates fixing of shaders, settings etc and not using it will require manual work.
 
