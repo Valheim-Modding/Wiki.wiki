@@ -3,7 +3,7 @@
 
 *This is **NOT** a guide for modding. It is a guide for getting started on custom asset creation for Valheim.*
 
-This guide is based around a [a specific version of AssetRipper](https://github.com/CookiexMilk/AssetRipper/releases/tag/0.3.4.x) combined with [ExportHelper](https://github.com/heinermann/ValheimExportHelper/releases/tag/2.0.0).
+This guide is based around a specific version of [AssetRipper](https://github.com/CookiexMilk/AssetRipper/releases/tag/0.3.4.x) combined with [ExportHelper](https://github.com/heinermann/ValheimExportHelper/releases/tag/2.0.0).
 
 Using a newer version of AssetRipper OR not using ExportHelper will result in a different outcome.
 
