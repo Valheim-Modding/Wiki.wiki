@@ -7,7 +7,7 @@ This guide is based around a specific version of [AssetRipper](https://github.co
 
 Using a newer version of AssetRipper or not using ExportHelper will result in a different outcome.
 
-ExportHelper automates fixing of shaders, settings etc and not using it will require manual work.
+ExportHelper automates fixing of shaders, settings etc and not using it will require manual changes.
 
 </dd></dl></td></tr></table>
 
