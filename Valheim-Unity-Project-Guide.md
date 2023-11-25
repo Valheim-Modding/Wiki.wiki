@@ -101,33 +101,39 @@ Download/install the following:
 
 🥳 That's it. Happy modding! Keep reading for more information.
 
-### Notes about 2022 unity rip
+### Notes about 2022 Unity Rip Shaders.
 
-Currently, to use shaders In the 2022 rip they need to be manually restored from a previous 2020 project. Shaders currently do not get properly imported. To do this you can grab the shaders from a 2020 rip and copy the assets to your new project rip with the following steps. If you have never made a 2020 game rip see the [old guide](#game-versions-02143---021725).
+To use Yaml shaders In the 2022 rip they need to be manually restored from a previous 2020 project, this was not the case with a 2020 rip. Yaml Shaders does not get imported properly. To do this you you will need a 2020 rip that has been upgraded to 2022. Follow the below steps to successfully restore the Yaml shaders in your 2022 rip. If you have never made a 2020 game rip see the [old guide](#game-versions-02143---021725).
 
 1. Make a copy of your old 2020 Unity rip project if you wish to keep a backup (highly recommended).
 2. In the Unity Hub, locate your project and click 2020.3.45f1 and upgrade it to 2022.3.12f1.
    1. Click yes when it asks you if you want to change and then launch.
    2. Click yes when it asks you if you want to update the API's.
 3. Open the project and then open the portal_wood prefab. Check that it looks correct.
-4. Close the project and copy the following files from the upgraded project to your new rip project
-   1. Assets/Shader: Copy all files except the .meta files (It's very important you don't overwrite the original).
+4. Close the project and copy the following files from the upgraded project to your new 2022 rip.
+   1. Assets/Shader: Copy all files except the .meta files (It's very important you don't overwrite the original .meta files).
+
+To use Dummy shaders, you don't have to do this step. Please see below notes for the difference the between Yaml and Dummy. You pick the one you want based on what's important to you.
 
 ### Notes about Shaders 
 
-- Dummy shaders are editable and can be used with Shader Replacer but they will look broken in Unity.
+- Dummy shaders are editable and can be used with Shader Replacer but effects/particles looks broken in Unity.
 
-- Yaml shaders are not editable and will spam shader warnings if not replaced but they look correct in Unity.
+- Yaml shaders are not editable but effects/particles looks correct in Unity (you will need to recover them first).
 
-- Pick Dummy if you want to use Valheims shaders with Shader Replacer.
+### What do I pick?
 
-- Pick Yaml if you plan on replacing the shaders with something else like Standard, Legacy, custom.
+- Pick Dummy if you want to use Valheims shaders with Shader Replacer and you do not care about effects/particles that looks broken (white/pink squares or other artifact looking graphics)
+
+- Pick Yaml if you want to have effects/particles that look correct and that you can use as reference when replacing them with standard, legacy, custom.
 
 ### Notes about Decompiled vs Compiled.
 
-- Use Decompile if you want to be able to have all the DLLs in a decompile form and easy access to all scripts.
+- Use Decompile if you want to be able to have all the DLLs in a decompiled form and easy access to .cs files.
+Using this option will result in compiler errors that will need to be fixed.
 
 - Use DLL Export Without Renaming if you want all your DLLs in a compiled form and don't need easy access to all scripts.
+Using this option will not result in compiler errors.
 
 ### Notes on Setting up Graphics APIs
 
