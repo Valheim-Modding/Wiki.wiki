@@ -8,13 +8,13 @@ First of all we need in few fields:
 
 1\)
 ```csharp
-static Dictionary<string, AnimationClip> ExternalAnimations
+static Dictionary<string, AnimationClip> ExternalAnimations = new Dictionary<string, AnimationClip>();
 ```
 ^ Dictionary where we will add: **Our Added Animation Name** : **Our Loaded AnimationClip**
 
 2\) 
 ```csharp
-static Dictionary<string, string> ReplacementAnimationList 
+static Dictionary<string, string> ReplacementAnimationList = new Dictionary<string, string>();
 ```
 ^ Dictionary where we will add our **Original State Name** : **Name Of Our Loaded AnimationClip in ExternalAnimations dictionary**
 
