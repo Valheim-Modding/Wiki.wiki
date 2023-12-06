@@ -2,6 +2,7 @@
 * [Modding Discords](https://github.com/Valheim-Modding/Wiki/wiki/Modding-Discords)
 * [Server Troubleshooting](https://github.com/Valheim-Modding/Wiki/wiki/Server-Troubleshooting)
 * [Client Troubleshooting](https://github.com/Valheim-Modding/Wiki/wiki/Client-Troubleshooting)
+* [Xbox Compatible Mods](https://github.com/Valheim-Modding/Wiki/wiki/Xbox-Compatible-Mods)
 
 ### Getting Started Creating Mods
 * [Unity Project Guide](https://github.com/Valheim-Modding/Wiki/wiki/Valheim-Unity-Project-Guide)
