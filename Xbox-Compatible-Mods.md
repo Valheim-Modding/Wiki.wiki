@@ -27,6 +27,7 @@ These mods are not required on the clients, working strictly server side:
 
 These mods can be used by PC clients but are not required to be installed by everyone:
 
+- [ComfyMods (Collection)](https://valheim.thunderstore.io/package/ComfyMods/): All mods are vanilla/Xbox friendly.
 - [Deluxe Particles](https://valheim.thunderstore.io/package/VentureValheim/Deluxe_Particles): Enlarges dropped item particle effect (for installed clients).
 - [Dream Texts](https://valheim.thunderstore.io/package/JereKuusela/Dream_Texts/): Allows changing the dream texts. Can be installed on the server to control dreams of modded clients.
 - [Item Stand All Items](https://valheim.thunderstore.io/package/JereKuusela/Item_Stand_All_Items/): Allows placing few more items to the item stands (all items aren't compatible with unmodded clients).
