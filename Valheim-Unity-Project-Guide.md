@@ -3,7 +3,7 @@
 
 *This is **NOT** a guide for modding. It is a guide for getting started on custom asset creation for Valheim.*
 
-This guide is based around a specific version of [AssetRipper](https://github.com/CookiexMilk/AssetRipper/releases/tag/0.3.4.x) combined with [ExportHelper](https://github.com/heinermann/ValheimExportHelper/releases/tag/2.0.0).
+This guide is based around a specific version of [AssetRipper](https://github.com/Valheim-Modding/AssetRipper/releases/tag/0.3.4.1) combined with [ExportHelper](https://github.com/heinermann/ValheimExportHelper/releases/tag/2.0.0).
 
 Using a newer version of AssetRipper or not using ExportHelper will result in a different outcome.
 
@@ -19,7 +19,7 @@ Download/install the following:
 1. [Git](https://github.com/git-guides/install-git)
     - Choose the version for your machine. Here is a quick-link to the windows download [Install Git on Windows](https://gitforwindows.org)
     - Once Git is installed, reboot your machine and continue through this guide! Rebooting might not be needed in some cases, but it's advised to do so.
-2. [AssetRipper 0.3.4.x](https://github.com/CookiexMilk/AssetRipper/releases/tag/0.3.4.x)
+2. [AssetRipper 0.3.4.1](https://github.com/Valheim-Modding/AssetRipper/releases/tag/0.3.4.1)
     - Download *only* this version, no other version will work until ExportHelper supports AssetRipper 1.0
     - Extract it somewhere for later.
 3. [ValheimExportHelper](https://github.com/heinermann/ValheimExportHelper/releases/tag/2.0.0)
@@ -102,7 +102,7 @@ Download/install the following:
     6.  Finish the script recovery by manually picking the best match for any remaining broken object until the process is finished.
 
 11. Fix effect/particle/material shaders not displaying correctly:
-    1. Download [Yaml shaders](https://github.com/CookiexMilk/Shaders/releases) from here.
+    1. Download [Yaml shaders](https://github.com/Valheim-Modding/Wiki/blob/669899f0f41fa7074dc3648e211fc855c90c44d8/YamlShaders.zip) from here.
     2. Unpack and copy the content of the "Shader" folder over to your 2022 rip (Assets/Shader) and overwrite.
     3. Launch your project and open wood_portal to confirm that effects/particles looks good by playing them.
     4. If model is invisible then go to Edit -> Project Settings -> Graphics and change "Deferred" to "Built-in Shader".
