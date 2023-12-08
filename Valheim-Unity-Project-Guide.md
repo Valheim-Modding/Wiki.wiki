@@ -132,7 +132,7 @@ Using this option will not result in compiler errors.
 
 ### Notes on Setting up Graphics APIs
 
-If you are creating assets for the game you will want to make sure your build is compatible with Vulkan and OpenGL graphics. If you do not do this for your project then items in the game *will* show up incorrectly, typically untextured bright pink/magenta, for some players.
+If you are creating assets for the game you will want to make sure your build is compatible with Vulkan and OpenGL graphics. If you do not do this for your project then some items in the game *will* show up incorrectly, typically untextured bright pink/magenta, for some players and there will be related errors in Player.log.
 
 1. Open your unity development project.
 2. Go to Edit -> Project Settings.
@@ -141,6 +141,12 @@ If you are creating assets for the game you will want to make sure your build is
    2. Under "Graphics APIs for Windows" make sure both "Direct3D11" and "Vulkan" are added.
    3. Uncheck "Auto Graphics API for Linux".
    4. Under "Graphics APIs for Linux" make sure both "OpenGLCore" and "Vulkan" are added.
+
+Error message example, showing missing OpenGL support:
+```
+Desired shader compiler platform 15 is not available in shader blob
+ERROR: Shader Unlit/Color shader is not supported on this GPU (none of subshaders/fallbacks are suitable)
+```
 
 ### Notes on Current Issues
 
