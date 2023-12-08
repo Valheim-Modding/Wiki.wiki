@@ -132,7 +132,7 @@ Using this option will not result in compiler errors.
 
 ### Notes on Setting up Graphics APIs
 
-If you are creating assets for the game you will want to make sure your build is compatible with Vulkan graphics. If you do not do this for your project then items in the game can display pink for some players.
+If you are creating assets for the game you will want to make sure your build is compatible with Vulkan and OpenGL graphics. If you do not do this for your project then items in the game *will* show up incorrectly, typically untextured bright pink/magenta, for some players.
 
 1. Open your unity development project.
 2. Go to Edit -> Project Settings.
