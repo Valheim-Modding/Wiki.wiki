@@ -1,7 +1,7 @@
 # List of Valheim Modding Discords
 * [Valheim Modding](https://discord.gg/X3thsRXAJD) - Valheim Modding Community (run by akirafudo)
 * [Valheim Modding](https://discord.gg/R5STtpnJc6) - Valheim Modding Community (run by pfhoenix)
-* [OdinPlus](https://discord.gg/odinplus) - Odin's Plus Mod Authors & Tools
+* [OdinPlus](https://discord.gg/odinplus) - Mod Authors & Tools
 * [Jötunn, the Valheim Library](https://discord.gg/DdUt6g7gyA) - Jötunn public modding API
 * [Valhalla Legends](https://discord.gg/9x4y8YMCen) - General Mod Authors Community
 
