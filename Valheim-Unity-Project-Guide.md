@@ -107,6 +107,7 @@ Download/install the following:
     3. Launch your project and open wood_portal to confirm that effects/particles looks good by playing them.
     4. If model is invisible then go to Edit -> Project Settings -> Graphics and change "Deferred" to "Built-in Shader".
 
+12. [Optional] Create a copy of your `ValheimRIP` folder in the same directory. Rename the copy to something like `ValheimRIPCustom`. Your `ValheimRIP` folder will be used as a clean version of the ripped game assets and the `ValheimRIPCustom` version is where you will duplicate, create new, or edit existing assets. 
 
 🥳 That's it. Happy modding! Keep reading for more information.
 
