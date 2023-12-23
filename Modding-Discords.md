@@ -7,7 +7,7 @@
 
 # List of Author-Specific Discords
 * [Azumatt](https://discord.gg/pdHgy6Bsng)
-* [CookieMilk](http://valheim.cookiemilk.se)
+* [CookieMilk](https://discord.com/invite/7GwrfWuWFn)
 * [DefendYourBase/Hugo](https://discord.gg/zXTjV7fKuY)
 * [Horem](https://discord.gg/BYtsnyHNke)
 * [Krumpac](https://discord.gg/XMptZjm2V8)
