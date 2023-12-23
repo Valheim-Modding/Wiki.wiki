@@ -5,9 +5,9 @@
 * [Jötunn, the Valheim Library](https://discord.gg/DdUt6g7gyA) - Jötunn public modding API
 * [Valhalla Legends](https://discord.gg/9x4y8YMCen) - General Mod Authors Community
 
-
 # List of Author-Specific Discords
 * [Azumatt](https://discord.gg/pdHgy6Bsng)
+* [CookieMilk](http://valheim.cookiemilk.se)
 * [DefendYourBase/Hugo](https://discord.gg/zXTjV7fKuY)
 * [Horem](https://discord.gg/BYtsnyHNke)
 * [Krumpac](https://discord.gg/XMptZjm2V8)
