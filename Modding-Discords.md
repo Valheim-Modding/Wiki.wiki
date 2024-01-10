@@ -4,6 +4,7 @@
 * [OdinPlus](https://discord.com/invite/KKHujtRGvB) - Mod Authors & Tools
 * [Jötunn, the Valheim Library](https://discord.gg/DdUt6g7gyA) - Jötunn public modding API
 * [Valhalla Legends](https://discord.gg/9x4y8YMCen) - General Mod Authors Community
+* [Valheim Modding Game Jam](https://discord.gg/NCA9M8ZxhN) - Community for friendly mod competitions
 
 # List of Author-Specific Discords
 * [Azumatt](https://discord.gg/pdHgy6Bsng)
