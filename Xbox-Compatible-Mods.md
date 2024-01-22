@@ -22,6 +22,7 @@ These mods are not required on the clients, working strictly server side:
 - [Server Perma Death](https://valheim.thunderstore.io/package/1010101110/serverpermadeath/): Tracks player deaths and automatically bans dead characters.
 - [Server Restart](https://valheim.thunderstore.io/package/Tristan/ServerRestart/): Allows setting schedule for server restarts.
 - [Upgrade World](https://valheim.thunderstore.io/package/JereKuusela/Upgrade_World/): Adds console commands for large scale administration tasks like resetting dungeons or other areas.
+- [Ward Event Blocker](https://valheim.thunderstore.io/package/bbar/WardEventBlocker/): Stops random events (raids) from happening to players inside an enabled ward.
 
 ## Client side mods
 
