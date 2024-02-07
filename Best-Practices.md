@@ -259,6 +259,8 @@ namespace MyBepInExPlugin
 }
 ```
 
+See more tips for configurations in [Advanced Practices and Tools](https://github.com/Valheim-Modding/Wiki/wiki/Advanced-Practices-and-Tools).
+
 #### Configuration Syncing
 
 There is no officially supported way to enforce BepInEx configurations in a multiplayer game. Usually users all have individual control over their own config files. There are two well known community supported tools you can use to sync your mod configurations and enforce one version for all clients. To learn more about how to set this up and how it works please see each project's documentation. The right solution for your project will often vary from person to person.
