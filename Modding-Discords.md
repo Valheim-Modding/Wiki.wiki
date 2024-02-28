@@ -14,7 +14,7 @@
 * [Krumpac](https://discord.gg/XMptZjm2V8)
 * [Lord_Hayze](https://discord.gg/PyWpfQUGXC)
 * [OrianaVenture](https://discord.gg/76YAds97a9)
-* [RandyKnapp](https://discord.gg/randyknappmods)
+* [RandyKnapp](https://discord.gg/ZNhYeavv3C)
 * [Therzie](https://discord.gg/TuXhMbu7tF)
 * [Vapok](https://discord.gg/zUa3efgPxm)
 * [Coemt](https://discord.gg/tGJ54cHhns)
