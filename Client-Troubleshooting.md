@@ -160,7 +160,7 @@ This is caused by a mod that has not been updated since the 0.216.9 game patch o
 
 #### MissingFieldException: Field 'Terminal.m_input' not found.
 
-This specific MissingFieldException was commonly seen after the Hildir update. All mods using console commands needed an update in order to work again. There is a mod called [TerminalChecker](https://valheim.thunderstore.io/package/Azumatt/TerminalChecker/) that can detect which mods patch the terminal. Install this and launch the game, the mod will print debugging lines to the log file for every mod that could potentially be the problem (you can search the file for TerminalChecker). It is just a detector mod, and it is not 100% accurate, it will help guide you in fixing the issue a bit faster than without aid.
+This specific MissingFieldException was commonly seen after the Hildir update. All mods using console commands needed an update in order to work again. Very commonly caused by Aedenthorn mod reuploads on Thunderstore, as those are not maintained (Example: CraftFromContainers, Clock, Compass, etc). There is a mod called [TerminalChecker](https://valheim.thunderstore.io/package/Azumatt/TerminalChecker/) that can detect which mods patch the terminal. Install this and launch the game, the mod will print debugging lines to the log file for every mod that could potentially be the problem (you can search the file for TerminalChecker). It is just a detector mod, and it is not 100% accurate, it will help guide you in fixing the issue a bit faster than without aid.
 
 #### MissingFieldException: Field 'FejdStartup.m_connectionFailedError' not found.
 
