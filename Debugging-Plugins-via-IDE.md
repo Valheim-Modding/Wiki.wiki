@@ -3,16 +3,11 @@ This article is based upon [Debugging-Unity-Games](https://github.com/dnSpy/dnSp
 
 ## Step 1: Enabling the game's debug mode:
 
-### Option A: Debugging the release build
-Thanks to mono and unity-mono being open source, you can patch and compile our own mono runtime and enable actual live debugging of the game and the mod itself with dnSpy, Visual Studio, or Rider. All you have to do is to download and copy the [patched mono-2.0-bdwgc.dll](https://github.com/Neoshrimp/dnSpy-Unity-mono-unity2021.xx/blob/unity2021/builds/Release/unity-2020.3.43/win64/mono-2.0-bdwgc.dll) to `<valheim-install-dir>\MonoBleedingEdge\EmbedRuntime` overwriting the existing file.
-
-proceed to: [Step 2](https://github.com/Valheim-Modding/Wiki/wiki/Debugging-Plugins-via-IDE#step-2-compiling-symbols)
-
-### Option B: Converting Valheim into a Development Build
+### Converting Valheim into a Development Build
 To be able to debug Valheim, the first step is to turn it into a Development Build. This enables IDEs to attach to it and follow code execution.
 
 * Follow the instructions required to apply [BepInEx to Valheim](https://valheim.thunderstore.io/package/denikson/BepInExPack_Valheim/).
-* Download [Unity 2020.3.45](https://unity.com/releases/editor/whats-new/2020.3.45) from the unity archive and install it.
+* Download [Unity 2022.3.12](https://unity.com/releases/editor/whats-new/2022.3.12) from the unity archive and install it.
 * Make a backup of your game. (or trust steam "Verify Integrity" option)
 * Navigate to `<unity-install-dir>\2020.3.45f1\Editor\Data\PlaybackEngines\windowsstandalonesupport\Variations\win64_development_mono\Data`
   * Make ensure that your path contains the correct version number.
@@ -63,15 +58,6 @@ MonoBehaviour-derived types should now resolve correctly in the debugger.
 
 ## Step 4: Debugging your plugin
 
-### Testing with Option A
-* Create a breakpoint somewhere in your code
-* Launch the game
-* (VS 2022) Click Debug > Attach Unity Debugger
-* Click on `Input IP` (it should fill in your local IP automatically)
-* Change the port to `55555` and accept.
-* When your breakpoint is hit, the game will freeze and you will be able to proceed with debugging your plugin.
-
-### Testing with Option B
 * Create a breakpoint
 * Launch the game
 * Attach the process
@@ -96,7 +82,7 @@ But "Attach Unity Debugger" button won't appear in Debug menu:
 
   * **Solution 1.** If you were trying to convert Valheim into a Development Build try to copy `<unity-install-dir>\Editor\Data\PlaybackEngines\windowsstandalonesupport\Variations\win64_development_mono\MonoBleedingEdge` and paste it into `<valheim-install-dir>`, overwriting everything.
 
-  * **Solution 2.** Uninstall **Unity Hub** and/or **Unity 2020.3.45**. Install a fresh copy of Valheim or revert back to your backup. Reinstall [Unity Hub](https://unity3d.com/get-unity/download). Follow the steps of [Option A](https://github.com/Valheim-Modding/Wiki/wiki/Debugging-Plugins-via-IDE#option-a-converting-valheim-into-a-development-build). Remember to install **Unity 2020.3.45** through **Unity Hub**.
+  * **Solution 2.** Uninstall **Unity Hub** and/or **Unity 2022.3.12**. Install a fresh copy of Valheim or revert back to your backup. Reinstall [Unity Hub](https://unity3d.com/get-unity/download). Remember to install **Unity 2022.3.12** through **Unity Hub**.
 
 * ### Breakpoints are not being hit
 This may be caused by attaching the process too early. Try to attach it after Main Menu finish loading.
