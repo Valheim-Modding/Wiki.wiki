@@ -11,6 +11,8 @@ Using newest AR without ExportHelper requires manual changes to the project as w
 
 It is therefore recommended to use the linked versions unless you don't care about shader error spam, pink shaders and such.
 
+If you still wish to use the newest AR then you can find it [here](https://github.com/AssetRipper/AssetRipper). It's a bit different and now opens in your web browser instead. Click File -> Settings and make sure it looks like [this](https://i.imgur.com/BFJid3X.png).
+
 </dd></dl></td></tr></table>
 
 
