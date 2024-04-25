@@ -9,6 +9,10 @@ Using a newer version of AssetRipper or not using ExportHelper will result in a 
 
 ExportHelper automates fixing of shaders, settings etc and not using it will require manual changes.
 
+**As of 24/04/2023 the above version of AR and ExportHelper are still working.**
+
+**Using newest AR without ExportHelper requires manual changes to the project as well as broken shaders due to Unity overwriting them at all times. It is therefore recommended to use the versions above unless you don't care about shader error spam, pink shaders and such.**
+
 </dd></dl></td></tr></table>
 
 
@@ -28,7 +32,7 @@ Download/install the following:
     - If you opt to not use the helper you will need to manually change the projectsettings and use NG Script Recovery.
 4. [Unity Hub](https://unity3d.com/get-unity/download)
     - Click on **Download Unity Hub** and install it.
-5. [Unity 2022.3.12](https://unity.com/releases/editor/whats-new/2022.3.12)
+5. [Unity 2022.3.17f1](https://unity.com/releases/editor/whats-new/2023.2.17)
     - Click on the link in *Install this version with <ins>Unity Hub</ins>.*.
     - When installing Unity, you can uncheck all optional modules.
 
@@ -89,23 +93,22 @@ Download/install the following:
 
 8. Wait until the project is fully loaded.
 
-9. You should see errors about duplicate assemblies. Delete the Unity.InputSystem.dll, Unity.InputSystem.ForUI.dll, & Unity.TextMeshPro.dll (this can be done before opening the project too) found in Assets/Plugins. If missing these packages install them via Package Manager. You have to enable preview packages to see all available versions.
-   * InputSystem: 1.7.0
-   * TextMeshPro: 3.2.0-pre.5
+9. You should see errors about duplicate assemblies. Delete the Unity.InputSystem.dll, Unity.InputSystem.ForUI.dll, & Unity.TextMeshPro.dll as well as the folder 3rd Party (this can be done before opening the project too) found in Assets/Plugins.
 
-10. Perform a script recovery if needed. It is likely that all TextMeshPro scripts did not populate correctly. You can check this by opening the "Sign" prefab and seeing if it looks wrong or blank.
+10. Perform a script recovery if needed.
     1.  Install NG Script Recovery via Package Manager from the [Unity Asset Store](https://assetstore.unity.com/packages/tools/utilities/ng-missing-script-recovery-102272)
     2.  Open NG Script Recovery from the inspector where the missing script is, or from the menu Window -> NG Tools -> NG Missing Script Recovery
     3.  In the Project tab select "Prefab", "Asset", and "GameObject in Scenes". Hit the Scan button.
     4.  Hit "Start Recovery" to perform an automatic recovery.
     5.  You may see a pop-up asking you to import TMP Essentials. Click "Import TMP Essentials" and close the pop-up.
     6.  Finish the script recovery by manually picking the best match for any remaining broken object until the process is finished.
+    7.  If you care about scenes with displaying font then you will need to repeat this process for all scenes (Start, Loading, Main. After you're done. Open them in and search for "Text" and you will see that the font is missing. Select all Text in bulk and then select the font "LiberationSans SDF"
 
 11. Fix effect/particle/material shaders not displaying correctly:
     1. Download [Yaml shaders](https://github.com/Valheim-Modding/Wiki/blob/669899f0f41fa7074dc3648e211fc855c90c44d8/YamlShaders.zip) from here.
-    2. Unpack and copy the content of the "Shader" folder over to your 2022 rip (Assets/Shader) and overwrite.
-    3. Launch your project and open wood_portal to confirm that effects/particles looks good by playing them.
-    4. If model is invisible then go to Edit -> Project Settings -> Graphics and change "Deferred" to "Built-in Shader".
+    2. Unpack and copy Shader and Shaders to Assets/ and overwrite.
+    3. Go to Edit -> Project Settings -> Graphics and change "Custom Shaders" to "Built-in Shader".
+    4. Launch your project and open wood_portal to confirm that effects/particles looks good by playing them.
 
 12. [Optional] Create a copy of your `ValheimRIP` folder in the same directory. Rename the copy to something like `ValheimRIPCustom`. Your `ValheimRIP` folder will be used as a clean version of the ripped game assets and the `ValheimRIPCustom` version is where you will duplicate, create new, or edit existing assets. 
 
