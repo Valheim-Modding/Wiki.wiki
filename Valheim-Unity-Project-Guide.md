@@ -100,10 +100,10 @@ Download/install the following:
     4.  Hit "Start Recovery" to perform an automatic recovery.
     5.  You may see a pop-up asking you to import TMP Essentials. Click "Import TMP Essentials" and close the pop-up.
     6.  Finish the script recovery by manually picking the best match for any remaining broken object until the process is finished.
-    7.  If you care about scenes with displaying font then you will need to repeat this process for all scenes (Start, Loading, Main. After you're done. Open them in and search for "Text" and you will see that the font is missing. Select all Text in bulk and then select the font "LiberationSans SDF"
+    7.  If you care about scenes with displaying font then you will need to repeat this process for all scenes (Start, Loading, Main. After you're done open them and search for "Text" and you will see that the font is missing. Select all Text in bulk and then select the font "LiberationSans SDF"
 
 11. Fix effect/particle/material shaders not displaying correctly:
-    1. Download [Yaml shaders](https://github.com/Valheim-Modding/Wiki/blob/669899f0f41fa7074dc3648e211fc855c90c44d8/YamlShaders.zip) from here.
+    1. Download [Yaml shaders](https://github.com/Valheim-Modding/Wiki/blob/669899f0f41fa7074dc3648e211fc855c90c44d8/YamlShaders.zip).
     2. Unpack and copy Shader and Shaders to Assets/ and overwrite.
     3. Go to Edit -> Project Settings -> Graphics and change "Custom Shaders" to "Built-in Shader".
     4. Launch your project and open wood_portal to confirm that effects/particles looks good by playing them.
