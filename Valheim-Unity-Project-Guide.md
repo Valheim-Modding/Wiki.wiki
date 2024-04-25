@@ -5,13 +5,11 @@
 
 This guide is based around a specific version of [AssetRipper](https://github.com/Valheim-Modding/AssetRipper/releases/tag/0.3.4.1) combined with [ExportHelper](https://github.com/heinermann/ValheimExportHelper/releases/tag/2.0.0).
 
-ExportHelper automates fixing of shaders, settings etc and not using it will require manual changes.
+**As of 24/04/2023 - Unity 2022.3.17f1 the linked version of AR and ExportHelper still works**
 
-**As of 24/04/2023 - Unity 2022.3.17f1 the above version of AR and ExportHelper still works**
+Using newest AR without ExportHelper requires manual changes to the project as well as broken shaders due to Unity overwriting them. 
 
-Using newest AR without ExportHelper requires manual changes to the project as well as broken shaders due to Unity overwriting them at all times. 
-
-It is therefore recommended to use the versions above unless you don't care about shader error spam, pink shaders and such.
+It is therefore recommended to use the linked versions unless you don't care about shader error spam, pink shaders and such.
 
 </dd></dl></td></tr></table>
 
