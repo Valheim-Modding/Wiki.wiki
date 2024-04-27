@@ -98,7 +98,7 @@ Download/install the following:
 
    <img width="291" alt="2022-08-04 02_09_59-API Update Required" src="https://user-images.githubusercontent.com/1966366/182809760-ab72995d-27a2-4fa9-a0d9-15edf4ed6d74.png">
 
-   <img width="291" alt="2022-08-04 02_09_59-API Update Required" src="https://imgur.com/6qKXH5J">
+   <img width="291" alt="2022-08-04 02_09_59-API Update Required" src="https://i.imgur.com/6qKXH5J.png">
 
 8. Wait for the project to fully load (this can take up to 30 mins).
    1. Go to Edit -> Project Settings -> Graphics and change "Custom Shaders" to "Built-in Shader".
