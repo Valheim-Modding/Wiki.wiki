@@ -71,6 +71,12 @@ Download/install the following:
    "com.unity.textmeshpro": "3.2.0-pre.5"
    ```
 
+10. Delete AssetRipper in the root folder, 3rd party and StreamingAssets in Asset/ as well as the Unity.InputSystem.dll, Unity.InputSystem.ForUI.dll, & Unity.TextMeshPro.dll in Assets/Plugins.
+
+11. Restore shaders.
+    1. Download [Yaml shaders](https://github.com/Valheim-Modding/Wiki/blob/669899f0f41fa7074dc3648e211fc855c90c44d8/YamlShaders.zip).
+    2. Unpack and copy the files to Assets/Shader and overwrite.
+
 ## Step 2: Open in Unity
 
 1. Run <kbd>Unity Hub</kbd>.
@@ -88,29 +94,28 @@ Download/install the following:
 6. Find and select `ValheimRIP` (or whatever you named it) and click **Open**. This will take up to 20-30 mins.
 
 7. If the *API Update Required* message box appears, click **I Made a Backup. Go Ahead!**. (This only occur when picking Decompiled.)
+   If the *Do you want to enable the backends?* click **Yes**.
 
    <img width="291" alt="2022-08-04 02_09_59-API Update Required" src="https://user-images.githubusercontent.com/1966366/182809760-ab72995d-27a2-4fa9-a0d9-15edf4ed6d74.png">
 
-8. Wait until the project is fully loaded.
+   <img width="291" alt="2022-08-04 02_09_59-API Update Required" src="https://imgur.com/6qKXH5J">
 
-9. You should see errors about duplicate assemblies. Delete the Unity.InputSystem.dll, Unity.InputSystem.ForUI.dll, & Unity.TextMeshPro.dll as well as the folder 3rd Party (this can be done before opening the project too) found in Assets/Plugins.
+8. Wait for the project to fully load (this can take up to 30 mins).
+   1. Go to Edit -> Project Settings -> Graphics and change "Custom Shaders" to "Built-in Shader".
+   2  Open wood_portal to confirm that effects/particles looks good by playing them.
 
-10. Perform a script recovery if needed.
+9. Perform a script recovery if needed.
     1.  Install NG Script Recovery via Package Manager from the [Unity Asset Store](https://assetstore.unity.com/packages/tools/utilities/ng-missing-script-recovery-102272)
     2.  Open NG Script Recovery from the inspector where the missing script is, or from the menu Window -> NG Tools -> NG Missing Script Recovery
-    3.  In the Project tab select "Prefab", "Asset", and "GameObject in Scenes". Hit the Scan button.
+    3.  In the Project tab select "Prefab", "Asset", "GameObject in Scenes"and "Scenes". Hit the Scan button.
     4.  Hit "Start Recovery" to perform an automatic recovery.
     5.  You may see a pop-up asking you to import TMP Essentials. Click "Import TMP Essentials" and close the pop-up.
     6.  Finish the script recovery by manually picking the best match for any remaining broken object until the process is finished.
-    7.  If you care about scenes with displaying font then you will need to repeat this process for all scenes (Start, Loading, Main. After you're done open them and search for "Text" and you will see that the font is missing. Select all Text in bulk and then select the font "LiberationSans SDF"
+    7.  If you care about scenes with displaying font then you will need to repeat this process for all scenes (Start, Loading, Main. After you're done open them and search for "Text" and you will see that the font is missing. Select all Text in bulk and then select the font "LiberationSans SDF".
 
-11. Fix effect/particle/material shaders not displaying correctly:
-    1. Download [Yaml shaders](https://github.com/Valheim-Modding/Wiki/blob/669899f0f41fa7074dc3648e211fc855c90c44d8/YamlShaders.zip).
-    2. Unpack and copy the files to Assets/Shader and overwrite.
-    3. Go to Edit -> Project Settings -> Graphics and change "Custom Shaders" to "Built-in Shader".
-    4. Launch your project and open wood_portal to confirm that effects/particles looks good by playing them.
+10. There will be some missing materials and all smoke, mist, fog uses Lix Lux Bumped and the rest you can put on Standard.
 
-12. [Optional] Create a copy of your `ValheimRIP` folder in the same directory. Rename the copy to something like `ValheimRIPCustom`. Your `ValheimRIP` folder will be used as a clean version of the ripped game assets and the `ValheimRIPCustom` version is where you will duplicate, create new, or edit existing assets. 
+11. [Optional] Create a copy of your `ValheimRIP` folder in the same directory. Rename the copy to something like `ValheimRIPCustom`. Your `ValheimRIP` folder will be used as a clean version of the ripped game assets and the `ValheimRIPCustom` version is where you will duplicate, create new, or edit existing assets. 
 
 🥳 That's it. Happy modding! Keep reading for more information.
 
