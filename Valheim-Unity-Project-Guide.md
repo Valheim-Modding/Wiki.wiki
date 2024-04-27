@@ -106,7 +106,7 @@ Download/install the following:
 
 11. Fix effect/particle/material shaders not displaying correctly:
     1. Download [Yaml shaders](https://github.com/Valheim-Modding/Wiki/blob/669899f0f41fa7074dc3648e211fc855c90c44d8/YamlShaders.zip).
-    2. Unpack and copy Shader and Shaders to Assets/ and overwrite.
+    2. Unpack and copy the files to Assets/Shader and overwrite.
     3. Go to Edit -> Project Settings -> Graphics and change "Custom Shaders" to "Built-in Shader".
     4. Launch your project and open wood_portal to confirm that effects/particles looks good by playing them.
 
