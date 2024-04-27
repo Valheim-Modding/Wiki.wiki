@@ -114,7 +114,8 @@ Download/install the following:
     6.  Finish the script recovery by manually picking the best match for any remaining broken object until the process is finished.
     7.  If you care about scenes with displaying font then you will need to repeat this process for all scenes (Start, Loading, Main. After you're done open them and search for "Text" and you will see that the font is missing. Select all Text in bulk and then select the font "LiberationSans SDF".
 
-10. There will be some missing materials and all smoke, mist, fog uses Lix Lux Bumped and the rest you can put on Standard.
+10. You should now have a good rip you can work on. There will be things you need to touch up on like missing materials, scripts in certain places. These are not urgent to fix but you can if you want. For convenience you can put all missing materials to Standard. For missing fonts you can use LiberationSans SDF.
+    
 
 11. [Optional] Create a copy of your `ValheimRIP` folder in the same directory. Rename the copy to something like `ValheimRIPCustom`. Your `ValheimRIP` folder will be used as a clean version of the ripped game assets and the `ValheimRIPCustom` version is where you will duplicate, create new, or edit existing assets. 
 
