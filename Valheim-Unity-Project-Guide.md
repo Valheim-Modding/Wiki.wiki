@@ -103,7 +103,7 @@ Download/install the following:
 
 8. Wait for the project to fully load (this can take up to 30 mins).
    1. Go to Edit -> Project Settings -> Graphics and change "Custom Shaders" to "Built-in Shader".
-   2  Open wood_portal to confirm that effects/particles looks good by playing them.
+   2.  Open wood_portal to confirm that effects/particles looks good by playing them.
 
 9. Perform a script recovery if needed.
     1.  Install NG Script Recovery via Package Manager from the [Unity Asset Store](https://assetstore.unity.com/packages/tools/utilities/ng-missing-script-recovery-102272)
@@ -116,8 +116,9 @@ Download/install the following:
 
 10. You should now have a good rip you can work on. There will be things you need to touch up on like missing materials, scripts in certain places. These are not urgent to fix but you can if you want. For convenience you can put all missing materials to Standard. For missing fonts you can use LiberationSans SDF.
     
-
 11. [Optional] Create a copy of your `ValheimRIP` folder in the same directory. Rename the copy to something like `ValheimRIPCustom`. Your `ValheimRIP` folder will be used as a clean version of the ripped game assets and the `ValheimRIPCustom` version is where you will duplicate, create new, or edit existing assets. 
+
+If you need further help you can join any of the modding Discords linked [here](https://github.com/Valheim-Modding/Wiki/wiki/Modding-Discords). 
 
 🥳 That's it. Happy modding! Keep reading for more information.
 
