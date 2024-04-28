@@ -74,7 +74,7 @@ Download/install the following:
 10. Delete AssetRipper in the root folder, 3rd party and StreamingAssets in Asset/ as well as the Unity.InputSystem.dll, Unity.InputSystem.ForUI.dll, & Unity.TextMeshPro.dll in Assets/Plugins.
 
 11. Restoring shaders.
-    1. Download [Yaml shaders](https://github.com/Valheim-Modding/Wiki/blob/669899f0f41fa7074dc3648e211fc855c90c44d8/YamlShaders.zip).
+    1. Download [Yaml shaders](https://github.com/Valheim-Modding/Wiki/blob/49f3f0f1b67f68182bc6259573c037e94995623f/YamlShaders.zip).
     2. Unpack and copy the two folders Shader and Shaders to Assets/ and overwrite.
 
 ## Step 2: Open in Unity
