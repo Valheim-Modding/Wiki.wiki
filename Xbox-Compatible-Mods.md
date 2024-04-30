@@ -1,15 +1,17 @@
 # Xbox Compatible Mods
 
-Xbox players can not install mods and can cause issues when joining modded servers. This list helps to identify which mods will not cause issues when playing with other vanilla clients, such as xbox players.
+Xbox players can not install mods and can cause issues when joining modded servers.
 
-Note to developers: To add your own mods please use the appropriate category and use alphabetical order by mod name.
+This list helps to identify which mods will not cause issues when playing with other vanilla clients, such as xbox players.
+
+Note to developers: to add your own mods please use the appropriate category and use alphabetical order by mod name.
 
 ## Server Side Mods
 
-These mods are not required on the clients, working strictly server side:
+These mods are not required on the clients, working strictly server side.
 
 | Mod | Description |
-| --- | --- |
+| :--- | :--- |
 | [Cron Job](https://valheim.thunderstore.io/package/JereKuusela/Cron_Job/) | Adds support for running console commands on a schedule. For example for a weekly world refresh. |
 | [Discord Connector](https://valheim.thunderstore.io/package/nwesterhausen/DiscordConnector/) | Allows messaging between the server and Discord. |
 | [Discord Server Control Bot](https://valheim.thunderstore.io/package/KGvalheim/Discord_Server_Control_Bot/) | Allows controlling the server from Discord. |
@@ -30,42 +32,57 @@ These mods are not required on the clients, working strictly server side:
 
 ## Client Side Mods
 
-These mods can be used by PC clients but are not required to be installed by everyone:
+These mods can be used by PC clients but are not required to be installed by everyone.
 
-Comfy Mods
-- [ComfyMods (Collection)](https://valheim.thunderstore.io/package/ComfyMods/): All mods are vanilla/Xbox friendly.
+### Comfy Mods
 
-Eardwulf Mods
-- [ComfyAutoPicker](https://thunderstore.io/c/valheim/p/EardwulfDoesMods/ComfyAutoPicker/): Automatically picks vegetables and cloudberries in a small radius (changes are visible to unmodded clients).
+| Mod | Description |
+| :--- | :--- |
+| [ComfyMods (Collection)](https://valheim.thunderstore.io/package/ComfyMods/) | All mods are vanilla/Xbox friendly. |
 
-JereKuusela Mods
-- [Dream Texts](https://valheim.thunderstore.io/package/JereKuusela/Dream_Texts/): Allows changing the dream texts. Can be installed on the server to control dreams of modded clients.
-- [Item Stand All Items](https://valheim.thunderstore.io/package/JereKuusela/Item_Stand_All_Items/): Allows placing few more items to the item stands (all items aren't compatible with unmodded clients).
-- [Ore Support](https://valheim.thunderstore.io/package/JereKuusela/Ore_Support/): Visualizes the support system of stone and mineral deposits.
-- [Ruler](https://valheim.thunderstore.io/package/JereKuusela/Ruler/): Allows measuring distances.
-- [Vanity](https://valheim.thunderstore.io/package/JereKuusela/Vanity/): Allows changing the player visual style. Changes are visible to unmodded clients. Can be installed on the server to control the style of modded clients.
-- [Wearable Trophies](https://valheim.thunderstore.io/package/JereKuusela/Wearable_Trophies/): Allows wearing trophies. Changes are visible to unmodded clients.
+### Eardwulf Mods
 
-Venture Mods:
-- [Asocial Cartography](https://thunderstore.io/c/valheim/p/VentureValheim/Asocial_Cartography/): Improved multiplayer Cartography Table handling (only installed clients can manipulate the table with the changes).
-- [Deluxe Particles](https://valheim.thunderstore.io/package/VentureValheim/Deluxe_Particles): Enlarges dropped item particle effect (for installed clients).
-- [Need For Speed](https://valheim.thunderstore.io/package/VentureValheim/Need_For_Speed/): Run faster on paths (for installed clients, can sync configuration when on server).
-- [No Damage Flash](https://thunderstore.io/c/valheim/p/VentureValheim/No_Damage_Flash/): Removes the damage flash (for installed clients).
-- [No Grass](https://thunderstore.io/c/valheim/p/VentureValheim/No_Grass/): Adds back the option to select no grass in your game settings vegetation slider (for installed clients).
-- [No Puke](https://valheim.thunderstore.io/package/VentureValheim/No_Puke): Removes puking animations (for installed clients).
-- [No Seasonal Restrictions](https://valheim.thunderstore.io/package/VentureValheim/No_Seasonal_Restrictions): Lets you place seasonal items (Changes are visible to unmodded clients).
-- [Pathside Assistance](https://valheim.thunderstore.io/package/VentureValheim/Pathside_Assistance): More path/cultivator options without terrain flattening (Changes are visible to unmodded clients).
-- [Reely Good Rod](https://thunderstore.io/c/valheim/p/VentureValheim/Reely_Good_Rod/): Reduces stamina usage of fishing rods when reeling in fish by half (for installed clients).
-- [Venture Location Reset](https://thunderstore.io/c/valheim/p/VentureValheim/Venture_Location_Reset/): Automatically reset Dungeons, Locations, and Leviathans with a customizable in-game day rate (for installed clients, changes are visible to unmodded clients).
-- [Venture Logout Tweaks](https://valheim.thunderstore.io/package/VentureValheim/Venture_Logout_Tweaks/): Saves your status effects and reapplies on next login (for installed clients).
-- [Venture Terrain Reset](https://thunderstore.io/c/valheim/p/VentureValheim/Venture_Terrain_Reset/): Reset the terrain from tools, a hotkey, or with a console command (Changes are visible to unmodded clients).
-- [Warm Torches](https://thunderstore.io/c/valheim/p/VentureValheim/Warm_Torches/): Torch items will prevent you from getting the Cold debuff (for installed clients).
+| Mod | Description |
+| :--- | :--- |
+| [ComfyAutoPicker](https://thunderstore.io/c/valheim/p/EardwulfDoesMods/ComfyAutoPicker/) | Automatically picks vegetables and cloudberries in a small radius (changes are visible to unmodded clients). |
+
+### JereKuusela Mods
+
+| Mod | Description |
+| :--- | :--- |
+| [Dream Texts](https://valheim.thunderstore.io/package/JereKuusela/Dream_Texts/) | Allows changing the dream texts. Can be installed on the server to control dreams of modded clients. |
+| [Item Stand All Items](https://valheim.thunderstore.io/package/JereKuusela/Item_Stand_All_Items/) | Allows placing few more items to the item stands (all items aren't compatible with unmodded clients). |
+| [Ore Support](https://valheim.thunderstore.io/package/JereKuusela/Ore_Support/) | Visualizes the support system of stone and mineral deposits. |
+| [Ruler](https://valheim.thunderstore.io/package/JereKuusela/Ruler/) | Allows measuring distances. |
+| [Vanity](https://valheim.thunderstore.io/package/JereKuusela/Vanity/) | Allows changing the player visual style. Changes are visible to unmodded clients.<br />Can be installed on the server to control the style of modded clients. |
+| [Wearable Trophies](https://valheim.thunderstore.io/package/JereKuusela/Wearable_Trophies/) | Allows wearing trophies. Changes are visible to unmodded clients. |
+
+### Venture Mods
+
+| Mod | Description |
+| :--- | :--- |
+| [Asocial Cartography](https://thunderstore.io/c/valheim/p/VentureValheim/Asocial_Cartography/) | Improved multiplayer Cartography Table handling (only installed clients can manipulate the table with the changes). |
+| [Deluxe Particles](https://valheim.thunderstore.io/package/VentureValheim/Deluxe_Particles) | Enlarges dropped item particle effect (for installed clients). |
+| [Need For Speed](https://valheim.thunderstore.io/package/VentureValheim/Need_For_Speed/) | Run faster on paths (for installed clients, can sync configuration when on server). |
+| [No Damage Flash](https://thunderstore.io/c/valheim/p/VentureValheim/No_Damage_Flash/) | Removes the damage flash (for installed clients). |
+| [No Grass](https://thunderstore.io/c/valheim/p/VentureValheim/No_Grass/) | Adds back the option to select no grass in your game settings vegetation slider (for installed clients). |
+| [No Puke](https://valheim.thunderstore.io/package/VentureValheim/No_Puke) | Removes puking animations (for installed clients). |
+| [No Seasonal Restrictions](https://valheim.thunderstore.io/package/VentureValheim/No_Seasonal_Restrictions) | Lets you place seasonal items (changes are visible to unmodded clients). |
+| [Pathside Assistance](https://valheim.thunderstore.io/package/VentureValheim/Pathside_Assistance) | More path/cultivator options without terrain flattening (changes are visible to unmodded clients). |
+| [Reely Good Rod](https://thunderstore.io/c/valheim/p/VentureValheim/Reely_Good_Rod/) | Reduces stamina usage of fishing rods when reeling in fish by half (for installed clients). |
+| [Venture Location Reset](https://thunderstore.io/c/valheim/p/VentureValheim/Venture_Location_Reset/) | Automatically reset Dungeons, Locations, and Leviathans with a customizable in-game day rate.<br /> For installed clients, changes are visible to unmodded clients. |
+| [Venture Logout Tweaks](https://valheim.thunderstore.io/package/VentureValheim/Venture_Logout_Tweaks/) | Saves your status effects and reapplies on next login (for installed clients). |
+| [Venture Terrain Reset](https://thunderstore.io/c/valheim/p/VentureValheim/Venture_Terrain_Reset/) | Reset the terrain from tools, a hotkey, or with a console command (changes are visible to unmodded clients). |
+| [Warm Torches](https://thunderstore.io/c/valheim/p/VentureValheim/Warm_Torches/) | Torch items will prevent you from getting the Cold debuff (for installed clients). |
 
 ## Admin mods
+
 These mods are meant to be used by server administrators.
 
-- [DPS](https://valheim.thunderstore.io/package/JereKuusela/DPS/): Display DPS and experience counter.
-- [ESP](https://valheim.thunderstore.io/package/JereKuusela/ESP/): Display more information of the game world.
-- [Infinity Hammer](https://valheim.thunderstore.io/package/JereKuusela/Infinity_Hammer/): Greatly extends the building capabilities.
-- [Server Devcommands](https://valheim.thunderstore.io/package/JereKuusela/Server_devcommands/): Adds new console commands and enables cheats for admins.
-- [World Edit Commands](https://valheim.thunderstore.io/package/JereKuusela/World_Edit_Commands/): Adds console commands for world editing.
+| Mod | Description |
+| :--- | :--- |
+| [DPS](https://valheim.thunderstore.io/package/JereKuusela/DPS/) | Display DPS and experience counter. |
+| [ESP](https://valheim.thunderstore.io/package/JereKuusela/ESP/) | Display more information of the game world. |
+| [Infinity Hammer](https://valheim.thunderstore.io/package/JereKuusela/Infinity_Hammer/) | Greatly extends the building capabilities. |
+| [Server Devcommands](https://valheim.thunderstore.io/package/JereKuusela/Server_devcommands/) | Adds new console commands and enables cheats for admins. |
+| [World Edit Commands](https://valheim.thunderstore.io/package/JereKuusela/World_Edit_Commands/) | Adds console commands for world editing. |
