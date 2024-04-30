@@ -24,23 +24,38 @@ These mods are not required on the clients, working strictly server side:
 - [Upgrade World](https://valheim.thunderstore.io/package/JereKuusela/Upgrade_World/): Adds console commands for large scale administration tasks like resetting dungeons or other areas.
 - [Ward Event Blocker](https://valheim.thunderstore.io/package/bbar/WardEventBlocker/): Stops random events (raids) from happening to players inside an enabled ward.
 
-## Client side mods
+## Client Side Mods
 
 These mods can be used by PC clients but are not required to be installed by everyone:
 
+Comfy Mods
 - [ComfyMods (Collection)](https://valheim.thunderstore.io/package/ComfyMods/): All mods are vanilla/Xbox friendly.
-- [Deluxe Particles](https://valheim.thunderstore.io/package/VentureValheim/Deluxe_Particles): Enlarges dropped item particle effect (for installed clients).
+
+Eardwulf Mods
+- [ComfyAutoPicker](https://thunderstore.io/c/valheim/p/EardwulfDoesMods/ComfyAutoPicker/): Automatically picks vegetables and cloudberries in a small radius (changes are visible to unmodded clients).
+
+JereKuusela Mods
 - [Dream Texts](https://valheim.thunderstore.io/package/JereKuusela/Dream_Texts/): Allows changing the dream texts. Can be installed on the server to control dreams of modded clients.
 - [Item Stand All Items](https://valheim.thunderstore.io/package/JereKuusela/Item_Stand_All_Items/): Allows placing few more items to the item stands (all items aren't compatible with unmodded clients).
-- [Need For Speed](https://valheim.thunderstore.io/package/VentureValheim/Need_For_Speed/): Run faster on paths (for installed clients, can sync configuration when on server).
-- [No Puke](https://valheim.thunderstore.io/package/VentureValheim/No_Puke): Removes puking animations (for installed clients).
-- [No Seasonal Restrictions](https://valheim.thunderstore.io/package/VentureValheim/No_Seasonal_Restrictions): Lets you place seasonal items (Changes are visible to unmodded clients).
 - [Ore Support](https://valheim.thunderstore.io/package/JereKuusela/Ore_Support/): Visualizes the support system of stone and mineral deposits.
-- [Pathside Assistance](https://valheim.thunderstore.io/package/VentureValheim/Pathside_Assistance): More path/cultivator options without terrain flattening (Changes are visible to unmodded clients).
 - [Ruler](https://valheim.thunderstore.io/package/JereKuusela/Ruler/): Allows measuring distances.
 - [Vanity](https://valheim.thunderstore.io/package/JereKuusela/Vanity/): Allows changing the player visual style. Changes are visible to unmodded clients. Can be installed on the server to control the style of modded clients.
-- [Venture Logout Tweaks](https://valheim.thunderstore.io/package/VentureValheim/Venture_Logout_Tweaks/): Saves your status effects and reapplies on next login (for installed clients).
 - [Wearable Trophies](https://valheim.thunderstore.io/package/JereKuusela/Wearable_Trophies/): Allows wearing trophies. Changes are visible to unmodded clients.
+
+Venture Mods:
+- [Asocial Cartography](https://thunderstore.io/c/valheim/p/VentureValheim/Asocial_Cartography/): Improved multiplayer Cartography Table handling (only installed clients can manipulate the table with the changes).
+- [Deluxe Particles](https://valheim.thunderstore.io/package/VentureValheim/Deluxe_Particles): Enlarges dropped item particle effect (for installed clients).
+- [Need For Speed](https://valheim.thunderstore.io/package/VentureValheim/Need_For_Speed/): Run faster on paths (for installed clients, can sync configuration when on server).
+- [No Damage Flash](https://thunderstore.io/c/valheim/p/VentureValheim/No_Damage_Flash/): Removes the damage flash (for installed clients).
+- [No Grass](https://thunderstore.io/c/valheim/p/VentureValheim/No_Grass/): Adds back the option to select no grass in your game settings vegetation slider (for installed clients).
+- [No Puke](https://valheim.thunderstore.io/package/VentureValheim/No_Puke): Removes puking animations (for installed clients).
+- [No Seasonal Restrictions](https://valheim.thunderstore.io/package/VentureValheim/No_Seasonal_Restrictions): Lets you place seasonal items (Changes are visible to unmodded clients).
+- [Pathside Assistance](https://valheim.thunderstore.io/package/VentureValheim/Pathside_Assistance): More path/cultivator options without terrain flattening (Changes are visible to unmodded clients).
+- [Reely Good Rod](https://thunderstore.io/c/valheim/p/VentureValheim/Reely_Good_Rod/): Reduces stamina usage of fishing rods when reeling in fish by half (for installed clients).
+- [Venture Location Reset](https://thunderstore.io/c/valheim/p/VentureValheim/Venture_Location_Reset/): Automatically reset Dungeons, Locations, and Leviathans with a customizable in-game day rate (for installed clients, changes are visible to unmodded clients).
+- [Venture Logout Tweaks](https://valheim.thunderstore.io/package/VentureValheim/Venture_Logout_Tweaks/): Saves your status effects and reapplies on next login (for installed clients).
+- [Venture Terrain Reset](https://thunderstore.io/c/valheim/p/VentureValheim/Venture_Terrain_Reset/): Reset the terrain from tools, a hotkey, or with a console command (Changes are visible to unmodded clients).
+- [Warm Torches](https://thunderstore.io/c/valheim/p/VentureValheim/Warm_Torches/): Torch items will prevent you from getting the Cold debuff (for installed clients).
 
 ## Admin mods
 These mods are meant to be used by server administrators.
