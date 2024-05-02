@@ -158,9 +158,24 @@ Example:
 
 This is caused by a mod that has not been updated since the 0.216.9 game patch on June 12th, 2023.
 
-#### MissingFieldException: Field 'Terminal.m_input' not found.
+#### Terminal Errors
 
-This specific MissingFieldException was commonly seen after the Hildir update. All mods using console commands needed an update in order to work again. Very commonly caused by Aedenthorn mod reuploads on Thunderstore, as those are not maintained (Example: CraftFromContainers, Clock, Compass, etc). There is a mod called [TerminalChecker](https://valheim.thunderstore.io/package/Azumatt/TerminalChecker/) that can detect which mods patch the terminal. Install this and launch the game, the mod will print debugging lines to the log file for every mod that could potentially be the problem (you can search the file for TerminalChecker). It is just a detector mod, and it is not 100% accurate, it will help guide you in fixing the issue a bit faster than without aid.
+```log
+[Error  : Unity Log] MissingFieldException: Field 'Terminal.m_input' not found.
+```
+
+This specific MissingFieldException was commonly seen after the Hildir update. All mods using console commands needed an update in order to work again.
+
+```log
+[Error  : Unity Log] TypeLoadException: Failure has occurred while loading a type.
+Stack trace:
+(wrapper dynamic-method) Terminal.DMD<Terminal::InputText>(Terminal)
+Terminal.SendInput () (at <078f0bc822994e19924df877ab09132f>:0)
+```
+
+The above is very commonly caused by Aedenthorn mods and reuploads on Thunderstore after the 0.217.46 game patch. Use caution with these mods as they are not well maintained (Example: CraftFromContainers, Clock, Compass, etc).
+
+There is a mod called [TerminalChecker](https://valheim.thunderstore.io/package/Azumatt/TerminalChecker/) that can detect which mods patch the terminal. Install this and launch the game, the mod will print debugging lines to the log file for every mod that could potentially be the problem (you can search the file for TerminalChecker). It will print broken mods and working ones alike, not all mods printed will be broken. It is just a detector mod, and it is not 100% accurate, it will help guide you in fixing the issue a bit faster than without aid.
 
 #### MissingFieldException: Field 'FejdStartup.m_connectionFailedError' not found.
 
