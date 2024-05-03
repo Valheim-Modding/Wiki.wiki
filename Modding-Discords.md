@@ -8,6 +8,7 @@
 
 # List of Author-Specific Discords
 * [Azumatt](https://discord.gg/pdHgy6Bsng)
+* [Coemt](https://discord.gg/tGJ54cHhns)
 * [CookieMilk](https://discord.gg/7GwrfWuWFn)
 * [DefendYourBase/Hugo](https://discord.gg/zXTjV7fKuY)
 * [Horem](https://discord.gg/BYtsnyHNke)
@@ -17,7 +18,6 @@
 * [RandyKnapp](https://discord.gg/ZNhYeavv3C)
 * [Therzie](https://discord.gg/TuXhMbu7tF)
 * [Vapok](https://discord.gg/zUa3efgPxm)
-* [Coemt](https://discord.gg/tGJ54cHhns)
 * [Wackymole](https://discord.gg/yPj7xjs3Xf)
 
 `Feel free to add your own if you are a mod author`
