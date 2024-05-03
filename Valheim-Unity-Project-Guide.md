@@ -3,16 +3,6 @@
 
 *This is **NOT** a guide for modding. It is a guide for getting started on custom asset creation for Valheim.*
 
-This guide is based around a specific version of [AssetRipper](https://github.com/Valheim-Modding/AssetRipper/releases/tag/0.3.4.1) combined with [ExportHelper](https://github.com/heinermann/ValheimExportHelper/releases/tag/2.0.0).
-
-**As of 24/04/2023 - Unity 2022.3.17f1 the linked version of AR and ExportHelper still works**
-
-Using newest AR without ExportHelper requires manual changes to the project as well as broken shaders due to Unity overwriting them. 
-
-It is therefore recommended to use the linked versions unless you don't care about shader error spam, pink shaders and such.
-
-If you still wish to use the newest AR then you can find it [here](https://github.com/AssetRipper/AssetRipper). It's a bit different and now opens in your web browser instead. Click File -> Settings and make sure it looks like [this](https://i.imgur.com/BFJid3X.png).
-
 </dd></dl></td></tr></table>
 
 
@@ -23,13 +13,8 @@ Download/install the following:
 1. [Git](https://github.com/git-guides/install-git)
     - Choose the version for your machine. Here is a quick-link to the windows download [Install Git on Windows](https://gitforwindows.org)
     - Once Git is installed, reboot your machine and continue through this guide! Rebooting might not be needed in some cases, but it's advised to do so.
-2. [AssetRipper 0.3.4.1](https://github.com/Valheim-Modding/AssetRipper/releases/tag/0.3.4.1)
-    - Download *only* this version, no other version will work until ExportHelper supports AssetRipper 1.0
-    - Extract it somewhere for later.
-3. [ValheimExportHelper](https://github.com/heinermann/ValheimExportHelper/releases/tag/2.0.0)
-    - Unpack the content of the zip into the root directory of AssetRipper (next to .exe)
-    - If a window flashes when you try and open ExportHelper.exe or you don't see the Valheim logo, you can try and install .Net Runtime 6 -> 8 [.Net 6](https://dotnet.microsoft.com/en-us/download/dotnet/6.0), [.Net 7](https://dotnet.microsoft.com/en-us/download/dotnet/7.0), [.Net 8](https://dotnet.microsoft.com/en-us/download/dotnet/8.0) and [Git for Windows](https://gitforwindows.org/).
-    - If you opt to not use the helper you will need to manually change the projectsettings and use NG Script Recovery.
+2. [AssetRipper](https://github.com/AssetRipper/AssetRipper/releases/tag/1.0.12)
+    - Extract it somewhere for later. Downloading a version above 1.0.12 seems to corrupt meshes but need more investigation.
 4. [Unity Hub](https://unity3d.com/get-unity/download)
     - Click on **Download Unity Hub** and install it.
 5. [Unity 2022.3.17f1](https://unity.com/releases/editor/whats-new/2023.2.17)
@@ -38,44 +23,43 @@ Download/install the following:
 
 ## Step 1: Rip Assets
 
-1. Run <kbd>AssetRipper</kbd> by launching the ValheimExportHelper you unpacked in previous step.
+1. Run <kbd>AssetRipper</kbd> by launching the AssetRipper.GUI.Free.exe. It will open up a console window as well as a page in your browser. Click File -> Settings
 
-2. Set *Shader Export Format* to either **Yaml Asset** or **Dummy Asset** ([See notes](#notes-about-shaders)).
+![Settings](https://i.imgur.com/jB6NGl8.png)
 
-![](https://i.imgur.com/WWwcBf7.png)
+2. Use these settings.
 
-3. Set *Script Export Format* to either **DLL Export Without Renaming** or **Decompiled** ([See notes](#notes-about-decompiled-vs-compiled)).
+![Settings](https://imgur.com/BFJid3X.png)
 
-![](https://i.imgur.com/9uIfvIV.png)
+3. Starting Ashlands Prep-Update the project is now organized differently. If you dislike this and want to all assets to be grouped together then change *Direct Export* to *Group By Asset Type*.
 
-4. Leave all other options turned off or you wont be able to recover shaders later on.
-
-![](https://i.imgur.com/lyftoDz.png)
+![Settings](https://i.imgur.com/6ZNKuWI.png)
 
 5. Go to *File* ⟶ *Open Folder*. Find your Valheim directory and select the top level "Valheim" folder. (You can also drag the folder into AssetRipper). 
 
-![](https://i.imgur.com/uGUIJua.png)
+![Settings](https://i.imgur.com/ks17LmE.png)
 
-6. The AssetRipper console should contain ascii art of the Valheim logo. If not, you did not launch AssetRipper with the ValheimExportHelper.  
+7. Once loaded, go to *Export* ⟶ *Export all Files* and select a new empty directory (*i.e. `valheim_unity`*).
 
-![](https://i.imgur.com/H0eHHwO.png)
+![Settings](https://i.imgur.com/fNfu6s7.png)
 
-7. Once loaded, go to *Export* ⟶ *Export all Files* and select a new empty directory (*i.e. `valheim_unity`*).  
-![](https://i.imgur.com/pJi4wHn.png)
+8. Once loaded click *Select Folder* and then *Export* and let it complete.
 
-8. Wait for it to finish.
+![Settings](https://i.imgur.com/5ab4ufU.png)
 
-9. Find the manifest.json in Packages and add these values.
+9. Find the manifest.json in Packages located in the folder you exported to and add these values.
    ```
-   "com.unity.inputsystem": "1.7.0",
-   "com.unity.textmeshpro": "3.2.0-pre.5"
+   "com.unity.inputsystem": "1.8.2",
+   "com.unity.textmeshpro": "3.2.0-pre.9"
    ```
 
-10. Delete AssetRipper in the root folder as well as the Unity.InputSystem.dll, Unity.InputSystem.ForUI.dll, & Unity.TextMeshPro.dll in Assets/Plugins.
+![manifest.json](https://i.imgur.com/8qtZlFT.png)
 
-11. Restoring shaders.
+10. Delete AssetRipper in the root folder as well as the Unity.InputSystem.dll, Unity.InputSystem.ForUI.dll, & Unity.TextMeshPro.dll + their META files in Assets/Plugins. Also delete all DLLs named PlatformTools + META files.
+
+11. Restoring shaders. 
     1. Download [Yaml shaders](https://github.com/Valheim-Modding/Wiki/blob/49f3f0f1b67f68182bc6259573c037e94995623f/YamlShaders.zip).
-    2. Unpack and copy the two folders Shader and Shaders to Assets/ and overwrite.
+    2. Unpack and copy the two folders Shader and Shaders to Assets/ and overwrite (If you picked *Group Assets By Type* then drag the content of the folder *Shaders* into *Shader* as well as *BuiltInOverrides* into *Shader*)
 
 ## Step 2: Open in Unity
 
@@ -102,7 +86,7 @@ Download/install the following:
    <img width="291" alt="2022-08-04 02_09_59-API Update Required" src="https://i.imgur.com/6qKXH5J.png">
 
 8. Wait for the project to fully load (this can take up to 30 mins).
-   1. Go to Edit -> Project Settings -> Graphics and change "Custom Shaders" to "Built-in Shader".
+   1. Go to Edit -> Project Settings -> Graphics and change *Custom Shaders* to *Built-in Shader*.
    2.  Open wood_portal to confirm that effects/particles looks good by playing them.
 
 9. Perform a script recovery if needed.
@@ -112,9 +96,8 @@ Download/install the following:
     4.  Hit "Start Recovery" to perform an automatic recovery.
     5.  You may see a pop-up asking you to import TMP Essentials. Click "Import TMP Essentials" and close the pop-up.
     6.  Finish the script recovery by manually picking the best match for any remaining broken object until the process is finished.
-    7.  If you care about scenes with displaying font then you will need to repeat this process for all scenes (Start, Loading, Main. After you're done open them and search for "Text" and you will see that the font is missing. Select all Text in bulk and then select the font "LiberationSans SDF".
 
-10. You should now have a good rip you can work on. There will still be a few missing materials, scripts in scenes. These are not urgent to fix but you can if you want. For convenience you can put all missing materials to Standard (all fog, mist, smoke, dust uses Lux Lit Bumped). For fonts you can use any of the TMP ones. This step is only useful if you care about exploring scenes with working shaders, text and if you don't you can ignore this.
+10. You should now have a good rip you can work on. There will still be a few missing materials, scripts in scenes. These are not urgent to fix but you can if you want. For convenience you can put all missing materials to Standard. For fonts you can use any of the TMP ones. This step is only useful if you care about exploring scenes with working shaders, text and if you don't you can ignore this. It's possible to fully restore scenes and correct any shaders to match vanilla. That's however outside of the scope of this guide and you can join any modding Discord for help with that.
     
 11. [Optional] Create a copy of your `ValheimRIP` folder in the same directory. Rename the copy to something like `ValheimRIPCustom`. Your `ValheimRIP` folder will be used as a clean version of the ripped game assets and the `ValheimRIPCustom` version is where you will duplicate, create new, or edit existing assets. 
 
@@ -304,7 +287,6 @@ Make the following changes to the source files in your `valheim/ExportedProject/
 
 #### Step 3: Continue the Base Tutorial
 Continue the base tutorial as normal from [Step 2: Open in Unity](#step-2-open-in-unity).
-
 
 ### Other Tutorials
 
