@@ -9,7 +9,7 @@
 # List of Author-Specific Discords
 * [Azumatt](https://discord.gg/pdHgy6Bsng)
 * [Coemt](https://discord.gg/tGJ54cHhns)
-* [CookieMilk](https://discord.gg/7GwrfWuWFn)
+* [CookieMilk](https://discord.gg/7GwrfWuWFn) - Support server for my mods as well as ripping and Unity.
 * [DefendYourBase/Hugo](https://discord.gg/zXTjV7fKuY)
 * [Horem](https://discord.gg/BYtsnyHNke)
 * [Krumpac](https://discord.gg/XMptZjm2V8)
