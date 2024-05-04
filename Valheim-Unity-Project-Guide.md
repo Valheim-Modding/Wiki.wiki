@@ -55,7 +55,7 @@ Download/install the following:
 
 ![manifest.json](https://i.imgur.com/8qtZlFT.png)
 
-10. Delete AssetRipper in the root folder as well as the Unity.InputSystem.dll, Unity.InputSystem.ForUI.dll, & Unity.TextMeshPro.dll + their META files in Assets/Plugins. Also delete all DLLs named PlatformTools + META files.
+10. Delete AssetRipper in the root folder as well as the Unity.InputSystem.dll, Unity.InputSystem.ForUI.dll and Unity.TextMeshPro.dll + their META files in Assets/Plugins.
 
 11. Restoring shaders. 
     1. Download [Yaml shaders](https://github.com/Valheim-Modding/Wiki/blob/49f3f0f1b67f68182bc6259573c037e94995623f/YamlShaders.zip).
@@ -87,7 +87,7 @@ Download/install the following:
 
 8. Wait for the project to fully load (this can take up to 30 mins).
    1. Go to Edit -> Project Settings -> Graphics and change *Custom Shaders* to *Built-in Shader*.
-   2.  Open wood_portal to confirm that effects/particles looks good by playing them.
+   2. Open wood_portal to confirm that effects/particles looks good by playing them.
 
 9. Perform a script recovery if needed.
     1.  Install NG Script Recovery via Package Manager from the [Unity Asset Store](https://assetstore.unity.com/packages/tools/utilities/ng-missing-script-recovery-102272)
