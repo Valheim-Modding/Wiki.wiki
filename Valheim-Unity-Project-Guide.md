@@ -35,19 +35,19 @@ Download/install the following:
 
 ![Settings](https://i.imgur.com/6ZNKuWI.png)
 
-5. Go to *File* ⟶ *Open Folder*. Find your Valheim directory and select the top level "Valheim" folder. (You can also drag the folder into AssetRipper). 
+4. Go to *File* ⟶ *Open Folder*. Find your Valheim directory and select the top level "Valheim" folder. (You can also drag the folder into AssetRipper). 
 
 ![Settings](https://i.imgur.com/ks17LmE.png)
 
-7. Once loaded, go to *Export* ⟶ *Export all Files* and select a new empty directory (*i.e. `valheim_unity`*).
+5. Once loaded, go to *Export* ⟶ *Export all Files* and select a new empty directory (*i.e. `valheim_unity`*).
 
 ![Settings](https://i.imgur.com/fNfu6s7.png)
 
-8. Once loaded click *Select Folder* and then *Export* and let it complete.
+6. Once loaded click *Select Folder* and then *Export* and let it complete.
 
 ![Settings](https://i.imgur.com/5ab4ufU.png)
 
-9. Find the manifest.json in Packages located in the folder you exported to and add these values.
+7. Find the manifest.json in Packages located in the folder you exported to and add these values.
    ```
    "com.unity.inputsystem": "1.8.2",
    "com.unity.textmeshpro": "3.2.0-pre.9"
@@ -55,9 +55,9 @@ Download/install the following:
 
 ![manifest.json](https://i.imgur.com/8qtZlFT.png)
 
-10. Delete AssetRipper in the root folder as well as the Unity.InputSystem.dll, Unity.InputSystem.ForUI.dll and Unity.TextMeshPro.dll + their META files in Assets/Plugins.
+8. Delete AssetRipper in the root folder as well as the Unity.InputSystem.dll, Unity.InputSystem.ForUI.dll and Unity.TextMeshPro.dll + their META files in Assets/Plugins.
 
-11. Restoring shaders. 
+9. Restoring shaders. 
     1. Download [Yaml shaders](https://github.com/Valheim-Modding/Wiki/blob/49f3f0f1b67f68182bc6259573c037e94995623f/YamlShaders.zip).
     2. Unpack and copy the two folders Shader and Shaders to Assets/ and overwrite (If you picked *Group Assets By Type* then drag the content of the folder *Shaders* into *Shader* as well as *BuiltInOverrides* into *Shader*)
 
