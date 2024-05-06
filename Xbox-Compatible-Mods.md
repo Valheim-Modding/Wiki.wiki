@@ -57,6 +57,25 @@ These mods can be used by PC clients but are not required to be installed by eve
 | [Vanity](https://valheim.thunderstore.io/package/JereKuusela/Vanity/) | Allows changing the player visual style. Changes are visible to unmodded clients.<br />Can be installed on the server to control the style of modded clients. |
 | [Wearable Trophies](https://valheim.thunderstore.io/package/JereKuusela/Wearable_Trophies/) | Allows wearing trophies. Changes are visible to unmodded clients. |
 
+### MSchmoecker Mods
+
+| Mod | Description |
+| :--- | :--- |
+| [Contents Within](https://thunderstore.io/c/valheim/p/MSchmoecker/ContentsWithin/) | Show the contents of any chest when hovering over it (for installed clients). |
+| [Door Pull](https://thunderstore.io/c/valheim/p/MSchmoecker/DoorPull/) | Pull doors open with Ctrl + Use (for installed clients). |
+| [Fence Snap](https://thunderstore.io/c/valheim/p/MSchmoecker/FenceSnap/) | Adds snappoints to fences and sharp stakes (for installed clients). |
+| [Hammer Time](https://thunderstore.io/c/valheim/p/MSchmoecker/HammerTime/) | Moves all pieces from custom hammers to the vanilla hammer (for installed clients). |
+| [Pacifist](https://thunderstore.io/c/valheim/p/MSchmoecker/Pacifist/) | Removes blood and death effects from the game (for installed clients). |
+| [VNEI](https://thunderstore.io/c/valheim/p/MSchmoecker/VNEI/) | Valheim Not Enough Items. Displays all items and recipes inside a UI (for installed clients). |
+
+### RandyKnapp Mods
+
+| Mod | Description |
+| :--- | :--- |
+| [Equipment And Quick Slots](https://thunderstore.io/c/valheim/p/RandyKnapp/EquipmentAndQuickSlots/) | Give equipped items their own dedicated inventory slots, plus three more hotkeyable quick slots (for installed clients). |
+| [Improved Build Hud](https://thunderstore.io/c/valheim/p/RandyKnapp/ImprovedBuildHud/) | Add the total can-build amount plus the player's current inventory count to the requirements (for installed clients). |
+| [Minimal Status Effects](https://thunderstore.io/c/valheim/p/RandyKnapp/MinimalStatusEffects/) | Shrink the status effect list and put it in a vertical list below the minimap. Position and size is customizable (for installed clients). |
+
 ### Venture Mods
 
 | Mod | Description |
