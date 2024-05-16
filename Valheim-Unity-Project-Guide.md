@@ -49,11 +49,10 @@ Download/install the following:
 
 7. Find the manifest.json in Packages located in the folder you exported to and add these values.
    ```
-   "com.unity.inputsystem": "1.8.2",
-   "com.unity.textmeshpro": "3.2.0-pre.9"
+   "com.unity.inputsystem": "1.7.0",
+   "com.unity.textmeshpro": "3.2.0-pre.5"
    ```
 
-![manifest.json](https://i.imgur.com/8qtZlFT.png)
 
 8. Delete AssetRipper in the root folder as well as the Unity.InputSystem.dll, Unity.InputSystem.ForUI.dll and Unity.TextMeshPro.dll + their META files in Assets/Plugins.
 
