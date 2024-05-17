@@ -52,13 +52,13 @@ Download/install the following:
    "com.unity.inputsystem": "1.7.0",
    "com.unity.textmeshpro": "3.2.0-pre.5"
    ```
-
+![manifest.json](https://i.imgur.com/mDcaBDz.png)
 
 8. Delete AssetRipper in the root folder as well as the Unity.InputSystem.dll, Unity.InputSystem.ForUI.dll and Unity.TextMeshPro.dll + their META files in Assets/Plugins.
 
 9. Restoring shaders. 
     1. Download [Yaml shaders](https://github.com/Valheim-Modding/Wiki/blob/49f3f0f1b67f68182bc6259573c037e94995623f/YamlShaders.zip).
-    2. Unpack and copy the two folders Shader and Shaders to Assets/ and overwrite (If you picked *Group Assets By Type* then drag the content of the folder *Shaders* into *Shader* as well as *BuiltInOverrides* into *Shader*)
+    2. Unpack and copy the two folders Shader and Shaders to Assets/ and overwrite (If you picked *Group Assets By Type* then drag the content of the folder *Shaders* into *Shader* as well as *BuiltInOverrides* into *Shader*).
 
 ## Step 2: Open in Unity
 
