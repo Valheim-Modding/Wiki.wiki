@@ -4,7 +4,7 @@ This is a collection of common problems and solutions for not working modded ded
 
 ## TL;DR
 
-1. Make sure BepInEx loads. Check that the log under `BepInEx/LogOutput.log` has been recreated since the last server start-up. If not, no mods have loaded on the server at all.
+1. Make sure BepInEx loads. To verify this, shut down the server, delete the log file under `BepInEx/LogOutput.log` and restart. If no log is generated, then no mods have been loaded on the server.
 2. If you use a server host and there is a BepInEx toggle somewhere, make sure to turn it on. If there is not a BepInEx toggle, but one for Valheim Plus you must turn that on. If you do not want to use the V+ mod, delete the ValheimPlus.dll or install [Valheim Minus](https://valheim.thunderstore.io/package/Azumatt/Valheim_Minus/).
 3. Some mods have to be installed on the server to work. Check that server-side mods are installed on your server.
 4. If you start from R2MM/TMM you need to edit the `start_headless_server.bat` inside the Steam Valheim Dedicated Server folder and append `%*` at the line where the server is launched.
