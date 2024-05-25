@@ -3,6 +3,8 @@
 
 *This is **NOT** a guide for modding. It is a guide for getting started on custom asset creation for Valheim.*
 
+Carefully read the guide and follow every step in same order written in this guide.
+
 </dd></dl></td></tr></table>
 
 
@@ -54,7 +56,8 @@ Download/install the following:
    ```
 ![manifest.json](https://i.imgur.com/mDcaBDz.png)
 
-8. Delete AssetRipper in the root folder as well as the Unity.InputSystem.dll, Unity.InputSystem.ForUI.dll and Unity.TextMeshPro.dll + their META files in Assets/Plugins.
+8. Delete Unity.InputSystem.dll, Unity.InputSystem.ForUI.dll and Unity.TextMeshPro.dll + their META files in Assets/Plugins. 
+**It is very important you do this before opening your project.**
 
 9. Restoring shaders. 
     1. Download [Yaml shaders](https://github.com/Valheim-Modding/Wiki/blob/49f3f0f1b67f68182bc6259573c037e94995623f/YamlShaders.zip).
@@ -103,26 +106,6 @@ Download/install the following:
 If you need further help you can join any of the modding Discords linked [here](https://github.com/Valheim-Modding/Wiki/wiki/Modding-Discords). 
 
 🥳 That's it. Happy modding! Keep reading for more information.
-
-### Notes about Shaders 
-
-- Dummy shaders are editable and can be used with Shader Replacer but effects/particles looks broken in Unity.
-
-- Yaml shaders are not editable but effects/particles looks correct in Unity (you will need to recover them first).
-
-### What do I pick?
-
-- Pick Dummy if you want to use Valheims shaders with Shader Replacer and you do not care about effects/particles that looks broken (white/pink squares or other artifact looking graphics)
-
-- Pick Yaml if you want to have effects/particles that look correct and that you can use as reference when replacing them with standard, legacy, custom.
-
-### Notes about Decompiled vs Compiled.
-
-- Use Decompile if you want to be able to have all the DLLs in a decompiled form and easy access to .cs files.
-Using this option will result in compiler errors that will need to be fixed.
-
-- Use DLL Export Without Renaming if you want all your DLLs in a compiled form and don't need easy access to all scripts.
-Using this option will not result in compiler errors.
 
 ### Notes on Setting up Graphics APIs
 
