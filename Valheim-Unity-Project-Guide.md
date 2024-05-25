@@ -56,8 +56,12 @@ Download/install the following:
    ```
 ![manifest.json](https://i.imgur.com/mDcaBDz.png)
 
-8. Delete Unity.InputSystem.dll, Unity.InputSystem.ForUI.dll and Unity.TextMeshPro.dll + their META files in Assets/Plugins. 
-**It is very important you do this before opening your project.**
+8. Delete these files + their META files in Assets/Plugins. **It is very important you do this before opening your project.**
+   ```
+   Unity.InputSystem.dll, 
+   Unity.InputSystem.ForUI.dll
+   Unity.TextMeshPro.dll
+   ```
 
 9. Restoring shaders. 
     1. Download [Yaml shaders](https://github.com/Valheim-Modding/Wiki/blob/49f3f0f1b67f68182bc6259573c037e94995623f/YamlShaders.zip).
