@@ -3,7 +3,7 @@
 
 *This is **NOT** a guide for modding. It is a guide for getting started on custom asset creation for Valheim.*
 
-Carefully read the guide and follow every step in same order written in this guide.
+Carefully read the guide and follow every step in the same order as written in this guide.
 
 </dd></dl></td></tr></table>
 
