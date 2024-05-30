@@ -71,19 +71,15 @@ Download/install the following:
 
 1. Run <kbd>Unity Hub</kbd>.
 
-2. Click on **Open**.  
+2. Click on **Open** (or **Add** in new versions).  
 
    <img width="222" alt="2022-07-26 00_44_02-Unity Hub 3 2 0" src="https://user-images.githubusercontent.com/1966366/181041876-31c2640a-c496-4785-885f-532656d008d1.png">
 
-3. Delete the folder *AssetRipper* from `valheim/Valheim <version> - <date>`.
+3. Find the folder where you exported the assets and find the "ExportedProject" sub-folder.
 
-4. Rename your export folder `valheim/Valheim <version> - <date>` to whatever you like, i.e. `ValheimRIP`.
+4. Select that "ExportedProject" folder and click **Open**. This will take up to 20-30 mins.
 
-5. Move the folder `ValheimRIP` to a permanent location. You can now delete the `valheim` folder.
-
-6. Find and select `ValheimRIP` (or whatever you named it) and click **Open**. This will take up to 20-30 mins.
-
-7. If the *API Update Required* message box appears, click **I Made a Backup. Go Ahead!**. (This only occur when picking Decompiled.)
+5. If the *API Update Required* message box appears, click **I Made a Backup. Go Ahead!**. (This only occur when picking Decompiled.)
 
       <img width="291" alt="2022-08-04 02_09_59-API Update Required" src="https://user-images.githubusercontent.com/1966366/182809760-ab72995d-27a2-4fa9-a0d9-15edf4ed6d74.png">
 
@@ -91,11 +87,11 @@ Download/install the following:
 
    <img width="291" alt="2022-08-04 02_09_59-API Update Required" src="https://i.imgur.com/6qKXH5J.png">
 
-8. Wait for the project to fully load (this can take up to 30 mins).
+6. Wait for the project to fully load (this can take up to 30 mins).
    1. Go to Edit -> Project Settings -> Graphics and change *Custom Shaders* to *Built-in Shader*.
    2. Open wood_portal to confirm that effects/particles looks good by playing them.
 
-9. Perform a script recovery if needed.
+7. Perform a script recovery if needed.
     1.  Install NG Script Recovery via Package Manager from the [Unity Asset Store](https://assetstore.unity.com/packages/tools/utilities/ng-missing-script-recovery-102272)
     2.  Open NG Script Recovery from the inspector where the missing script is, or from the menu Window -> NG Tools -> NG Missing Script Recovery
     3.  In the Project tab select "Prefab", "Asset", "GameObject in Scenes"and "Scenes". Hit the Scan button.
@@ -103,9 +99,9 @@ Download/install the following:
     5.  You may see a pop-up asking you to import TMP Essentials. Click "Import TMP Essentials" and close the pop-up.
     6.  Finish the script recovery by manually picking the best match for any remaining broken object until the process is finished.
 
-10. You should now have a good rip you can work on. There will still be a few missing materials, scripts in scenes. These are not urgent to fix but you can if you want. For convenience you can put all missing materials to Standard. For fonts you can use any of the TMP ones. This step is only useful if you care about exploring scenes with working shaders, text and if you don't you can ignore this. It's possible to fully restore scenes and correct any shaders to match vanilla. That's however outside of the scope of this guide and you can join any modding Discord for help with that.
+8. You should now have a good rip you can work on. There will still be a few missing materials, scripts in scenes. These are not urgent to fix but you can if you want. For convenience you can put all missing materials to Standard. For fonts you can use any of the TMP ones. This step is only useful if you care about exploring scenes with working shaders, text and if you don't you can ignore this. It's possible to fully restore scenes and correct any shaders to match vanilla. That's however outside of the scope of this guide and you can join any modding Discord for help with that.
     
-11. [Optional] Create a copy of your `ValheimRIP` folder in the same directory. Rename the copy to something like `ValheimRIPCustom`. Your `ValheimRIP` folder will be used as a clean version of the ripped game assets and the `ValheimRIPCustom` version is where you will duplicate, create new, or edit existing assets. 
+9. [Optional] Create a copy of your `ValheimRIP` folder in the same directory. Rename the copy to something like `ValheimRIPCustom`. Your `ValheimRIP` folder will be used as a clean version of the ripped game assets and the `ValheimRIPCustom` version is where you will duplicate, create new, or edit existing assets. 
 
 If you need further help you can join any of the modding Discords linked [here](https://github.com/Valheim-Modding/Wiki/wiki/Modding-Discords). 
 
