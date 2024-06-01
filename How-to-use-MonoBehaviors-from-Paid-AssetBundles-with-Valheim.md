@@ -63,16 +63,18 @@ First you need to add your "Assembly-CSharp.dll" created earlier to your mod pro
 
 Once you have done that you will need to use a little code to stream this file on Awake() in order for the prefabs to be able to have their scripts find the supporting functions once they load into ObjectDB/Znet
 
-		    Awake(){
-		    Stream stream = Assembly.GetExecutingAssembly().GetManifestResourceStream("DefaultProjectNamespaceGoesHere.Assembly-CSharp.dll");
+```
+void Awake() {
+  Stream stream =
+      Assembly.GetExecutingAssembly()
+          .GetManifestResourceStream("DefaultProjectNamespaceGoesHere.Assembly-CSharp.dll");
 
-            byte[] buffer = new byte[stream.Length];
+  byte[] buffer = new byte[stream.Length];
+  stream.Read(buffer, 0, buffer.Length);
 
-            stream.Read(buffer, 0, buffer.Length);
-
-            Assembly assembly = Assembly.Load(buffer);
-			}
-
+  Assembly assembly = Assembly.Load(buffer);
+}
+```
 
 Witness your scripts working in game :D 
 
