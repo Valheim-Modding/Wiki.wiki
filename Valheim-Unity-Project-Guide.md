@@ -19,7 +19,7 @@ Download/install the following:
     - Extract it somewhere for later. Downloading a version above 1.0.12 seems to corrupt meshes but need more investigation.
 4. [Unity Hub](https://unity3d.com/get-unity/download)
     - Click on **Download Unity Hub** and install it.
-5. [Unity 2022.3.17f1](https://unity.com/releases/editor/whats-new/2023.2.17)
+5. [Unity 2022.3.17f1](https://unity.com/releases/editor/whats-new/2022.3.17)
     - Click on the link in *Install this version with <ins>Unity Hub</ins>.*.
     - When installing Unity, you can uncheck all optional modules.
 
