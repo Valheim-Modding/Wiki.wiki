@@ -31,23 +31,21 @@ Download/install the following:
 
 2. Use these settings.
 
-![Settings](https://imgur.com/BFJid3X.png)
+![Settings](https://i.imgur.com/R9qoZ6B.png)
 
-3. Starting Ashlands Prep-Update the project is now organized differently. If you dislike this and want to all assets to be grouped together then change *Direct Export* to *Group By Asset Type*.
-
-![Settings](https://i.imgur.com/6ZNKuWI.png)
-
-4. Go to *File* ⟶ *Open Folder*. Find your Valheim directory and select the top level "Valheim" folder. (You can also drag the folder into AssetRipper). 
+3. Go to *File* ⟶ *Open Folder*. Find your Valheim directory and select the top level "Valheim" folder. (You can also drag the folder into AssetRipper). 
 
 ![Settings](https://i.imgur.com/ks17LmE.png)
 
-5. Once loaded, go to *Export* ⟶ *Export all Files* and select a new empty directory (*i.e. `valheim_unity`*).
+4. Once loaded, go to *Export* ⟶ *Export all Files* and select a new empty directory (*i.e. `ValheimRIP`*).
 
 ![Settings](https://i.imgur.com/fNfu6s7.png)
 
-6. Once loaded click *Select Folder* and then *Export* and let it complete.
+5. Once loaded click *Select Folder* and then *Export* and let it complete.
 
 ![Settings](https://i.imgur.com/5ab4ufU.png)
+
+6. You will now have two folders inside your exported folder called AuxiliaryFiles and ExportedProject. Delete AuxileryFiles and rename ExportedProject to something like `ValheimRIP` and move it to it's permanent location.
 
 7. Find the manifest.json in Packages located in the folder you exported to and add these values.
    ```
@@ -64,8 +62,8 @@ Download/install the following:
    ```
 
 9. Restoring shaders. 
-    1. Download [Yaml shaders](https://github.com/Valheim-Modding/Wiki/blob/49f3f0f1b67f68182bc6259573c037e94995623f/YamlShaders.zip).
-    2. Unpack and copy the two folders Shader and Shaders to Assets/ and overwrite (If you picked *Group Assets By Type* then drag the content of the folder *Shaders* into *Shader* as well as *BuiltInOverrides* into *Shader*).
+    1. Download [Yaml shaders](https://github.com/Valheim-Modding/Wiki/blob/669899f0f41fa7074dc3648e211fc855c90c44d8/YamlShaders.zip).
+    2. Copy the content of the zip into Assets/Shader and overwrite. 
 
 ## Step 2: Open in Unity
 
@@ -75,9 +73,9 @@ Download/install the following:
 
    <img width="222" alt="2022-07-26 00_44_02-Unity Hub 3 2 0" src="https://user-images.githubusercontent.com/1966366/181041876-31c2640a-c496-4785-885f-532656d008d1.png">
 
-3. Find the folder where you exported the assets and find the "ExportedProject" sub-folder.
+3. Find the folder where you moved `ValheimRIP` to.
 
-4. Select that "ExportedProject" folder and click **Open**. This will take up to 20-30 mins.
+4. Select `ValheimRIP` folder and click **Open**. This will take up to 20-30 mins.
 
 5. If the *API Update Required* message box appears, click **I Made a Backup. Go Ahead!**. (This only occur when picking Decompiled.)
 
@@ -101,11 +99,25 @@ Download/install the following:
 
 8. You should now have a good rip you can work on. There will still be a few missing materials, scripts in scenes. These are not urgent to fix but you can if you want. For convenience you can put all missing materials to Standard. For fonts you can use any of the TMP ones. This step is only useful if you care about exploring scenes with working shaders, text and if you don't you can ignore this. It's possible to fully restore scenes and correct any shaders to match vanilla. That's however outside of the scope of this guide and you can join any modding Discord for help with that.
     
-9. [Optional] Create a copy of your `ValheimRIP` folder in the same directory. Rename the copy to something like `ValheimRIPCustom`. Your `ValheimRIP` folder will be used as a clean version of the ripped game assets and the `ValheimRIPCustom` version is where you will duplicate, create new, or edit existing assets. 
+9. [Optional] Create a copy of your `ValheimRIP` folder in the same directory. Rename the copy to something like `ValheimRIPCustom`. Your `ValheimRIP` folder will be used as a clean version of the ripped game assets and the `ValheimRIPCustom` version is where you will duplicate, create new, or edit existing assets.  
+
+10. [Optional] Create another copy of your `ValheimRIP` and call it `ValheimTemplate` and then delete the content of the Asset folder. You can then copy-paste this project for each mod you want to make. You then use `ValheimCustom` to export assets into your new clean project. This is beneficial as you only export what you need and not accidentally bring in the whole game from automatic references.
 
 If you need further help you can join any of the modding Discords linked [here](https://github.com/Valheim-Modding/Wiki/wiki/Modding-Discords). 
 
 🥳 That's it. Happy modding! Keep reading for more information.
+
+### Notes about Shaders 
+
+- Dummy shaders are editable and can be used with Shader Replacer but effects/particles looks broken in Unity.
+
+- Yaml shaders are not editable but effects/particles looks correct in Unity (you will need to recover them first).
+
+### What do I pick?
+
+- Pick Dummy if you want to use Valheims shaders with Shader Replacer and you do not care about effects/particles that looks broken (white/pink squares or other artifact looking graphics)
+
+- Pick Yaml if you want to have effects/particles that look correct and that you can use as reference when replacing them with standard, legacy, custom.
 
 ### Notes on Setting up Graphics APIs
 
