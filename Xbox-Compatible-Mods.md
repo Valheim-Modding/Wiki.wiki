@@ -19,6 +19,7 @@ These mods are not required on the clients, working strictly server side.
 | [Expand World Events](https://valheim.thunderstore.io/package/JereKuusela/Expand_World_Events/) | Allows editing event requirements and enable multiple events at the same time.<br />Requires manual configuration. See the documentation for more info. |
 | [Expand World Prefabs](https://valheim.thunderstore.io/package/JereKuusela/Expand_World_Prefabs/) | Allows replacing objects when they spawn.<br/>Requires manual configuration. See the documentation for more info. |
 | [Let Me Sleep](https://valheim.thunderstore.io/package/Blockheim/LetMeSleep/) | Allows changing how many players are required to sleep. |
+| [Max Dungeon Rooms](https://www.nexusmods.com/valheim/mods/1665) | Raises the chance to spawn larger dungeons.  |
 | [Max Player Count](https://valheim.thunderstore.io/package/Azumatt/MaxPlayerCount/) | Allows changing the amount of maximum players. |
 | [Rcon Commands](https://valheim.thunderstore.io/package/JereKuusela/Rcon_Commands/) | Adds support for running console commands remotely with RCON. |
 | [ReturnToSender](https://thunderstore.io/c/valheim/p/ComfyMods/ReturnToSender/) | Use original `ZDOMan.SendToPeers()` logic that sends ZDO updates to ALL clients every loop. |
@@ -39,6 +40,17 @@ These mods can be used by PC clients but are not required to be installed by eve
 | Mod | Description |
 | :--- | :--- |
 | [ComfyMods (Collection)](https://valheim.thunderstore.io/package/ComfyMods/) | All mods are vanilla/Xbox friendly. |
+
+### Digitalroot's Mods
+
+| Mod | Description |
+| :--- | :--- |
+| [BetterWisps](https://www.nexusmods.com/valheim/mods/2150) | Make the wisps do a better job. |
+| [ChainManager](https://www.nexusmods.com/valheim/mods/2605) | Adds a craft-able chain to Valheim. |
+| [EternalFire](https://www.nexusmods.com/valheim/mods/2754) | Keeps fires lit and burning without needing to fuel them. |
+| [MisophoniaFriendly](https://www.nexusmods.com/valheim/mods/1667) | Mute Misophonia triggering sounds. |
+| [PluginInfo](https://www.nexusmods.com/valheim/mods/1302) | Writes output to the LogOutput.log detailing mods loaded by Harmony. Any dependency errors are listed at the bottom of the output. |
+| [SlopeCombatAssistance](https://www.nexusmods.com/valheim/mods/1658) | Digitalroot's take on the Slope Combat Fix mod. |
 
 ### Eardwulf Mods
 
