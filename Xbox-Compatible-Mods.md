@@ -45,12 +45,13 @@ These mods can be used by PC clients but are not required to be installed by eve
 
 | Mod | Description |
 | :--- | :--- |
-| [BetterWisps](https://www.nexusmods.com/valheim/mods/2150) | Make the wisps do a better job. |
-| [ChainManager](https://www.nexusmods.com/valheim/mods/2605) | Adds a craft-able chain to Valheim. |
-| [EternalFire](https://www.nexusmods.com/valheim/mods/2754) | Keeps fires lit and burning without needing to fuel them. |
-| [MisophoniaFriendly](https://www.nexusmods.com/valheim/mods/1667) | Mute Misophonia triggering sounds. |
-| [PluginInfo](https://www.nexusmods.com/valheim/mods/1302) | Writes output to the LogOutput.log detailing mods loaded by Harmony. Any dependency errors are listed at the bottom of the output. |
-| [SlopeCombatAssistance](https://www.nexusmods.com/valheim/mods/1658) | Digitalroot's take on the Slope Combat Fix mod. |
+| [Better Wisps](https://www.nexusmods.com/valheim/mods/2150) | Make the wisps do a better job. |
+| [Chain Manager](https://www.nexusmods.com/valheim/mods/2605) | Adds a craft-able chain to Valheim. |
+| [Eternal Fire](https://www.nexusmods.com/valheim/mods/2754) | Keeps fires lit and burning without needing to fuel them. |
+| [Misophonia Friendly](https://www.nexusmods.com/valheim/mods/1667) | Mute Misophonia triggering sounds. |
+| [Plugin Info](https://www.nexusmods.com/valheim/mods/1302) | Writes output to the LogOutput.log detailing mods loaded by Harmony. Any dependency errors are listed at the bottom of the output. |
+| [Slope Combat Assistance](https://www.nexusmods.com/valheim/mods/1658) | Digitalroot's take on the Slope Combat Fix mod. |
+| [Triple Bronze JvL](https://www.nexusmods.com/valheim/mods/1463) | Triples the amount of bronze you get with each craft. |
 
 ### Eardwulf Mods
 
