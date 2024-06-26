@@ -9,7 +9,7 @@
 # List of Author-Specific Discords
 * [Azumatt](https://discord.gg/pdHgy6Bsng)
 * [Coemt](https://discord.gg/tGJ54cHhns)
-* [CookieMilk](https://discord.gg/7GwrfWuWFn) 
+* [CookieMilk](https://discord.gg/7GwrfWuWFn) - Support server for [CookieMilk's Mods](https://thunderstore.io/c/valheim/p/CookieMilk/) - Unity Ripping - Unity - Mod Creation
 * [DefendYourBase/Hugo](https://discord.gg/zXTjV7fKuY)
 * [Horem](https://discord.gg/BYtsnyHNke)
 * [Krumpac](https://discord.gg/XMptZjm2V8)
@@ -20,4 +20,4 @@
 * [Vapok](https://discord.gg/zUa3efgPxm)
 * [Wackymole](https://discord.gg/yPj7xjs3Xf)
 
-`Feel free to add your own if you are a mod author`
+`Feel free to add your own if you are a mod author as well as a description`
