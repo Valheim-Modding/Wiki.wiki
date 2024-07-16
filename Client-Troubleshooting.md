@@ -164,7 +164,7 @@ This is caused by a mod that has not been updated since the 0.216.9 game patch o
 [Error  : Unity Log] MissingFieldException: Field 'Terminal.m_input' not found.
 ```
 
-This specific MissingFieldException was commonly seen after the Hildir update. All mods using console commands needed an update in order to work again.
+This specific MissingFieldException was commonly seen after the Hildir update 0.217.14 on August 22nd, 2023. All mods using console commands needed an update in order to work again.
 
 ```log
 [Error  : Unity Log] TypeLoadException: Failure has occurred while loading a type.
@@ -180,3 +180,7 @@ There is a mod called [TerminalChecker](https://valheim.thunderstore.io/package/
 #### MissingFieldException: Field 'FejdStartup.m_connectionFailedError' not found.
 
 This specific MissingFieldException was commonly seen after the Hildir update, caused by mods using a common modding package called ServerSync. Any mods using ServerSync needed to be updated after this game patch to work again. This [Server Sync Fix](https://valheim.thunderstore.io/package/JereKuusela/Server_Sync_Fix/) mod can attempt to fix the issue, or at least identify which mods may have an outdated version of this package in the log file. This mod is not 100% accurate, it can still mis-identify mods that have a custom version of the ServerSync package. Check the last mod update date if unsure.
+
+#### MissingMethodException: Method not found: bool .SEMan.HaveStatusEffect(string)
+
+This method was removed with the Ashlands update version 0.218.15 on May 14th, 2024. This would be caused by a mod that has not been updated since that date. One known mod to cause this is ValheimLegends version 0.5.0.
