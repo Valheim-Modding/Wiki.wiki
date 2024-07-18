@@ -7,9 +7,9 @@ This article is based upon [Debugging-Unity-Games](https://github.com/dnSpy/dnSp
 To be able to debug Valheim, the first step is to turn it into a Development Build. This enables IDEs to attach to it and follow code execution.
 
 * Follow the instructions required to apply [BepInEx to Valheim](https://valheim.thunderstore.io/package/denikson/BepInExPack_Valheim/).
-* Download [Unity 2022.3.12](https://unity.com/releases/editor/whats-new/2022.3.12) from the unity archive and install it.
+* Download [Unity 2022.3.17](https://unity.com/releases/editor/whats-new/2022.3.17) from the unity archive and install it.
 * Make a backup of your game. (or trust steam "Verify Integrity" option)
-* Navigate to `<unity-install-dir>\2020.3.45f1\Editor\Data\PlaybackEngines\windowsstandalonesupport\Variations\win64_development_mono\Data`
+* Navigate to `<unity-install-dir>\2022.3.17f1\Editor\Data\PlaybackEngines\windowsstandalonesupport\Variations\win64_player_development_mono\Data`
   * Make ensure that your path contains the correct version number.
 * Copy both `Managed` and `Resources` directories, placing them into `<valheim-install-dir>\valheim_Data` and overwriting 32 files.
 * Copy `WindowsPlayer.exe` and paste it into `<valheim-install-dir>`, renaming it as `valheim.exe` and overwriting the original.
@@ -82,7 +82,7 @@ But "Attach Unity Debugger" button won't appear in Debug menu:
 
   * **Solution 1.** If you were trying to convert Valheim into a Development Build try to copy `<unity-install-dir>\Editor\Data\PlaybackEngines\windowsstandalonesupport\Variations\win64_development_mono\MonoBleedingEdge` and paste it into `<valheim-install-dir>`, overwriting everything.
 
-  * **Solution 2.** Uninstall **Unity Hub** and/or **Unity 2022.3.12**. Install a fresh copy of Valheim or revert back to your backup. Reinstall [Unity Hub](https://unity3d.com/get-unity/download). Remember to install **Unity 2022.3.12** through **Unity Hub**.
+  * **Solution 2.** Uninstall **Unity Hub** and/or **Unity 2022.3.17**. Install a fresh copy of Valheim or revert back to your backup. Reinstall [Unity Hub](https://unity3d.com/get-unity/download). Remember to install **Unity 2022.3.17** through **Unity Hub**.
 
 * ### Breakpoints are not being hit
 This may be caused by attaching the process too early. Try to attach it after Main Menu finish loading.
