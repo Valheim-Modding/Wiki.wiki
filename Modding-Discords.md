@@ -11,7 +11,7 @@
 * [Aedenthorn](https://discord.gg/bs6zHuj)
 * [Cheb Gonaz](https://discord.gg/hXZRJPwqJS)
 * [Coemt](https://discord.gg/tGJ54cHhns)
-* [CookieMilk](https://discord.gg/7GwrfWuWFn)
+* [CookieMilk](https://discord.gg/7GwrfWuWFn) - Support server for [CookieMilk's Mods](https://thunderstore.io/c/valheim/p/CookieMilk/) - Unity Ripping - Unity - Mod Creation
 * [DefendYourBase/Hugo](https://discord.gg/zXTjV7fKuY)
 * [Horem](https://discord.gg/BYtsnyHNke)
 * [Icecub's mods](https://discord.gg/tfqrKBHKJa)
