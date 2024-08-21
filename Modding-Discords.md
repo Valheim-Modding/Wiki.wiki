@@ -1,6 +1,6 @@
-# Valheim Modding Discords
+# `Valheim Modding Discords`
 
-### General Modding Communities
+## General Modding Communities
 - **Valheim Modding (ran by Akirafudo)**  
   - [Discord Link](https://discord.gg/X3thsRXAJD)
 - **Valheim Modding (ran by Pfhoenix)**  
@@ -14,7 +14,7 @@
 - **Valheim Modding Game Jam (Community for friendly mod competitions)**  
   - [Discord Link](https://discord.gg/NCA9M8ZxhN)
 
-### Author-Specific Discords
+## Author-Specific Discords
 - **Azumatt**  
   - [Discord Link](https://discord.gg/pdHgy6Bsng) - Coding tutorials, Unity Ripping, Mod Creation, Twitch streams
   - [Mods on Thunderstore](https://thunderstore.io/c/valheim/p/Azumatt/)
@@ -66,13 +66,13 @@
   - [Discord Link](https://discord.gg/yPj7xjs3Xf)  
   - [Mods on Thunderstore](https://thunderstore.io/c/valheim/p/WackyMole/)
 
-### Modpack Discords
+## Modpack Discords
 - **Epic Valheim Modpack (Captain Iceblock)**  
   - [Discord Link](https://discord.gg/3RSbM3Wweu)
 - **Jewelheim/Relicheim (Majestic & friends)**  
   - [Discord Link](https://discord.gg/kABuTw4fFc)
 
-### Mod Discords
+## Mod Discords
 - **Valheim Quality of Life (by Max on Nexus)**  
   - [Discord Link](https://discord.gg/c4eu6Jved7)
 - **Valharvest (Frenvius)**  
