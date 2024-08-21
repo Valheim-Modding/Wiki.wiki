@@ -15,13 +15,13 @@
   - [Discord Link](https://discord.gg/NCA9M8ZxhN)
 
 ## Author-Specific Discords
+- **Aedenthorn**  
+  - [Discord Link](https://discord.gg/bs6zHuj)  
+  - [Mods on NexusMods](https://www.nexusmods.com/valheim/articles/104)
 - **Azumatt**  
   - [Discord Link](https://discord.gg/pdHgy6Bsng) - Coding tutorials, Unity Ripping, Mod Creation, Twitch streams
   - [Mods on Thunderstore](https://thunderstore.io/c/valheim/p/Azumatt/)
   - Can be found in almost all modding discords for Valheim.
-- **Aedenthorn**  
-  - [Discord Link](https://discord.gg/bs6zHuj)  
-  - [Mods on NexusMods](https://www.nexusmods.com/valheim/articles/104)
 - **Cheb Gonaz**  
   - [Discord Link](https://discord.gg/hXZRJPwqJS)  
   - [Mods on Thunderstore](https://thunderstore.io/c/valheim/p/ChebGonaz/)
