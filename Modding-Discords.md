@@ -1,40 +1,84 @@
-# List of Valheim Modding Discords
-* [Valheim Modding](https://discord.gg/X3thsRXAJD) - Valheim Modding Community (run by akirafudo)
-* [Valheim Modding](https://discord.gg/R5STtpnJc6) - Valheim Modding Community (run by pfhoenix)
-* [OdinPlus](https://discord.com/invite/KKHujtRGvB) - Mod Authors & Tools
-* [Jötunn, the Valheim Library](https://discord.gg/DdUt6g7gyA) - Jötunn public modding API
-* [Valhalla Legends](https://discord.gg/9x4y8YMCen) - General Mod Authors Community
-* [Valheim Modding Game Jam](https://discord.gg/NCA9M8ZxhN) - Community for friendly mod competitions
+# Valheim Modding Discords
 
-# List of Author-Specific Discords
-* [Azumatt](https://discord.gg/pdHgy6Bsng)
-* [Aedenthorn](https://discord.gg/bs6zHuj)
-* [Cheb Gonaz](https://discord.gg/hXZRJPwqJS)
-* [Coemt](https://discord.gg/tGJ54cHhns)
-* [CookieMilk](https://discord.gg/7GwrfWuWFn) - Support server for [CookieMilk's Mods](https://thunderstore.io/c/valheim/p/CookieMilk/) - Unity Ripping - Unity - Mod Creation
-* [DefendYourBase/Hugo](https://discord.gg/zXTjV7fKuY)
-* [Horem](https://discord.gg/BYtsnyHNke)
-* [Icecub's mods](https://discord.gg/tfqrKBHKJa)
-* [Jere](https://discord.gg/VFRJcPwUdm)
-* [Krumpac](https://discord.gg/XMptZjm2V8)
-* [Lord_Hayze](https://discord.gg/PyWpfQUGXC)
-* [Marlthon](https://discord.gg/mZNHDwxTgp)
-* [OrianaVenture](https://discord.gg/76YAds97a9)
-* [RandyKnapp](https://discord.gg/ZNhYeavv3C)
-* [Therzie](https://discord.gg/TuXhMbu7tF)
-* [Vapok](https://discord.gg/zUa3efgPxm)
-* [Wackymole](https://discord.gg/yPj7xjs3Xf)
+### General Modding Communities
+- **Valheim Modding (akirafudo)**  
+  - [Discord Link](https://discord.gg/X3thsRXAJD)
+- **Valheim Modding (pfhoenix)**  
+  - [Discord Link](https://discord.gg/R5STtpnJc6)
+- **OdinPlus**  
+  - [Discord Link](https://discord.com/invite/KKHujtRGvB)
+- **Jötunn, the Valheim Library**  
+  - [Discord Link](https://discord.gg/DdUt6g7gyA)
+- **Valhalla Legends**  
+  - [Discord Link](https://discord.gg/9x4y8YMCen)
+- **Valheim Modding Game Jam**  
+  - [Discord Link](https://discord.gg/NCA9M8ZxhN)
 
+### Author-Specific Discords
+- **Azumatt**  
+  - [Discord Link](https://discord.gg/pdHgy6Bsng) - Coding tutorials, Unity Ripping, Mod Creation, Twitch streams
+  - [Mods on Thunderstore](https://thunderstore.io/c/valheim/p/Azumatt/)
+  - Can be found in almost all modding discords for Valheim.
+- **Aedenthorn**  
+  - [Discord Link](https://discord.gg/bs6zHuj)  
+  - [Mods on NexusMods](https://www.nexusmods.com/valheim/articles/104)
+- **Cheb Gonaz**  
+  - [Discord Link](https://discord.gg/hXZRJPwqJS)  
+  - [Mods on Thunderstore](https://thunderstore.io/c/valheim/p/ChebGonaz/)
+- **Coemt**  
+  - [Discord Link](https://discord.gg/tGJ54cHhns)  
+  - [Mods on Thunderstore](https://thunderstore.io/c/valheim/p/coemt/)
+- **CookieMilk**  
+  - [Discord Link](https://discord.gg/7GwrfWuWFn) - Unity Ripping and Mod Creation support
+  - [Mods on Thunderstore](https://thunderstore.io/c/valheim/p/CookieMilk/)
+- **DefendYourBase/Hugo**  
+  - [Discord Link](https://discord.gg/zXTjV7fKuY)
+- **Horem**  
+  - [Discord Link](https://discord.gg/BYtsnyHNke)  
+  - [Mods on Thunderstore](https://thunderstore.io/c/valheim/p/Horem/)
+- **Icecub's Mods**  
+  - [Discord Link](https://discord.gg/tfqrKBHKJa)
+- **Jere**  
+  - [Discord Link](https://discord.gg/VFRJcPwUdm)  
+  - [Mods on Thunderstore](https://thunderstore.io/c/valheim/p/JereKuusela/)
+- **Krumpac**  
+  - [Discord Link](https://discord.gg/XMptZjm2V8)  
+  - [Mods on Thunderstore](https://thunderstore.io/c/valheim/p/Krumpac/)
+- **Lord_Hayze (remade by Shundal)**  
+  - [Discord Link](https://discord.gg/PyWpfQUGXC)  
+  - [Mods on Thunderstore](https://thunderstore.io/c/valheim/p/shudnal/MoreGatesExtended/)
+- **Marlthon**  
+  - [Discord Link](https://discord.gg/mZNHDwxTgp)  
+  - [Mods on Thunderstore](https://thunderstore.io/c/valheim/p/Marlthon/)
+- **OrianaVenture**  
+  - [Discord Link](https://discord.gg/76YAds97a9)  
+  - [Mods on Thunderstore](https://thunderstore.io/c/valheim/p/VentureValheim/)
+- **RandyKnapp**  
+  - [Discord Link](https://discord.gg/ZNhYeavv3C)  
+  - [Mods on Thunderstore](https://thunderstore.io/c/valheim/p/RandyKnapp/)
+- **Therzie**  
+  - [Discord Link](https://discord.gg/TuXhMbu7tF)  
+  - [Mods on Thunderstore](https://thunderstore.io/c/valheim/p/Therzie/)
+- **Vapok**  
+  - [Discord Link](https://discord.gg/zUa3efgPxm)  
+  - [Mods on Thunderstore](https://thunderstore.io/c/valheim/p/Vapok/)
+- **Wackymole**  
+  - [Discord Link](https://discord.gg/yPj7xjs3Xf)  
+  - [Mods on Thunderstore](https://thunderstore.io/c/valheim/p/WackyMole/)
 
-# Modpack discords
-* Epic Valheim Modpack (Captain Iceblock): https://discord.gg/3RSbM3Wweu
-* Jewelheim/Relicheim (Majestic & friends): https://discord.gg/kABuTw4fFc
+### Modpack Discords
+- **Epic Valheim Modpack (Captain Iceblock)**  
+  - [Discord Link](https://discord.gg/3RSbM3Wweu)
+- **Jewelheim/Relicheim (Majestic & friends)**  
+  - [Discord Link](https://discord.gg/kABuTw4fFc)
 
-
-# Mod discord
-* Valheim Quality of Life (by Max on Nexus): https://discord.gg/c4eu6Jved7
-* Valharvest (Frenvius): https://discord.gg/grPQHNuzNY
-* Valheim Plus: (ORIGINAL DISCORD: https://discord.gg/J7DXWn5Xjn) (NEW DISCORD: https://discord.gg/vRNQs545GY)
-* Journey to Valhalla, WillyBach's HD Valheim, BetterUI Reforged & Panoc's HD Overhaul: https://discord.gg/2GrttdnVn8
-
-`Feel free to add your own if you are a mod author as well as a description`
+### Mod Discords
+- **Valheim Quality of Life (by Max on Nexus)**  
+  - [Discord Link](https://discord.gg/c4eu6Jved7)
+- **Valharvest (Frenvius)**  
+  - [Discord Link](https://discord.gg/grPQHNuzNY)
+- **Valheim Plus**  
+  - [Original Discord](https://discord.gg/J7DXWn5Xjn)  
+  - [New Discord](https://discord.gg/vRNQs545GY)
+- **Journey to Valhalla, WillyBach's HD Valheim, BetterUI Reforged & Panoc's HD Overhaul**  
+  - [Discord Link](https://discord.gg/2GrttdnVn8)
