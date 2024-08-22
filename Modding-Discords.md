@@ -29,7 +29,7 @@
   - [Discord Link](https://discord.gg/tGJ54cHhns)  
   - [Mods on Thunderstore](https://thunderstore.io/c/valheim/p/coemt/)
 - **CookieMilk**  
-  - [Discord Link](https://discord.gg/7GwrfWuWFn) - Unity Ripping and Mod Creation support
+  - [Discord Link](https://discord.gg/7GwrfWuWFn) - Support server for my mods, Unity Ripping, Unity, Mod Creation
   - [Mods on Thunderstore](https://thunderstore.io/c/valheim/p/CookieMilk/)
 - **DefendYourBase/Hugo**  
   - [Discord Link](https://discord.gg/zXTjV7fKuY)
