@@ -6,7 +6,7 @@ This page contains content and links to community made tools and guides that can
 
 ### BepInEx Configuration Files
 
-By default BepInEx configurations files are generated with the sections in alphabetical order. One way around this can be to number your sections such as "1 - General", "2 - Advanced", etc. ComfyMods has another solution outlined in this [example](https://github.com/redseiko/ComfyMods/blob/main/EulersRuler/Extensions/ConfigFileExtensions.cs).
+By default BepInEx configurations files are generated with the sections in alphabetical order. One way around this can be to number your sections such as "1 - General", "2 - Advanced", etc. ComfyMods has another solution outlined in this [example](https://github.com/redseiko/ComfyMods/blob/main/EulersRuler/ComfyLib/Extensions/ConfigFileExtensions.cs).
 
 ### FileSystemWatcher and Configuration Reloading
 
