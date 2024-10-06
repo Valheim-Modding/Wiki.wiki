@@ -9,12 +9,13 @@ To be able to debug Valheim, the first step is to turn it into a Development Bui
 * Follow the instructions required to apply [BepInEx to Valheim](https://valheim.thunderstore.io/package/denikson/BepInExPack_Valheim/).
 * Download [Unity 2022.3.17](https://unity.com/releases/editor/whats-new/2022.3.17) from the unity archive and install it.
 * Make a backup of your game. (or trust steam "Verify Integrity" option)
-* Navigate to `<unity-install-dir>\2022.3.17f1\Editor\Data\PlaybackEngines\windowsstandalonesupport\Variations\win64_player_development_mono\Data`
+* Navigate to `<unity-install-dir>\2022.3.17f1\Editor\Data\PlaybackEngines\windowsstandalonesupport\Variations\win64_player_development_mono`
   * Make ensure that your path contains the correct version number.
-* Copy both `Managed` and `Resources` directories, placing them into `<valheim-install-dir>\valheim_Data` and overwriting 32 files.
-* Copy `WindowsPlayer.exe` and paste it into `<valheim-install-dir>`, renaming it as `valheim.exe` and overwriting the original.
-* Copy `UnityPlayer.dll` and paste it into `<valheim-install-dir>`, overwriting the original.
-* Copy `WinPixEventRuntime.dll` and paste it into `<valheim-install-dir>`
+* Now copy the next resources:
+  * Copy both `Data\Managed` and `Data\Resources` directories, placing them into `<valheim-install-dir>\valheim_Data` and overwriting all files.
+  * Copy `WindowsPlayer.exe` and paste it into `<valheim-install-dir>`, renaming it as `valheim.exe` and overwriting the original.
+  * Copy `UnityPlayer.dll` and paste it into `<valheim-install-dir>`, overwriting the original.
+  * Copy `WinPixEventRuntime.dll` and paste it into `<valheim-install-dir>`
 * Open `<valheim-install-dir>\valheim_Data\boot.config` and append the line: `player-connection-debug=1` and save.
 * Launch the game
 
