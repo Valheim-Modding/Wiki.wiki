@@ -42,6 +42,7 @@ The second step is to compile Symbols for your plugins. This allows IDEs to reco
     </PostBuildEvent>
   </PropertyGroup>
 ```
+To make this script work, don't edit directly the .csproj files or the defined variables might be blank when the script is triggered (issue fix: https://github.com/dotnet/sdk/issues/1055)
 * Go to your project debug configuration (click advanced for VS users) and ensure that Debug symbols are enabled and set to produce `.pdb`.
 ![Image showing Rider Debug configuration has generation of debug symbols enabled and set to PDB only](https://github.com/Valheim-Modding/Wiki/blob/main/Debugging.Plugins/PDB.Only.png)
 * Build the project, and observe the `.mdb` file sitting alongside your plugin in the plugins directory.
