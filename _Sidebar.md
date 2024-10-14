@@ -29,7 +29,7 @@
 * [RPC Version Handshaking](https://github.com/Valheim-Modding/Wiki/wiki/Version-Handshaking-(without-messing-with-Game's-version))
 
 ### References
-* [Game Table Dumps (external)](https://valheim-modding.github.io/Jotunn/data/intro.html)
+* [Wiki Pages & Sites](https://github.com/Valheim-Modding/Wiki/wiki/Wiki-Pages-&-Sites)
 * [ZDO Hashes](https://github.com/Valheim-Modding/Wiki/wiki/ZDO-Hashes)
 * [RPC Method Registrations](https://github.com/Valheim-Modding/Wiki/wiki/RPC-Method-registrations)
 * [Layers](https://github.com/Valheim-Modding/Wiki/wiki/Layers)
