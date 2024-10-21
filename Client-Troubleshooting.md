@@ -6,7 +6,8 @@ This is a collection of common problems and solutions for not working modded gam
 
 1. If your game is crashing before you see the main menu you have the wrong version of BepInEx. ([Jump to this issue](#Crashing-On-Startup))
 2. Make sure BepInEx is installed and is loading. ([Jump to this issue](#Mods-Not-Loading))
-3. Check your log file for errors. If the error contains a mod name that mod is likely related to, or the cause of your issue. Contact the mod author for further help, or seek assistance in one of the modding discords.
+3. Get help if using Vortex from Nexus. ([Jump to this issue](#Using-Vortex))
+4. Check your log file for errors. If the error contains a mod name that mod is likely related to, or the cause of your issue. Contact the mod author for further help, or seek assistance in one of the modding discords.
 
 ## Mods Not Loading
 
@@ -55,6 +56,19 @@ Common character save issues can appear when using the [Server Characters mod](h
 ### Cloud Saves
 
 If you do not have a mod calling "UnpatchAll" another thing you can try to fix save issues is to disable Steam Cloud Saves. This is a toggle in your steam setting for Valheim under the General tab.
+
+## Using Vortex?
+
+Unfortunately, Vortex has for many years been broken for valheim. It installs a mod loader "SlimVML" that has not been widely used since early days of valheim modding. It also installs an outdated version of the bepinex pack - the current mod loader nearly all mods are using for valheim. You must install the correct version of the bepinex pack in order for mods to load properly.
+
+How to fix? Easiest way is to NOT use vortex for valheim. Every time you launch the game with it these broken files are copied to your game directory. So make sure you have it disabled for valheim before proceeding.
+
+1. Clean your game directory: In steam you can find the file directory from the gear menu -> properties, go to the "installed files" tab and hit the "browse" button. Delete all mod files or everything if you are not sure which are which.
+2. Verify game files: In that same steam setting menu click the "verify integrity of game files" button. This will reinstall the game if needed.
+
+You now should have a clean vanilla installation. To reinstall mods you can do so manually, or by using thunderstore and one of it's supporting [mod managers](https://thunderstore.io/c/valheim/p/ebkr/r2modman/). To install manually you will need the [Valheim community supported BepInEx pack](https://valheim.thunderstore.io/package/denikson/BepInExPack_Valheim/).
+
+So you really really want to use Vortex? It can be fixed be removing those broken packages and replacing the bepinex pack as mentioned above. But to help the community you can voice your concern to Nexus and urge them to fix it! Please Nexus, fix it.
 
 ## Troubleshooting Common Mod Issues
 
