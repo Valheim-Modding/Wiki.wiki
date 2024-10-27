@@ -16,6 +16,6 @@ There are a few quirks to building dungeon rooms in Valheim.
 
 1. Room sizes should be configured so as to not allow rooms to exceed the bounds of their starting zone. If a room exceeds the bounds of it's starting zone and therefore places a room connection outside the starting zone, that room connection will not receive another room. This can be circumvented by ensuring all rooms fit neatly into a 64x64 size zone or by creating endcaps with a room size of 0.
 
-2. Room connections transform values must follow a specific pattern. See attached image below. With the UnityEditor compass in the same orientation as shown. North facing room connections must use the transform values on the top of the black square. South facing room connections must use the transform values on the bottom of the black square. Etc...
+2. Room connections transform rotation values must follow a specific pattern. See attached image below. With the UnityEditor compass in the same orientation as shown. North facing room connections must use the transform values on the top of the black square. South facing room connections must use the transform values on the bottom of the black square. Etc...
  
 ![Valheim Dungeon Room Connection Transform Values](https://i.imgur.com/8VmmObh.png)
