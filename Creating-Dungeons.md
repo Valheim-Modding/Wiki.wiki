@@ -24,6 +24,8 @@ There are a few quirks to building dungeon rooms in Valheim.
  
 ![Valheim Dungeon Room Connection Transform Values](https://i.imgur.com/8VmmObh.png)
 
+3. Room connection prefab transform.position values should be integers. The room connection prefab should be placed at the edge of room. For example, if a room is 8x8x8 and has a transform.position of 0,0,0 then the local position of a room connection prefab should be 8,0,0.
+
 
 ## Debugging
 - Many issues arise from incorrect transform.rotation values.
