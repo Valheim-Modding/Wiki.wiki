@@ -23,3 +23,7 @@ There are a few quirks to building dungeon rooms in Valheim.
 2. The transform rotation values on room connections must follow a specific pattern. See attached image below. With the UnityEditor compass in the same orientation as shown. North facing room connections must use the rotation values on the top of the black square. South facing room connections must use the rotation values on the bottom of the black square. Etc...
  
 ![Valheim Dungeon Room Connection Transform Values](https://i.imgur.com/8VmmObh.png)
+
+
+## Debugging
+- Many issues arise from incorrect transform.rotation values.
