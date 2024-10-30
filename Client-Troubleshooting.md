@@ -94,6 +94,8 @@ Larger Mod Breaking updates:
 * 0.212.7 Mistlands: December 6th, 2022
 * 0.217.4 Hildir: August 22nd, 2023
 * 0.217.22 Hildir Patch: October 5th, 2023
+* 0.218.15 Ashlands Patch: May 14th, 2024
+* 0.219.13 Bog Witch Patch: October 29th, 2024
 
 ### Identifying Which Mod Throws an Error
 
