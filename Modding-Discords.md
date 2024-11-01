@@ -15,9 +15,6 @@
   - [Discord Link](https://discord.gg/NCA9M8ZxhN)
 
 ## Author-Specific Discords
-- **Aedenthorn**  
-  - [Discord Link](https://discord.gg/bs6zHuj)  
-  - [Mods on NexusMods](https://www.nexusmods.com/valheim/articles/104)
 - **Azumatt**  
   - [Discord Link](https://discord.gg/pdHgy6Bsng) - Coding tutorials, Unity Ripping, Mod Creation, Twitch streams
   - [Mods on Thunderstore](https://thunderstore.io/c/valheim/p/Azumatt/)
@@ -67,8 +64,6 @@
   - [Mods on Thunderstore](https://thunderstore.io/c/valheim/p/WackyMole/)
 
 ## Modpack Discords
-- **Epic Valheim Modpack (Captain Iceblock)**  
-  - [Discord Link](https://discord.gg/3RSbM3Wweu)
 - **Jewelheim/Relicheim (Majestic & friends)**  
   - [Discord Link](https://discord.gg/kABuTw4fFc)
 
