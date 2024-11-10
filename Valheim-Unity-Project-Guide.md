@@ -49,7 +49,7 @@ Download/install the following:
 
 7. Find the manifest.json in Packages located in the folder you exported to and add these values.
    ```
-   "com.unity.inputsystem": "1.7.0",
+   "com.unity.inputsystem": "1.10.0",
    "com.unity.textmeshpro": "3.2.0-pre.5"
    ```
 ![manifest.json](https://i.imgur.com/mDcaBDz.png)
