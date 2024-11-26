@@ -200,3 +200,7 @@ This specific MissingFieldException was commonly seen after the Hildir update, c
 #### MissingMethodException: Method not found: bool .SEMan.HaveStatusEffect(string)
 
 This method was removed with the Ashlands update version 0.218.15 on May 14th, 2024. This would be caused by a mod that has not been updated since that date. One known mod to cause this is ValheimLegends version 0.5.0.
+
+#### Raids Do Not Spawn Enemies
+
+This issue is usually not accompanied by any errors or warnings in the log. Mods that expand the range of the workbench (or other spawn blocking pieces) can expand the range far enough to cover the entire raid area, thus no enemies spawn. Historically this has been commonly caused by "build camera" mods. To fix this issue you usually need to decrease the range of the effect in the mod's configuration file.
