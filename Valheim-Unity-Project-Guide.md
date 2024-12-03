@@ -36,6 +36,8 @@ Download/install the following:
 3. Go to *File* ⟶ *Open Folder*. Find your Valheim directory and select the top level "Valheim" folder. (You can also drag the folder into AssetRipper). 
 
 ![Settings](https://i.imgur.com/ks17LmE.png)
+* If this error shows up you can ignore it.
+![Ignore](https://i.imgur.com/0dU48R4.png)
 
 4. Once loaded, go to *Export* ⟶ *Export all Files* and select a new empty directory (*i.e. `ValheimRIP`*).
 
