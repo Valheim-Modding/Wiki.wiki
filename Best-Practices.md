@@ -220,8 +220,13 @@ namespace MyBepInExPlugin
         {
             Main.logger.LogInfo("Thank you for using my mod!");
 
+            Config.SaveOnConfigSet = false;   // Disable saving when binding each following config
+
             // Binds the configuration, the passed variable will always reflect the current value set
             ConfigurationExample = Config.Bind("General", "ExampleConfig", true, "This is my boolean config!");
+
+            Config.Save();   // Save only once
+            Config.SaveOnConfigSet = true;   // Re-enable saving on config changes
 
             SetupWatcher();
         }
