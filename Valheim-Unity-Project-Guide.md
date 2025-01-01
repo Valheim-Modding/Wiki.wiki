@@ -15,8 +15,8 @@ Download/install the following:
 1. [Git](https://github.com/git-guides/install-git)
     - Choose the version for your machine. Here is a quick-link to the windows download [Install Git on Windows](https://gitforwindows.org)
     - Once Git is installed, reboot your machine and continue through this guide! Rebooting might not be needed in some cases, but it's advised to do so.
-2. [AssetRipper](https://github.com/AssetRipper/AssetRipper/releases/tag/1.0.12)
-    - Extract it somewhere for later. Downloading a version above 1.0.12 seems to corrupt meshes but need more investigation.
+2. [AssetRipper](https://github.com/AssetRipper/AssetRipper/releases/)
+    - Extract it somewhere for later.
 4. [Unity Hub](https://unity3d.com/get-unity/download)
     - Click on **Download Unity Hub** and install it.
 5. [Unity 2022.3.50f1](https://unity.com/releases/editor/whats-new/2022.3.50)
@@ -31,7 +31,7 @@ Download/install the following:
 
 2. Use these settings.
 
-![Settings](https://i.imgur.com/R9qoZ6B.png)
+![Settings](https://i.imgur.com/rpSA1BT.png)
 
 3. Go to *File* ⟶ *Open Folder*. Find your Valheim directory and select the top level "Valheim" folder. (You can also drag the folder into AssetRipper). 
 
@@ -41,11 +41,11 @@ Download/install the following:
 
 4. Once loaded, go to *Export* ⟶ *Export all Files* and select a new empty directory (*i.e. `ValheimRIP`*).
 
-![Settings](https://i.imgur.com/fNfu6s7.png)
+![Settings](https://i.imgur.com/rqxJrlJ.png)
 
-5. Once loaded click *Select Folder* and then *Export* and let it complete.
+5. Once loaded click *Select Folder* and then *Export Unity Project* and let it complete.
 
-![Settings](https://i.imgur.com/5ab4ufU.png)
+![Settings](https://i.imgur.com/XkwtNBk.png)
 
 6. You will now have two folders inside your exported folder called AuxiliaryFiles and ExportedProject. Delete AuxileryFiles and rename ExportedProject to something like `ValheimRIP` and move it to it's permanent location.
 
