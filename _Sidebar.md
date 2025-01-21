@@ -8,6 +8,7 @@
 * [Unity Project Guide](https://github.com/Valheim-Modding/Wiki/wiki/Valheim-Unity-Project-Guide)
 * [Best Practices](https://github.com/Valheim-Modding/Wiki/wiki/Best-Practices)
 * [Debugging Setup](https://github.com/Valheim-Modding/Wiki/wiki/Debugging-Plugins-via-IDE)
+* [How to profile performance](https://github.com/Valheim-Modding/Wiki/wiki/How-to-profile-performance)
 
 ### Intermediate/Advanced Tutorials
 * [Advanced Practices & Tools](https://github.com/Valheim-Modding/Wiki/wiki/Advanced-Practices-and-Tools)
