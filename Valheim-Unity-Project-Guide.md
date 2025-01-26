@@ -50,7 +50,7 @@ Download/install the following:
 6. You will now have two folders inside your exported folder called AuxiliaryFiles and ExportedProject. Delete AuxileryFiles and rename ExportedProject to something like `ValheimRIP` and move it to it's permanent location.
 
 7. Find the manifest.json in Packages located in the folder you exported to and add these values.
-   In case your manifest.json got corrupted you can copy-paste it from [HERE](https://pastebin.com/raw/Aa2fRYa3)
+   In case your manifest.json got corrupted you can copy-paste it from [HERE](https://pastebin.com/raw/XkdqfxiW)
    ```
    "com.unity.inputsystem": "1.10.0",
    "com.unity.textmeshpro": "3.2.0-pre.5"
