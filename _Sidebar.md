@@ -5,6 +5,7 @@
 * [Xbox Compatible Mods](https://github.com/Valheim-Modding/Wiki/wiki/Xbox-Compatible-Mods)
 
 ### Getting Started Creating Mods
+* [Creating Your First Mod](https://github.com/Valheim-Modding/Wiki/wiki/Creating-Your-First-Mod)
 * [Unity Project Guide](https://github.com/Valheim-Modding/Wiki/wiki/Valheim-Unity-Project-Guide)
 * [Best Practices](https://github.com/Valheim-Modding/Wiki/wiki/Best-Practices)
 * [Debugging Setup](https://github.com/Valheim-Modding/Wiki/wiki/Debugging-Plugins-via-IDE)
