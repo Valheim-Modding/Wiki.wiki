@@ -8,15 +8,15 @@
 * [Creating Your First Mod](https://github.com/Valheim-Modding/Wiki/wiki/Creating-Your-First-Mod)
 * [Unity Project Guide](https://github.com/Valheim-Modding/Wiki/wiki/Valheim-Unity-Project-Guide)
 * [Best Practices](https://github.com/Valheim-Modding/Wiki/wiki/Best-Practices)
-* [Debugging Setup](https://github.com/Valheim-Modding/Wiki/wiki/Debugging-Plugins-via-IDE)
-* [How to profile performance](https://github.com/Valheim-Modding/Wiki/wiki/How-to-profile-performance)
 
 ### Intermediate/Advanced Tutorials
 * [Advanced Practices & Tools](https://github.com/Valheim-Modding/Wiki/wiki/Advanced-Practices-and-Tools)
 * [Attaching Weapons & Armor](https://github.com/Valheim-Modding/Wiki/wiki/Attaching-Weapons-&-Armor)
-* [Custom Sounds](https://github.com/Valheim-Modding/Wiki/wiki/Custom-Sounds)
-* [Replacing Valheim Animations](https://github.com/Valheim-Modding/Wiki/wiki/Replacing-Valheim-Animations)
 * [Creating Dungeons](https://github.com/Valheim-Modding/Wiki/wiki/Creating-Dungeons)
+* [Custom Sounds](https://github.com/Valheim-Modding/Wiki/wiki/Custom-Sounds)
+* [Debugging Setup](https://github.com/Valheim-Modding/Wiki/wiki/Debugging-Plugins-via-IDE)
+* [Replacing Valheim Animations](https://github.com/Valheim-Modding/Wiki/wiki/Replacing-Valheim-Animations)
+* [Profiling Performance](https://github.com/Valheim-Modding/Wiki/wiki/How-to-profile-performance)
 
 ### Game Code
 * [Event System](https://github.com/Valheim-Modding/Wiki/wiki/Valheim-Event-System)
