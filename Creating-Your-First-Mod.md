@@ -14,9 +14,11 @@ The author of this article uses Visual Studio, and will explain some steps from 
 
 1. Create a new C# ``Class Library (.NET Framework)`` project targeting ``.NET Framework 4.8``.
 2. Find the folder created and add the unzipped .dll files from the BepInEx pack to a new folder in the solution (name it "Source", "src" or whatever you want).
-3. In the Solution Explorer right-click on the "References" to add new with "browse.."
-    * Add all the .dll files from the bepinex pack from step 2.
-    * Find your game installation folder **Valheim\valheim_Data\Managed** and add: assembly_valheim.dll, UnityEngine.dll, UnityEngine.CoreModule.dll
+3. In the Solution Explorer
+    * Right-click References
+    * Select browse...
+    * First: Add all the .dll files from the bepinex pack from step 2.
+    * Second: Find your game installation folder **Valheim\valheim_Data\Managed** and add assembly_valheim.dll, UnityEngine.dll, and UnityEngine.CoreModule.dll
 4. Open your auto-generated Class1.cs file and replace the contents with the below
 
 ```csharp
@@ -81,24 +83,31 @@ Make sure to **Save** the file!
 
 Fix it by...
 
-1. going back to you "Solution Explorer" References
-2. right-click browse...
-3. and uncheck the box for ``0Harmony20`` to remove it.
+1. Going back to you "Solution Explorer"
+2. Right-click References
+3. Select browse...
+4. Uncheck the box for ``0Harmony20`` to remove it.
 
 Easy fix. You will experience many such issues while modding, remember not to panic!
 
 ## Step 3: Test It
 
-You can now build your project and test it in game. Find the Build tab and select ``Build Solution``. Depending on if your project is set up for Debug or Release mode you will get your output in different folders. By default the editor should be in "Debug" mode so your final .dll file will be under the "bin\Debug" folder. My project was named "ClassLibrary1" by default, so the file will be "ClassLibrary1.dll". Copy this file to the "BepInEx\Plugins" folder where you typically place your mods (your game folder or a mod manager folder).
+You can now build your project and test it in game.
 
-Time to launch the game! You will see the console window pop up and it should list a log line saying your plugin was loaded, and you should see that example info log print right after it.
+1. Find the Build tab and select ``Build Solution``.
+    * Depending on if your project is set up for Debug or Release mode you will get your output in different folders.
+    * By default the editor should be in "Debug" mode so your final .dll file will be under the "bin\Debug" folder. 
+    * My project was named "ClassLibrary1" by default, so the file will be "ClassLibrary1.dll".
+2. Copy this file (ex: ClassLibrary1.dll) to the "BepInEx\Plugins" folder where you typically place your mods (your game folder or a mod manager folder).
+3. Time to launch the game! 
+    * You will see the console window pop up and it should list a log line saying your plugin was loaded, and the example info log right after it.
 
 ```log
 [Info   :   BepInEx] Loading [MyPlugin 1.0.0]
 [Info   :  MyPlugin] Thank you for using my mod!
 ```
 
-Now you can load a test character and world and RUN FOR MILES AND MILES AROUND!
+4. Now you can load a test character and world and RUN FOR MILES AND MILES AROUND!
 
 ## Step 4: Revel In Your New Addiction
 
