@@ -72,7 +72,20 @@ So what does this actually do? This is a special prefix harmony patch that tells
 
 Make sure to **Save** the file!
 
-Do you see a red squiggly line under ``HarmonyPatch``? This is because we added references to both ``0Harmony``, and ``0Harmony20``. If you hover over this red line it will tell you this. Fix it by going back to you "Solution Explorer" References, right-click browse.. and uncheck the box for ``0Harmony20`` to remove it. Easy fix. You will experience many such issues while modding, remember not to panic!
+> [!CAUTION]
+> Do you see a red squiggly line under ``HarmonyPatch``?<br />
+> This is because we added references to both ``0Harmony``, and ``0Harmony20``.
+
+> [!TIP]
+> If you hover over this red line it will tell you this.
+
+Fix it by...
+
+1. going back to you "Solution Explorer" References
+2. right-click browse...
+3. and uncheck the box for ``0Harmony20`` to remove it.
+
+Easy fix. You will experience many such issues while modding, remember not to panic!
 
 ## Step 3: Test It
 
