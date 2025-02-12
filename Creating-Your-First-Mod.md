@@ -13,7 +13,7 @@ You will need a C# code editor such as Rider or Visual Studio and the BepInEx Pa
 The author of this article uses Visual Studio, and will explain some steps from that context going forward.
 
 1. Create a new C# ``Class Library (.NET Framework)`` project targeting ``.NET Framework 4.8``.
-2. Find the folder created and add the unzipped .dll files from the BepInEx pack to a new folder in the solution (name it "Source", "src" or whatever you want).
+2. Find the folder created and add the unzipped .dll files from the BepInEx pack to a new folder in the solution (name it "Libraries", "libs" or whatever you want).
 3. In the Solution Explorer
     * Right-click References
     * Select browse...
