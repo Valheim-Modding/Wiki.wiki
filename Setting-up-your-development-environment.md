@@ -1,7 +1,7 @@
 Before you can start developing mods you must set up a development environment. This is common practice for all types of development.
 
 ## Development Environment Checklist
-- Create a rip of the Valheim unity project. [[Follow this guide](https://github.com/Valheim-Modding/Wiki/wiki/Valheim-Unity-Project-Guide)](https://github.com/Valheim-Modding/Wiki/wiki/Valheim-Unity-Project-Guide).
+- Create a rip of the Valheim unity project. [Follow this guide](https://github.com/Valheim-Modding/Wiki/wiki/Valheim-Unity-Project-Guide).
 - Publicize your Valheim assemblies. [[Follow this guide](https://www.youtube.com/watch?v=Qvgjok4cJOc)](https://www.youtube.com/watch?v=Qvgjok4cJOc). This video is slightly outdated. You must also publicize SoftReferences.dll
 - Choose an IDE. Visual Studio or Rider.
 - Choose a Valheim modding template. [[JotunnModStub](https://github.com/Valheim-Modding/JotunnModStub)](https://github.com/Valheim-Modding/JotunnModStub) or [[AllManagersTemplate](https://github.com/AzumattDev/AllManagersModTemplate)](https://github.com/AzumattDev/AllManagersModTemplate). Set up your template as a template project in your IDE.
