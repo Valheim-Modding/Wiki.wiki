@@ -6,6 +6,9 @@ Before you can start developing mods you must set up a development environment. 
 - [ ] Publicize your Valheim assemblies.
   - [Follow this guide](https://www.youtube.com/watch?v=Qvgjok4cJOc). This video is slightly outdated.
   - You must also publicize `SoftReferences.dll`.
+- [ ] Install BepinEx in Valheim steam folder.
+  - Also shown in Youtube guide for Valheim assemblies. 
+  - [BepinEx Valheim pack](https://thunderstore.io/c/valheim/p/denikson/BepInExPack_Valheim/)
 - [ ] Choose an IDE.
   - Visual Studio
   - Rider
