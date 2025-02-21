@@ -9,7 +9,6 @@
 * [Best Practices](https://github.com/Valheim-Modding/Wiki/wiki/Best-Practices)
 * [Creating Your First Mod](https://github.com/Valheim-Modding/Wiki/wiki/Creating-Your-First-Mod)
 * [Unity Project Guide](https://github.com/Valheim-Modding/Wiki/wiki/Valheim-Unity-Project-Guide)
-* [Additional Documentation](https://github.com/Valheim-Modding/Wiki/wiki/Sources-of-Documentation)
 
 ### Intermediate/Advanced Tutorials
 * [Advanced Practices & Tools](https://github.com/Valheim-Modding/Wiki/wiki/Advanced-Practices-and-Tools)
