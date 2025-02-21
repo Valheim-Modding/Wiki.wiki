@@ -19,7 +19,7 @@ BepInEx is the mod loader we use for making valheim mods. Other solutions exist,
 
 ## Introduction to Harmony
 
-Valheim utilizes HarmonyX for our patching solution. There are minor differences when using HarmonyX over Harmony 2. The main documentation can be found on this [website](https://harmony.pardeike.net/) and supplemental HarmonyX documentation is [here](https://github.com/BepInEx/HarmonyX/wiki). When designing your mods it is best to understand the differences so you can be sure your patches are working as intended. The documentation on the main site may be slightly inaccurate due to the changes in HarmonyX.
+Valheim utilizes HarmonyX for our patching solution. There are minor differences when using HarmonyX over Harmony 2. The main documentation can be found on this [website](https://harmony.pardeike.net/index.html) and supplemental HarmonyX documentation is [here](https://github.com/BepInEx/HarmonyX/wiki). When designing your mods it is best to understand the differences so you can be sure your patches are working as intended. The documentation on the main site may be slightly inaccurate due to the changes in HarmonyX.
 
 ## Referencing Assemblies
 
