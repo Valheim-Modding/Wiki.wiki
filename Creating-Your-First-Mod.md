@@ -112,3 +112,5 @@ You can now build your project and test it in game.
 ## Step 4: Revel In Your New Addiction
 
 Check out more guides and information in the wiki, this is a good second page to read when you are ready [Best Practices](https://github.com/Valheim-Modding/Wiki/wiki/Best-Practices). If you are going to be editing or adding assets to the game (Items, Creatures, etc) you will need to make a game rip to see how the vanilla objects are set up: [Unity Project Guide](https://github.com/Valheim-Modding/Wiki/wiki/Valheim-Unity-Project-Guide).
+
+More helpful external resources can be found on this page: [Wiki Pages & Sites](https://github.com/Valheim-Modding/Wiki/wiki/Wiki-Pages-&-Sites)
