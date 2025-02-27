@@ -62,6 +62,9 @@
 - **Wackymole**  
   - [Discord Link](https://discord.gg/yPj7xjs3Xf)  
   - [Mods on Thunderstore](https://thunderstore.io/c/valheim/p/WackyMole/)
+- **ZenDragon**
+  - [Discord Link](https://discord.gg/9n5QDTpDsk)
+  - [Mods on Thunderstore](https://thunderstore.io/c/valheim/p/ZenDragon/)
 
 ## Modpack Discords
 - **Jewelheim/Relicheim (Majestic & friends)**  
