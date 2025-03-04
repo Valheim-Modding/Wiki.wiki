@@ -174,13 +174,27 @@ Example:
 
 This is caused by a mod that has not been updated since the 0.216.9 game patch on June 12th, 2023.
 
-#### Terminal Errors
+#### MissingFieldException: Field Terminal.m_input
 
 ```log
 [Error  : Unity Log] MissingFieldException: Field 'Terminal.m_input' not found.
 ```
 
 This specific MissingFieldException was commonly seen after the Hildir update 0.217.14 on August 22nd, 2023. All mods using console commands needed an update in order to work again.
+
+There is a mod called [TerminalChecker](https://valheim.thunderstore.io/package/Azumatt/TerminalChecker/) that can detect which mods patch the terminal. Install this and launch the game, the mod will print debugging lines to the log file for every mod that could potentially be the problem (you can search the file for TerminalChecker). It will print broken mods and working ones alike, not all mods printed will be broken. It is just a detector mod, and it is not 100% accurate, it will help guide you in fixing the issue a bit faster than without aid.
+
+#### MissingFieldException: Field 'FejdStartup.m_connectionFailedError' not found.
+
+This specific MissingFieldException was commonly seen after the Hildir update, caused by mods using a common modding package called ServerSync. Any mods using ServerSync needed to be updated after this game patch to work again. This [Server Sync Fix](https://valheim.thunderstore.io/package/JereKuusela/Server_Sync_Fix/) mod can attempt to fix the issue, or at least identify which mods may have an outdated version of this package in the log file. This mod is not 100% accurate, it can still mis-identify mods that have a custom version of the ServerSync package. Check the last mod update date if unsure.
+
+#### MissingMethodException: bool .SEMan.HaveStatusEffect(string)
+
+This method was removed with the Ashlands update version 0.218.15 on May 14th, 2024. This would be caused by a mod that has not been updated since that date. One known mod to cause this is ValheimLegends version 0.5.0.
+
+### TypeLoad Exception
+
+#### TypeLoadException: Terminal.SendInput
 
 ```log
 [Error  : Unity Log] TypeLoadException: Failure has occurred while loading a type.
@@ -189,17 +203,18 @@ Stack trace:
 Terminal.SendInput () (at <078f0bc822994e19924df877ab09132f>:0)
 ```
 
-The above is very commonly caused by Aedenthorn mods and reuploads on Thunderstore after the 0.217.46 game patch. Use caution with these mods as they are not well maintained (Example: CraftFromContainers, Clock, Compass, etc).
+The above is very commonly caused by Aedenthorn mods and reuploads on Thunderstore after the 0.217.46 game patch on April 10, 2024. Use caution with these mods as they are not well maintained (Example: CraftFromContainers, Clock, Compass, etc).
 
-There is a mod called [TerminalChecker](https://valheim.thunderstore.io/package/Azumatt/TerminalChecker/) that can detect which mods patch the terminal. Install this and launch the game, the mod will print debugging lines to the log file for every mod that could potentially be the problem (you can search the file for TerminalChecker). It will print broken mods and working ones alike, not all mods printed will be broken. It is just a detector mod, and it is not 100% accurate, it will help guide you in fixing the issue a bit faster than without aid.
+#### TypeLoadException: BepInEx.ThreadingHelper
 
-#### MissingFieldException: Field 'FejdStartup.m_connectionFailedError' not found.
+```log
+[Error  :   BepInEx] System.TypeLoadException: Failure has occurred while loading a type.
+  at BepInEx.ThreadingHelper.Update ()
+```
 
-This specific MissingFieldException was commonly seen after the Hildir update, caused by mods using a common modding package called ServerSync. Any mods using ServerSync needed to be updated after this game patch to work again. This [Server Sync Fix](https://valheim.thunderstore.io/package/JereKuusela/Server_Sync_Fix/) mod can attempt to fix the issue, or at least identify which mods may have an outdated version of this package in the log file. This mod is not 100% accurate, it can still mis-identify mods that have a custom version of the ServerSync package. Check the last mod update date if unsure.
+This is an issue seen after the 0.220.3 update on March 3, 2025 for mods using KeyManager to manager user access permissions. If you use a pay-to-play mod it is likely using KeyManager.
 
-#### MissingMethodException: Method not found: bool .SEMan.HaveStatusEffect(string)
-
-This method was removed with the Ashlands update version 0.218.15 on May 14th, 2024. This would be caused by a mod that has not been updated since that date. One known mod to cause this is ValheimLegends version 0.5.0.
+### Other Known Issues
 
 #### Raids Do Not Spawn Enemies
 
