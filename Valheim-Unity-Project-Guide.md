@@ -64,7 +64,6 @@ Download/install the following:
    Unity.InputSystem.dll, 
    Unity.InputSystem.ForUI.dll
    Unity.TextMeshPro.dll
-   UnityEngine.UI.dll
    ```
 
 9. Restoring shaders. 
