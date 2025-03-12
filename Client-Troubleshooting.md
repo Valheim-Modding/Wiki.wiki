@@ -96,6 +96,7 @@ Larger Mod Breaking updates:
 * 0.217.22 Hildir Patch: October 5th, 2023
 * 0.218.15 Ashlands Patch: May 14th, 2024
 * 0.219.13 Bog Witch Patch: October 29th, 2024
+* 0.220.3 Quality of Life Patch: March 4th, 2025
 
 ### Identifying Which Mod Throws an Error
 
