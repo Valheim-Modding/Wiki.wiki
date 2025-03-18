@@ -5,6 +5,7 @@ Want to discover more about the vanilla game?
 * [Community Fandom Wiki](https://valheim.fandom.com/wiki/Valheim_Wiki)
 * [Valheim Data Table Dumps](https://valheim-modding.github.io/Jotunn/data/intro.html)
 * [Interactive Item, Piece, and Recipe Lookup Site](https://probablykory.github.io/vdb/)
+* [Soft Referenceable Asset FAQ](https://www.valheimgame.com/support/modding-faq-for-the-asset-bundle-update-0-217-40/)
 
 ## Jotunn Library Links
 
