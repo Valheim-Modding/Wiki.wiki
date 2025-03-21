@@ -8,7 +8,7 @@ A valheim Dungeon consists of two main parts:
 ## Dungeon Exterior
 The dungeon exterior is similar to all other locations. It is placed during world generation and will follow location placement rules. However, it should have an attached DungeonGenerator to generate the dungeon rooms as well as a teleport to transfer the player from exterior to interior.
 
-- It's a good idea to set the exterior BiomeArea to Median. This ensures the resulting DG transform will be likely be placed inside the zone.
+- It's a good idea to set the exterior BiomeArea to Median. This ensures the resulting DG transform will likely be placed inside the zone.
 
 ## Dungeon Interior
 A dungeon interior is a collection of procedurally placed rooms. A DungeonGenerator holds a Theme field and will attempt to place rooms with the same Theme. Each room has one to many connections. For each connection, the DungeonGenerator will attempt to place another room given a set of room connection parameters. Dungeon generation will stop when the max rooms is met or when a room exceeds the bounds of it's starting zone.
