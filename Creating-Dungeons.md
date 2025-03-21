@@ -11,7 +11,7 @@ The dungeon exterior is similar to all other locations. It is placed during worl
 - It's a good idea to set the exterior BiomeArea to Median. This ensures the resulting DG transform will likely be placed inside the zone.
 
 ## Dungeon Interior
-A dungeon interior is a collection of procedurally placed rooms. A DungeonGenerator holds a Theme field and will attempt to place rooms with the same Theme. Each room has one to many connections. For each connection, the DungeonGenerator will attempt to place another room given a set of room connection parameters. Dungeon generation will stop when the max rooms is met or when a room exceeds the bounds of it's starting zone.
+A dungeon interior is a collection of procedurally placed rooms. A DungeonGenerator holds a Theme field and will attempt to place rooms with the same Theme. Each room has one, or many, connections. For each connection, the DungeonGenerator will attempt to place another room given a set of room connection parameters. Dungeon generation will stop when the max rooms is met or when a room exceeds the bounds of it's starting zone.
 
 - If using m_useCustomInteriorTransform, then also set the transform.position.z value of DungeonGenerator prefab to -30.
 - Endcaps should have at least one Room.Size value equal to 0.
