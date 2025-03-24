@@ -11,7 +11,7 @@ Carefully read the guide and follow every step in the same order as written in t
 3. To export assets to a new project in order to create a mod.
 
 If it's 1 and 2 you can skip step 7 and 8 and just open the project straight as it is.<br>
-If it's 3 you still want to follow step 7 and 8
+If it's 3 you still want to follow step 7 and 8.
 
 Step 9 depends on if you pick Yaml or Dummy.<br>
 Follow it if you pick Yaml and skip it if you pick Dummy.
