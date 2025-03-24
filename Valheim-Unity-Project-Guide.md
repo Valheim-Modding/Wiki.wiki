@@ -6,9 +6,9 @@
 Carefully read the guide and follow every step in the same order as written in this guide.
 
 ## Before you start, what is your goal with the RIP?
-1. To browse asset and export textures, materials, meshes.
+1. To browse assets and export textures, materials, meshes.
 2. To browse assets, view monobehaviors, components but not export anything.
-3. To export assets to a new project in order to create a mod.
+3. To export assets to a new project in order to create mod(s).
 
 If it's 1 and 2 you can skip step 7 and 8 and just open the project straight as it is.<br>
 If it's 3 you still want to follow step 7 and 8.
