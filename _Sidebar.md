@@ -14,6 +14,7 @@
 * [Advanced Practices & Tools](https://github.com/Valheim-Modding/Wiki/wiki/Advanced-Practices-and-Tools)
 * [Attaching Weapons & Armor](https://github.com/Valheim-Modding/Wiki/wiki/Attaching-Weapons-&-Armor)
 * [Creating Dungeons](https://github.com/Valheim-Modding/Wiki/wiki/Creating-Dungeons)
+* [Creating Locations](https://github.com/Valheim-Modding/Wiki/wiki/Creating-Locations)
 * [Custom Sounds](https://github.com/Valheim-Modding/Wiki/wiki/Custom-Sounds)
 * [Debugging Setup](https://github.com/Valheim-Modding/Wiki/wiki/Debugging-Plugins-via-IDE)
 * [Replacing Valheim Animations](https://github.com/Valheim-Modding/Wiki/wiki/Replacing-Valheim-Animations)
