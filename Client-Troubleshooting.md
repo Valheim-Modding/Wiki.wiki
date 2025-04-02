@@ -215,6 +215,25 @@ The above is very commonly caused by Aedenthorn mods and reuploads on Thundersto
 
 This is an issue seen after the 0.220.3 update on March 3, 2025 for mods using KeyManager to manager user access permissions. If you use a pay-to-play mod it is likely using KeyManager.
 
+### NullReferenceException - Localization
+
+This issue was seen commonly after the 0.220.X patches. Resetting your language in game may fix it:
+
+1. Launch the game and change the language in vanilla settings to something else.
+2. Save and shut down the game.
+3. Restart the game, then switch back to your desired language.
+
+```log
+[Error  : Unity Log] NullReferenceException: Object reference not set to an instance of an object
+Stack trace:
+Localization.SetLanguageFromLocale ()
+Localization.SetStartupLanguage () 
+Localization..ctor () 
+Localization.Initialize () 
+Localization.get_instance ()
+...
+```
+
 ### Other Known Issues
 
 #### Raids Do Not Spawn Enemies
