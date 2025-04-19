@@ -53,6 +53,9 @@
 - **RandyKnapp**  
   - [Discord Link](https://discord.gg/ZNhYeavv3C)  
   - [Mods on Thunderstore](https://thunderstore.io/c/valheim/p/RandyKnapp/)
+- **Soloredis**  
+  - [Discord Link](https://discord.gg/rCH7W2Nhts)  
+  - [Mods on Thunderstore](https://thunderstore.io/c/valheim/p/Soloredis/)
 - **Therzie**  
   - [Discord Link](https://discord.gg/TuXhMbu7tF)  
   - [Mods on Thunderstore](https://thunderstore.io/c/valheim/p/Therzie/)
