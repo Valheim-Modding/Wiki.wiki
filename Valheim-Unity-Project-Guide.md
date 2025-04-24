@@ -103,8 +103,8 @@ Download/install the following:
    <img width="291" alt="2022-08-04 02_09_59-API Update Required" src="https://i.imgur.com/6qKXH5J.png">
 
 6. Wait for the project to fully load (this can take up to 30 mins).
-   1. Go to Edit -> Project Settings -> Graphics and change *Custom Shaders* to *Built-in Shader*.
-   2. Open wood_portal to confirm that effects/particles looks good by playing them.
+   1. Go to Edit -> Project Settings -> Graphics -> Built-in Shader Settings -> Deferred and change Custom Shaders to Built-in Shader.
+   2. Search for portal_wood, open the prefab, click on Particle System in the Hierarchy to the left and check if the particles/effects looks good.
 
 7. Perform a script recovery if needed (This shouldn't happen if you did step 8 in previous section).
     1.  Install NG Script Recovery via Package Manager from the [Unity Asset Store](https://assetstore.unity.com/packages/tools/utilities/ng-missing-script-recovery-102272)
