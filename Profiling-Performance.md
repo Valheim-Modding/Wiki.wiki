@@ -1,3 +1,5 @@
+# How to profile performance
+
 There are a few .NET profilers you can use. This guide will focus on using [dotTrace](https://www.jetbrains.com/profiler/) by JetBrains.
 
 1. First follow this guide on [setting up a debug version](https://github.com/Valheim-Modding/Wiki/wiki/Debugging-Plugins-via-IDE) of valheim: https://github.com/Valheim-Modding/Wiki/wiki/Debugging-Plugins-via-IDE
