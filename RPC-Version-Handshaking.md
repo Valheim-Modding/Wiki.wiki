@@ -1,3 +1,5 @@
+Version Handshaking (without messing with Game's version)
+
 This will be primarily for those that have server side mod implementation. The code below will preform a version handshake between your mod and the client's installed mods. This will prevent people from joining a server for which your mod lives server side. 
 The client will be disconnected when they have not sent the correct RPC call for your mod, join with a different version than what's installed on the server, or have some sort of error in connection.
 
