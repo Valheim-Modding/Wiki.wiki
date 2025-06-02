@@ -30,7 +30,7 @@
 ### RPC
 * [RPC Introduction and Example](https://github.com/Valheim-Modding/Wiki/wiki/RPC-Introduction-and-Example)
 * [RPC System Reference Sheet](https://github.com/Valheim-Modding/Wiki/wiki/RPC-System-Reference-Sheet)
-* [RPC Version Handshaking](https://github.com/Valheim-Modding/Wiki/wiki/Version-Handshaking-(without-messing-with-Game's-version))
+* [RPC Version Handshaking](https://github.com/Valheim-Modding/Wiki/wiki/wiki.php?debug_fetch=RPC-Introduction-and-Example)
 
 ### References
 
