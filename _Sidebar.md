@@ -28,7 +28,7 @@
 * [Snappoints](https://github.com/Valheim-Modding/Wiki/wiki/Snappoints)
 
 ### RPC
-* [RPC Introduction and Example](https://github.com/Valheim-Modding/Wiki/wiki/Server-Validated-RPC-System)
+* [RPC Introduction and Example](https://github.com/Valheim-Modding/Wiki/wiki/RPC-Introduction-and-Example)
 * [RPC System Reference Sheet](https://github.com/Valheim-Modding/Wiki/wiki/RPC-System-Reference-Sheet)
 * [RPC Version Handshaking](https://github.com/Valheim-Modding/Wiki/wiki/Version-Handshaking-(without-messing-with-Game's-version))
 
