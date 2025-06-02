@@ -23,7 +23,7 @@ This guide was written with the idea that you are hosting a **dedicated** server
 
 <p align="center">
   <a><img width="450" height="700" src="https://mbcdn.sfo2.digitaloceanspaces.com/RPCDiagram.png"/></a>
-<p>
+</p>
   
 1. The client makes a request to the server with the information necessary for the request.
 2. The server reads the ZPackage sent by the client. It reads the ZPackage and validates the request.
