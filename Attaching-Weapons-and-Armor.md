@@ -1,4 +1,4 @@
-# Attaching Weapons & Armor
+# Attaching Weapons and Armor
 
 There are two primary ways to attach weapons and armor in Valheim, the use of an _attach_ empty in unity (described below) and _attach_skin_ which allows attachment for more complex objects and multiple attachment points.
 
