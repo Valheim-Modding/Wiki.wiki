@@ -11,8 +11,8 @@
 * [Unity Project Guide](https://github.com/Valheim-Modding/Wiki/wiki/Valheim-Unity-Project-Guide)
 
 ### Intermediate/Advanced Tutorials
-* [Advanced Practices & Tools](https://github.com/Valheim-Modding/Wiki/wiki/Advanced-Practices-and-Tools)
-* [Attaching Weapons & Armor](https://github.com/Valheim-Modding/Wiki/wiki/Attaching-Weapons-&-Armor)
+* [Advanced Practices and Tools](https://github.com/Valheim-Modding/Wiki/wiki/Advanced-Practices-and-Tools)
+* [Attaching Weapons and Armor](https://github.com/Valheim-Modding/Wiki/wiki/Attaching-Weapons-and-Armor)
 * [Creating Dungeons](https://github.com/Valheim-Modding/Wiki/wiki/Creating-Dungeons)
 * [Creating Locations](https://github.com/Valheim-Modding/Wiki/wiki/Creating-Locations)
 * [Custom Sounds](https://github.com/Valheim-Modding/Wiki/wiki/Custom-Sounds)
