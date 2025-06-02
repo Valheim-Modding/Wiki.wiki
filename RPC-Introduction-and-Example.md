@@ -22,7 +22,7 @@ This guide was written with the idea that you are hosting a **dedicated** server
 ## The Messaging Flow
 
 <p align="center">
-  <a><img width="450" height="700" src="https://mbcdn.sfo2.digitaloceanspaces.com/RPCDiagram.png"/></a>
+  <a><img width="450" height="700" src="https://mbcdn.sfo2.digitaloceanspaces.com/RPCDiagram.png"></img></a>
 </p>
   
 1. The client makes a request to the server with the information necessary for the request.
