@@ -18,7 +18,7 @@
 * [Custom Sounds](https://github.com/Valheim-Modding/Wiki/wiki/Custom-Sounds)
 * [Debugging Setup](https://github.com/Valheim-Modding/Wiki/wiki/Debugging-Plugins-via-IDE)
 * [Replacing Valheim Animations](https://github.com/Valheim-Modding/Wiki/wiki/Replacing-Valheim-Animations)
-* [Profiling Performance](https://github.com/Valheim-Modding/Wiki/wiki/How-to-profile-performance)
+* [Profiling Performance](https://github.com/Valheim-Modding/Wiki/wiki/Profiling-Performance)
 
 ### Game Code
 * [Event System](https://github.com/Valheim-Modding/Wiki/wiki/Valheim-Event-System)
