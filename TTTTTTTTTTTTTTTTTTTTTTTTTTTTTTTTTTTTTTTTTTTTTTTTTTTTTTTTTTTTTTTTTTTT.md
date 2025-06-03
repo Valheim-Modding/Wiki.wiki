@@ -1,83 +1,66 @@
-# WorldItemDropDisplay
+# Description
 
-![https://github.com/AzumattDev/WorldItemDropDisplay/blob/master/Thunderstore/icon.png?raw=true](https://github.com/AzumattDev/WorldItemDropDisplay/blob/master/Thunderstore/icon.png?raw=true)
+## AzuEPI is Extended Player Inventory
 
-## A **client-side** Valheim mod that shows floating UI markers above dropped items in the world, giving you at-a-glance info (for items in range) on:
+`Version checks with itself. If installed on the server, it will kick clients who do not have it installed.`
 
-- **Stack size**
-- **Quality level**
-- **Durability** (with a bar)
-- **Teleport-lock** icon
-- **Food effect** color coding
-- **Name** of the item
+`This mod uses ServerSync, if installed on the server and all clients, it will sync all configs to client`
 
-`Client only mod, not needed on server.`
+`This mod uses a file watcher. If the configuration file is not changed with BepInEx Configuration manager, but changed in the file directly on the server, upon file save, it will sync the changes to all clients.`
 
-`This mod uses a file watcher. If the configuration file is not changed with BepInEx Configuration manager, but changed in the file directly, upon file save, it will live update the changes.`
+What is the difference in this version of ExtendedPlayerInventory compared to others posted?
+
+* This version comes with more compatibility in mind, as well as a few more features.
+* One core feature is making it very very hard to lose your items, even when your inventory bugs out.
+* It also comes with an API for mods/mod authors to add custom slots to the inventory. This is used by Jewelcrafting, BowsBeforeHoes, Backpacks, MagicPlugin, FenrirsCurse and Wizardry to
+  add dedicated slots for the utility items.
+* Seamless compatibility with Equipment And Quickslots, through automatic disabling of conflicting features. Also,
+  seamless migration from it. Please see the **_Migration from Equipment And Quickslots_** section for more information.
+
 ---
 
-## Configuration
+Recommended to install via [r2modman](https://valheim.thunderstore.io/package/ebkr/r2modman/)
+or [Thundersore Mod Manager](https://www.overwolf.com/app/Thunderstore-Thunderstore_Mod_Manager)
 
-All settings live in `BepInEx/config/Azumatt.WorldItemDropDisplay.cfg` (or use BepInEx’s in-game Config Manager). Edit
-by hand or via UI, either way, changes reload on the fly.
+If you are installing this manually, you will need to make
+sure [BepInEx for Valheim](https://valheim.thunderstore.io/package/denikson/BepInExPack_Valheim/) is installed
+correctly. Then, just make sure the dll ends up in your BepInEx/plugins folder.
 
-| Setting                     | Description                                                                                                             | Default       |
-|-----------------------------|-------------------------------------------------------------------------------------------------------------------------|---------------|
-| **Position Interval**       | How often (seconds) to refresh UI positions                                                                             | `0.01`        |
-| **Max Display Distance**    | Maximum distance (meters) at which markers appear                                                                       | `10.0`        |
-| **World Item Offset**       | Offset `(X, Y, Z)` relative to each item                                                                                | `(0, 0.5, 0)` |
-| **Show Background**         | Show the background behind the item, in the item drop display                                                           | `Off`         |
-| **Show Amount**             | Show the stack-count text for stackable items, in the item drop display                                                 | `Off`         |
-| **Show Quality**            | Show the quality number, in the item drop display                                                                       | `Off`         |
-| **Show Durability**         | Show the durability bar when applicable, in the item drop display                                                       | `Off`         |
-| **Show No Teleport Icon**   | Show icon when item cannot be teleported, in the item drop display                                                      | `Off`         |
-| **Show Food Icon**          | Show the food icon for consumables (eitr, health, stamina forks), in the item drop display                              | `Off`         |
-| **Show Name**               | Show the item’s localized name                                                                                          | `Off`         |
-| **Toggle ItemDrop Display** | Toggle the item drop display on and off. The display will still turn off when other UI elements are open ignoring this. | `LeftAlt + F` |
+![](https://i.imgur.com/vkGrXTg.png "Example Image")
 
-## Features
+## Other mods adding slots via the API (Extreme example)
 
-- **Real-time data**: Stack, quality, durability, teleport status, food effect, and equip status update automatically.
-- **Low GC & smooth**: Uses object pooling, caching, and early-exit checks to minimize garbage collection and per-frame
-  work.
-- **Live config reload**: Change your `.cfg` by hand and see it apply immediately—no restart required.
+![](https://i.imgur.com/t0upUgs.png)
 
-## Installation Instructions
+_**Mods that added slots in the image above:**_
 
-***You must have BepInEx installed correctly! I can not stress this enough.***
+[Jewelcrafting](https://valheim.thunderstore.io/package/Smoothbrain/Jewelcrafting/),  [BowsBeforeHoes](https://valheim.thunderstore.io/package/Azumatt/BowsBeforeHoes/), [Backpacks](https://valheim.thunderstore.io/package/Smoothbrain/Backpacks/), [MagicPlugin](https://valheim.thunderstore.io/package/blacks7ar/MagicPlugin/),
+and [Fenrir's Curse](https://thunderstore.io/c/valheim/p/Azumatt/FenrirsCurse_PTR/)
 
-### Manual Installation
+**_Mods that can be seen in the image above:_**
 
-`Note: (Manual installation is likely how you have to do this on a server, make sure BepInEx is installed on the server correctly)`
+[Jewelcrafting](https://valheim.thunderstore.io/package/Smoothbrain/Jewelcrafting/), [BowsBeforeHoes](https://valheim.thunderstore.io/package/Azumatt/BowsBeforeHoes/), [Backpacks](https://valheim.thunderstore.io/package/Smoothbrain/Backpacks/), [MagicPlugin](https://valheim.thunderstore.io/package/blacks7ar/MagicPlugin/),
+[Minimal_UI](https://valheim.thunderstore.io/package/Azumatt/Minimal_UI/), [RapidLoadouts](https://valheim.thunderstore.io/package/Azumatt/RapidLoadouts/),
+[Fenrir's Curse](https://thunderstore.io/c/valheim/p/Azumatt/FenrirsCurse_PTR/),
+and of course, AzuEPI.
 
-1. **Download the latest release of BepInEx.**
-2. **Extract the contents of the zip file to your game's root folder.**
-3. **Download the latest release of WorldItemDisplay from Thunderstore.io.**
-4. **Extract the contents of the zip file to the `BepInEx/plugins` folder.**
-5. **Launch the game.**
+## API Information/Wiki
 
-### Installation through r2modman or Thunderstore Mod Manager
+* Please note that *OTHER* mods add the slots using the API. AzuEPI doesn't make the slot validations, the respective mods using the API do. Meaning, Backpacks by Smoothbrain only looks at what their mod considers a backpack...for it's slot that it tells AzuEPI (using the API) to create.
 
-1. **Install [r2modman](https://valheim.thunderstore.io/package/ebkr/r2modman/)
-   or [Thunderstore Mod Manager](https://www.overwolf.com/app/Thunderstore-Thunderstore_Mod_Manager).**
+https://github.com/AzumattDev/AzuEPI/wiki/API-Home
 
-   > For r2modman, you can also install it through the Thunderstore site.
-   ![](https://i.imgur.com/s4X4rEs.png "r2modman Download")
+# Migration from Equipment And Quickslots
 
-   > For Thunderstore Mod Manager, you can also install it through the Overwolf app store
-   ![](https://i.imgur.com/HQLZFp4.png "Thunderstore Mod Manager Download")
-2. **Open the Mod Manager and search for "WorldItemDisplay" under the Online
-   tab. `Note: You can also search for "Azumatt" to find all my mods.`**
+* More information on migrating from Equipment And Quickslots:
+    * If you remove Equipment And Quickslots, you only need to boot the game up with this mod installed. Upon player
+      spawn (Don't freak out about being naked at the main menu!) your items will be migrated to the new system. You
+      will either drop the items and thus be found on the ground in front of you, or find them in your inventory (
+      Gear slots should auto equip!).
+    * `Once your player saves` your Equipment And Quickslot gear will be erased. Migration back to his mod might not
+      be as smooth. `You have been warned!`
 
-   `The image below shows VikingShip as an example, but it was easier to reuse the image.`
-
-   ![](https://i.imgur.com/5CR5XKu.png)
-
-3. **Click the Download button to install the mod.**
-4. **Launch the game.**
-
-<br>
-<br>
+---
 
 `Feel free to reach out to me on discord if you need manual download assistance.`
 
@@ -91,5 +74,6 @@ by hand or via UI, either way, changes reload on the fly.
 
 For Questions or Comments, find me in the Odin Plus Team Discord or in mine:
 
-[![https://i.imgur.com/XXP6HCU.png](https://i.imgur.com/XXP6HCU.png)](https://discord.gg/qhr2dWNEYq)
+[![https://i.imgur.com/XXP6HCU.png](https://i.imgur.com/XXP6HCU.png)](https://discord.gg/Pb6bVMnFb2)
 <a href="https://discord.gg/pdHgy6Bsng"><img src="https://i.imgur.com/Xlcbmm9.png" href="https://discord.gg/pdHgy6Bsng" width="175" height="175"></a>
+***
