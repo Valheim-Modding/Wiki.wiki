@@ -25,7 +25,7 @@ If you do have the server log file you will see lines such as `[Info   :   BepIn
 
 ### Jotunn Information Pop-up
 
-<img src=https://github.com/Valheim-Modding/Wiki/blob/main/Jotunn_Failed.png width="600">
+<img src=https://raw.githubusercontent.com/Valheim-Modding/Wiki/refs/heads/main/Jotunn_Failed.png width="600">
 
 If you get this pop-up you were able to reach the server but there was a mod mismatch. This specific pop-up will only appear if you have a Jotunn mod installed, but does not always mean a mod using Jotunn has failed the connection attempt. Any failed connection by any mod can trigger this window. This pop-up can sometimes give you specific advice on how to fix your mod installation. If the remote version list is empty it is very likely BepInEx is not starting on your server. Follow the steps below to ensure BepInEx is starting:
 
