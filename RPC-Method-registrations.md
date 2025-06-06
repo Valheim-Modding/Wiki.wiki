@@ -4,7 +4,7 @@
 | RPC_DropItem          | RPC_Alert             | Int              | ZNetView     |   304512636 |
 | RPC_DropItemByName    | RPC_DropItemByName    | String           | ZNetView     | |
 | RPC_RequestOwn        | RPC_RequestOwn        | _NONE_           | ZNetView     | |
-| RPC_DestroyAttachment | RPC_DestroyAttachment | Int              | ZNetView     | | 
+| RPC_DestroyAttachment | RPC_DestroyAttachment | Int              | ZNetView     | |
 | RPC_SetVisualItem     | RPC_SetVisualItem     | Int, String, Int | ZNetView     | |
 | RPC_SetPose           | RPC_SetPose           | Int              | ZNetView     | |
 
