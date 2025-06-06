@@ -21,7 +21,7 @@
 * [Profiling Performance](https://github.com/Valheim-Modding/Wiki/wiki/Profiling-Performance)
 
 ### Game Code
-* [Event System](https://github.com/Valheim-Modding/Wiki/wiki/Valheim-Event-System)
+* [Event System](https://github.com/Valheim-Modding/Wiki/wiki/Event-System)
 * [Item Variants](https://github.com/Valheim-Modding/Wiki/wiki/Item-Variants)
 * [Keybinding Strings](https://github.com/Valheim-Modding/Wiki/wiki/Key-Binding-Strings)
 * [Spawning System](https://github.com/Valheim-Modding/Wiki/wiki/Spawning)
