@@ -74,12 +74,14 @@
   - [Discord Link](https://discord.gg/kABuTw4fFc)
 
 ## Mod Discords
-- **Valheim Quality of Life (by Max on Nexus)**  
-  - [Discord Link](https://discord.gg/c4eu6Jved7)
+- **Journey to Valhalla, WillyBach's HD Valheim, BetterUI Reforged & Panoc's HD Overhaul**  
+  - [Discord Link](https://discord.gg/2GrttdnVn8)
+- **Riverheim**
+  - [Discord Link](https://discord.gg/jYBXx6Xm)
 - **Valharvest (Frenvius)**  
   - [Discord Link](https://discord.gg/grPQHNuzNY)
 - **Valheim Plus**  
   - [Original Discord](https://discord.gg/J7DXWn5Xjn)  
   - [New Discord](https://discord.gg/vRNQs545GY)
-- **Journey to Valhalla, WillyBach's HD Valheim, BetterUI Reforged & Panoc's HD Overhaul**  
-  - [Discord Link](https://discord.gg/2GrttdnVn8)
+- **Valheim Quality of Life (by Max on Nexus)**  
+  - [Discord Link](https://discord.gg/c4eu6Jved7)
