@@ -56,7 +56,7 @@ Download/install the following:
 
 5. Once loaded click *Select Folder* and then *Export Unity Project* and let it complete.
 
-![Settings](https://i.imgur.com/Xpu2iFp.png)
+![Settings](https://i.imgur.com/L1rJWOd.png)
 
 6. You will now have two folders inside your exported folder called AuxiliaryFiles and ExportedProject. Delete AuxileryFiles and rename ExportedProject to something like `ValheimRIP` and move it to it's permanent location.
 
