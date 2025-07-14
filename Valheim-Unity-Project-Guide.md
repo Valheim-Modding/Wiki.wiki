@@ -88,7 +88,7 @@ Download/install the following:
 
 2. Click on **Open** (or **Add** in new versions).  
 
-![Unity Hub](https://i.imgur.com/Bl7ThrA.png)
+![Unity Hub](https://i.imgur.com/KRnGBEe.png)
 
 3. Find the folder where you moved `ValheimRIP` to.
 
