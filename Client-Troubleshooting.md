@@ -24,7 +24,9 @@ If none of the above 3 are true then it is likely bepinex did not start for you.
 
 ### Steam Deck & Linux
 
-To get the start script to work add ``%command%`` to the end of your steam launch arguments. The full call for steam deck will look something like: ``./start_game_bepinex.sh ; echo %command%``
+To get the start script to work add ``%command%`` to the end of your steam launch arguments. The full call for steam deck will look something like: ``./start_game_bepinex.sh %command%``
+
+For additional troubleshooting you can enable SLR verbose and save a log with: ``STEAM_LINUX_RUNTIME_VERBOSE=1 logsave "$HOME/valheim.log" ./start_game_bepinex.sh %command%``
 
 ### Thunderstore Mod Manager or r2modman
 
