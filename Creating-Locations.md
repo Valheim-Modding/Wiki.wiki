@@ -23,4 +23,3 @@ How it works:
 
 Practical notes:
 * Make sure your prefab’s **blue arrow (local +Z axis)** in the Unity editor points in the direction you want to face downslope.
-* If you want the prefab to rotate randomly instead, use `randomRotation` instead of `slopeRotation`.
