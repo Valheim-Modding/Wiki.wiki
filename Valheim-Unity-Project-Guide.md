@@ -30,7 +30,7 @@ Download/install the following:
     - Download the most recent version and extract it somewhere for later.
 4. [Unity Hub](https://unity3d.com/get-unity/download)
     - Click on **Download Unity Hub** and install it.
-5. [Unity 2022.3.50f1](https://unity.com/releases/editor/whats-new/2022.3.50)
+5. [Unity 6000.0.46f1](https://unity.com/releases/editor/whats-new/6000.0.46f1)
     - Click on the link in *Install this version with <ins>Unity Hub</ins>.*.
     - When installing Unity, you can uncheck all optional modules.
 
@@ -63,8 +63,7 @@ Download/install the following:
 7. Find the manifest.json in Packages located in the folder you exported to and add these values.
    In case your manifest.json got corrupted you can copy-paste it from [HERE](https://pastebin.com/2ekV9tc0)
    ```
-   "com.unity.inputsystem": "1.10.0",
-   "com.unity.textmeshpro": "3.2.0-pre.5"
+   "com.unity.inputsystem": "1.10.0"
    ```
 
 ![manifest.json](https://i.imgur.com/sqxXHCh.png)
