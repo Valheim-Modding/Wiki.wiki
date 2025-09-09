@@ -61,12 +61,12 @@ Download/install the following:
 6. You will now have two folders inside your exported folder called AuxiliaryFiles and ExportedProject. Delete AuxileryFiles and rename ExportedProject to something like `ValheimRIP` and move it to it's permanent location.
 
 7. Find the manifest.json in Packages located in the folder you exported to and add these values.
-   In case your manifest.json got corrupted you can copy-paste it from [HERE](https://pastebin.com/2ekV9tc0)
+   In case your manifest.json got corrupted you can copy-paste it from [HERE](https://pastebin.com/Rpb9F47X)
    ```
-   "com.unity.inputsystem": "1.10.0"
+   "com.unity.inputsystem": "1.14.2"
    ```
 
-![manifest.json](https://i.imgur.com/sqxXHCh.png)
+![manifest.json](https://i.imgur.com/Hqp169b.png)
 
 
 8. Delete these files + their META files in Assets/Plugins. **It is very important you do this before opening your project.**
