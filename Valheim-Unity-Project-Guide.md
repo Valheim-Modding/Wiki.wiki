@@ -106,18 +106,18 @@ Download/install the following:
    1. Go to Edit -> Project Settings -> Graphics -> Built-in Shader Settings -> Deferred and change Custom Shaders to Built-in Shader.
    2. Search for portal_wood, open the prefab, click on Particle System in the Hierarchy to the left and check if the particles/effects looks good.
 
-7. Perform a script recovery if needed (This shouldn't happen if you did step 8 in previous section).
+7. Click Window and then open AssetBundleBrowser, click the first bundle and then ctrl+A to select all, now delete and wait for it to finish. Depending on your system it might take a little bit and then it will do another import session like when you first opened the rip.
+    * If you don't have AssetBundleBrowser, go to the [Unity Technologies GitHub page for it](https://github.com/Unity-Technologies/AssetBundles-Browser) and follow the instructions under **Installation**.
+
+8. You should now have a good rip you can work in. There will still be a few missing materials, scripts in scenes. These are not urgent to fix but you can if you want. For convenience you can put all missing materials to Standard. For fonts you can use any of the TMP ones. This step is only useful if you care about exploring scenes with working shaders, text and if you don't you can ignore this. It's possible to fully restore scenes and correct any shaders to match vanilla. That's however outside of the scope of this guide and you can join any modding Discord for help with that.
+
+9. If your prefabs have missing components you can run NG Script Recovery but it is much faster to make a new RIP and try again. If your Items, Pieces, Creatures all have their components intact there's no reason to do this step. Only do this step if you require specific prefabs outside of normal modding and know what options to pick.
     1.  Install NG Script Recovery via Package Manager from the [Unity Asset Store](https://assetstore.unity.com/packages/tools/utilities/ng-missing-script-recovery-102272)
     2.  Open NG Script Recovery from the inspector where the missing script is, or from the menu Window -> NG Tools -> NG Missing Script Recovery
     3.  In the Project tab select "Prefab", "Asset", "GameObject in Scenes"and "Scenes". Hit the Scan button.
     4.  Hit "Start Recovery" to perform an automatic recovery.
     5.  You may see a pop-up asking you to import TMP Essentials. Click "Import TMP Essentials" and close the pop-up.
     6.  Finish the script recovery by manually picking the best match for any remaining broken object until the process is finished.
-
-8. Click Window and then open AssetBundleBrowser, click the first bundle and then ctrl+A to select all, now delete and wait for it to finish. Depending on your system it might take a little bit and then it will do another import session like when you first opened the rip.
-    * If you don't have AssetBundleBrowser, go to the [Unity Technologies GitHub page for it](https://github.com/Unity-Technologies/AssetBundles-Browser) and follow the instructions under **Installation**.
-
-9. You should now have a good rip you can work on. There will still be a few missing materials, scripts in scenes. These are not urgent to fix but you can if you want. For convenience you can put all missing materials to Standard. For fonts you can use any of the TMP ones. This step is only useful if you care about exploring scenes with working shaders, text and if you don't you can ignore this. It's possible to fully restore scenes and correct any shaders to match vanilla. That's however outside of the scope of this guide and you can join any modding Discord for help with that.
     
 10. [Optional] Create a copy of your `ValheimRIP` folder in the same directory. Rename the copy to something like `ValheimRIPCustom`. Your `ValheimRIP` folder will be used as a clean version of the ripped game assets and the `ValheimRIPCustom` version is where you will duplicate, create new, or edit existing assets.  
 
