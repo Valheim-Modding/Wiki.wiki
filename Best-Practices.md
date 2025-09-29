@@ -12,6 +12,8 @@ Table of Contents:
   - [Logging](#logging)
   - [BepInEx Dependencies and Incompatibilities](#bepinex-dependencies-and-incompatibilities)
   - [BepInEx Configuration](#bepinex-configuration)
+- [Unity Best Practices](#unity-best-practices)
+  - [Null operators](#do-not-use-null-operators-on-gameobject)
 
 ## Introduction to BepInEx
 
@@ -276,3 +278,45 @@ There is no officially supported way to enforce BepInEx configurations in a mult
 * [ServeSync](https://github.com/blaxxun-boop/ServerSync): Internal library you bundle inside your mod, requiring no external dependency installs.
   * Benefits: You can easily customize this code if needed for your solution.
   * Drawbacks: No automatic updates, you must recompile and publish mod updates to use newer versions of this package.
+
+## Unity Best Practices
+
+These are practices and tips related to the Unity Engine and accompanying libraries.
+
+### Do NOT use null operators on GameObject
+
+This is a gotcha moment. Your code appears to work fine until disaster strikes. For example:
+
+```csharp
+foreach (GameObject item in ObjectDB.instance.m_items)
+{
+    if (item.GetComponent<ItemDrop>()?.m_itemData is not ItemDrop.ItemData itemData) {}
+}
+```
+
+In certain cases this results in an null reference exception:
+
+```log
+[Error  : Unity Log] NullReferenceException: Object reference not set to an instance of an object.
+Stack trace:
+UnityEngine.Bindings.ThrowHelper.ThrowNullReferenceException (System.Object obj)
+UnityEngine.GameObject.GetComponentFastPath (System.Type type, System.IntPtr oneFurtherThanResultValue)
+UnityEngine.GameObject.GetComponent[T] ()
+...
+```
+
+Using a null coalescing, null propagation or null conditional operator bypasses a check to see if the underlying Unity engine object has been destroyed. This results in null game objects passing as non-null.
+
+The above example can be rewritten to fix this issue:
+
+```csharp
+foreach (GameObject item in ObjectDB.instance.m_items)
+{
+    if (item.TryGetComponent(out ItemDrop itemDrop) && itemDrop.m_itemData is not ItemDrop.ItemData itemData) {}
+}
+```
+
+Always check the underlying types on your components before using these operators! If unsure it is safe to just avoid using them while working with Unity.
+
+Read more about this issue [on github](https://github.com/JetBrains/resharper-unity/wiki/Possible-unintended-bypass-of-lifetime-check-of-underlying-Unity-engine-object).
+
