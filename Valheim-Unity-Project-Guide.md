@@ -124,6 +124,8 @@ Download/install the following:
 
 11. [Optional] Create another copy of your `ValheimRIP` and call it `ValheimTemplate` and then delete the content of the Asset folder. You can then copy-paste this project for each mod you want to make. You then use `ValheimCustom` to export assets into your new clean project. This is beneficial as you only export what you need and not accidentally bring in the whole game from automatic references.
 
+12. [Optional] You can also download a fresh empty Unity 6 project with Valheim Project settings [HERE](https://github.com/CookiexMilk/ValheimTemplate). Download the folder "ValheimTemplate", rename it and open it in the Unity Hub.
+
 If you need further help you can join any of the modding Discords linked [here](https://github.com/Valheim-Modding/Wiki/wiki/Modding-Discords). 
 
 🥳 That's it. Happy modding! Keep reading for more information.
