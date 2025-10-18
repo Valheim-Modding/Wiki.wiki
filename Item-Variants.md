@@ -26,7 +26,7 @@ public void OnClicked(int index)
 }
 ```
 
-## InvetoryGUI
+## InventoryGUI
 this is where the crafting logic is
 
 this section handles the variant dialog when user clicks the style button
