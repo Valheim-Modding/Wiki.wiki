@@ -37,6 +37,32 @@ Many server host support mods, but require you to toggle on a setting for the Be
 
 If you are hosting your own server make sure you have correctly installed BepInEx. The BepInEx pack comes with multiple files (in addition to the BepInEx folder) that must be installed at the top level of your server to work. For docker containers you may need to edit some of the server parameters in your UI. Many containers support BepInEx and can simply be toggled on and it will be installed for you.
 
+> #### Bitdefender (Advanced Threat Defense) — Required Exclusion
+> If you (or your host PC) run Bitdefender, **you must add an Advanced Threat Defense (ATD) exception for `valheim_server.exe`**.  
+> Without this, Bitdefender can silently terminate or quarantine the server process, leading to crashes/hangs or no `BepInEx/LogOutput.log` being created even though you launched the server.
+>
+> [How to stop Advanced Threat Defense from blocking a trusted app](https://www.bitdefender.com/consumer/support/answer/2393/)
+>
+> [Video Walkthrough/Tutorial](https://www.youtube.com/watch?v=byqL2jQA6D4)
+> 
+> **Steps (Bitdefender on Windows):**
+> 1. Open **Bitdefender**.
+> 2. Go to **Protection** → **Open** under **Advanced Threat Defense**. ![Advanced Threat Pane](https://www.bitdefender.com/media/uploads/2017/07/open-bitdefender-advanced-threat-defense-768x536.png)
+> 3. Click **Settings** (or **Manage Exceptions**) for Advanced Threat Defense. ![Settings Tab](https://www.bitdefender.com/media/uploads/2017/07/bitdefender-advanced-threat-defense-manage-exceptions-768x523.png)
+> 4. **Add Exception** → browse to your server executable:
+>
+> ![Add an Exception](https://www.bitdefender.com/media/uploads/2017/07/bitdefender-advanced-threat-defense-add-an-exception-768x527.png)
+>    - **Steam default (Windows):**  
+>      `C:\Program Files (x86)\Steam\steamapps\common\Valheim dedicated server\valheim_server.exe`
+>    - **Custom installs:** point to **the exact `valheim_server.exe`** your start script launches.
+> 5. Save, then **restart the Valheim server**.
+>
+> **Tips:**
+> - The exception must target the **`.exe`**, not the folder or batch file.  
+> - To confirm this is the issue, you can temporarily disable ATD, start the server, and verify a fresh `BepInEx/LogOutput.log` is generated—then re-enable ATD and keep the exception.
+> - If you run the server as a Windows Service, ensure the service points to the same `valheim_server.exe` path you excluded.
+
+
 #### Thunderstore Mod Manager (or r2modman)
 
 The Valheim script to start a server cuts off all additional parameters set by the mod managers. Edit the `start_headless_server.bat` inside the Steam Valheim Dedicated Server folder and append `%*` at the line where the server is launched:
@@ -44,6 +70,13 @@ The Valheim script to start a server cuts off all additional parameters set by t
 ![image](https://user-images.githubusercontent.com/39767545/227964979-9c7f2fb1-c50b-4470-94aa-9020aad9a417.png)
 
 Be aware that the mod manager uses the same folder location for both the server and client when hosted from the same machine by default. If you use the mod manager to launch both (the client and server) you may run into issues with some mods. If you encounter issues using the mod manager for your server try doing a manual mod installation for your server.
+
+It's recommended to not use crossplay as a decent amount of mods don't support it.
+but it's crucial that you have a server profile, and a client profile.
+Making them the same will cause file locks and BepInEx issues.
+(since BepInEx preloader will crash or state it's already running....because it is)
+Once you boot your server, back out (going to settings and change game)
+and switch to game mode. Then, choose Valheim game/your game profile.
 
 ## Blackscreen After Connection Attempt
 
