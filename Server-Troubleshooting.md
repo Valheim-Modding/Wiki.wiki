@@ -37,7 +37,12 @@ Many server host support mods, but require you to toggle on a setting for the Be
 
 If you are hosting your own server make sure you have correctly installed BepInEx. The BepInEx pack comes with multiple files (in addition to the BepInEx folder) that must be installed at the top level of your server to work. For docker containers you may need to edit some of the server parameters in your UI. Many containers support BepInEx and can simply be toggled on and it will be installed for you.
 
-> #### Bitdefender (Advanced Threat Defense) — Required Exclusion
+<details><summary>
+
+#### Bitdefender (Advanced Threat Defense) - Required Exclusion Steps
+</summary>
+
+
 > If you (or your host PC) run Bitdefender, **you must add an Advanced Threat Defense (ATD) exception for `valheim_server.exe`**.  
 > Without this, Bitdefender can silently terminate or quarantine the server process, leading to crashes/hangs or no `BepInEx/LogOutput.log` being created even though you launched the server.
 >
@@ -62,6 +67,30 @@ If you are hosting your own server make sure you have correctly installed BepInE
 > - To confirm this is the issue, you can temporarily disable ATD, start the server, and verify a fresh `BepInEx/LogOutput.log` is generated—then re-enable ATD and keep the exception.
 > - If you run the server as a Windows Service, ensure the service points to the same `valheim_server.exe` path you excluded.
 
+> - Example Error you might see in your Player.log file (note: not BepInEx/LogOutput.log!)
+>
+The crashing thread’s top frames are Bitdefender’s keyboard/heuristics module:
+bdhkm64.dll → BdhkmIsApiInDllImports with “Attempt to access invalid address.”
+
+Immediately under that is Microsoft’s Party voice stack:
+many calls to PartyWin32!PartyTextToSpeechProfileSetCustomContext
+
+This is a classic “security product DLL injection + game/voice TTS init” conflict.
+
+
+> C:\Program Files\Bitdefender\Bitdefender Security\bdhkm\dlls_268005067768265260\bdhkm64.dll:bdhkm64.dll (00007FF9209E0000), size: 897024 (result: 0), SymType: '-exported-', PDB: 'C:\Program Files\Bitdefender\Bitdefender Security\bdhkm\dlls_268005067768265260\bdhkm64.dll', fileVersion: 1.12.237.0
+C:\Program Files\Bitdefender\Bitdefender Security\atcuf\dlls_268005067752227730\atcuf64.dll:atcuf64.dll (00007FF920800000), size: 1937408 (result: 0), SymType: '-exported-', PDB: 'C:\Program Files\Bitdefender\Bitdefender Security\atcuf\dlls_268005067752227730\atcuf64.dll', fileVersion: 1.77.427.0
+>
+>
+>
+> This part of the stack trace is the most important, as it is showing the crash immediately following all of the logs about Bitdefender. 
+> <img alt="image" src="https://github.com/user-attachments/assets/9f4dd057-a6cf-45b1-9fc3-53081198366d" />
+>
+> and of course, it points to more crash logs if that didn't give it away.
+> <img alt="image" src="https://github.com/user-attachments/assets/38c810ee-2428-4696-8ddd-1539226d2eac" />
+
+
+</details>
 
 #### Thunderstore Mod Manager (or r2modman)
 
