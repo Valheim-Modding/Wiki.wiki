@@ -67,17 +67,8 @@ If you are hosting your own server make sure you have correctly installed BepInE
 > - To confirm this is the issue, you can temporarily disable ATD, start the server, and verify a fresh `BepInEx/LogOutput.log` is generated—then re-enable ATD and keep the exception.
 > - If you run the server as a Windows Service, ensure the service points to the same `valheim_server.exe` path you excluded.
 
-> - Example Error you might see in your Player.log file (note: not BepInEx/LogOutput.log!)
+> Example Error you might see in your Player.log file (note: not BepInEx/LogOutput.log!)
 >
-The crashing thread’s top frames are Bitdefender’s keyboard/heuristics module:
-bdhkm64.dll → BdhkmIsApiInDllImports with “Attempt to access invalid address.”
-
-Immediately under that is Microsoft’s Party voice stack:
-many calls to PartyWin32!PartyTextToSpeechProfileSetCustomContext
-
-This is a classic “security product DLL injection + game/voice TTS init” conflict.
-
-
 > C:\Program Files\Bitdefender\Bitdefender Security\bdhkm\dlls_268005067768265260\bdhkm64.dll:bdhkm64.dll (00007FF9209E0000), size: 897024 (result: 0), SymType: '-exported-', PDB: 'C:\Program Files\Bitdefender\Bitdefender Security\bdhkm\dlls_268005067768265260\bdhkm64.dll', fileVersion: 1.12.237.0
 C:\Program Files\Bitdefender\Bitdefender Security\atcuf\dlls_268005067752227730\atcuf64.dll:atcuf64.dll (00007FF920800000), size: 1937408 (result: 0), SymType: '-exported-', PDB: 'C:\Program Files\Bitdefender\Bitdefender Security\atcuf\dlls_268005067752227730\atcuf64.dll', fileVersion: 1.77.427.0
 >
@@ -88,6 +79,16 @@ C:\Program Files\Bitdefender\Bitdefender Security\atcuf\dlls_268005067752227730\
 >
 > and of course, it points to more crash logs if that didn't give it away.
 > <img alt="image" src="https://github.com/user-attachments/assets/38c810ee-2428-4696-8ddd-1539226d2eac" />
+>
+> If you're asking, "but how did you know it was Bitdefender?" here is a breakdown
+> 
+> The crashing thread’s top frames are Bitdefender’s keyboard/heuristics module:
+> bdhkm64.dll → BdhkmIsApiInDllImports with “Attempt to access invalid address.”
+>
+> Immediately under that is Microsoft’s Party voice stack:
+> many calls to PartyWin32!PartyTextToSpeechProfileSetCustomContext
+>
+> This is a classic “security product DLL injection + game/voice TTS init” conflict.
 
 
 </details>
