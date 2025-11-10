@@ -3,11 +3,13 @@
 
 *This is **NOT** a guide for modding. It is a guide for getting started on custom asset creation for Valheim.*
 
+This guide expects you to RIP using the YAML Shader Setting. If you plan on using ShaderReplacer or Jotunn's Mocking system, [read this quick](https://github.com/Valheim-Modding/Wiki/wiki/Valheim-Unity-Project-Guide#notes-about-shaders).
+
 Carefully read the guide and follow every step in the same order as written in this guide.
 
 ## Before you start, what is your goal with the RIP?
 1. To browse assets and export textures, materials, meshes.
-2. To browse assets, view monobehaviors, components but not export anything.
+2. To browse assets, view MonoBehaviours, components but not export anything.
 3. To export assets to a new project in order to create mod(s).
 
 If it's 1 and 2 you can skip step 7 and 8 and just open the project straight as it is.<br>
@@ -24,7 +26,7 @@ Follow it if you pick Yaml and skip it if you pick Dummy.
 Download/install the following:
 
 1. [Git](https://github.com/git-guides/install-git)
-    - Choose the version for your machine. Here is a quick-link to the windows download [Install Git on Windows](https://gitforwindows.org)
+    - Choose the version for your machine. Here is a quick-link to the Windows download [Install Git on Windows](https://gitforwindows.org)
     - Once Git is installed, reboot your machine and continue through this guide! Rebooting might not be needed in some cases, but it's advised to do so.
 2. [AssetRipper](https://github.com/AssetRipper/AssetRipper/releases/)
     - Download the most recent version and extract it somewhere for later.
@@ -58,7 +60,7 @@ Download/install the following:
 
 ![Settings](https://i.imgur.com/L1rJWOd.png)
 
-6. You will now have two folders inside your exported folder called AuxiliaryFiles and ExportedProject. Delete AuxileryFiles and rename ExportedProject to something like `ValheimRIP` and move it to it's permanent location.
+6. You will now have two folders inside your exported folder called AuxiliaryFiles and ExportedProject. Delete AuxiliaryFiles and rename ExportedProject to something like `ValheimRIP` and move it to its permanent location.
 
 7. Find the manifest.json in Packages located in the folder you exported to and add these values.
    In case your manifest.json got corrupted you can copy-paste it from [HERE](https://pastebin.com/QLrvJMFq)
@@ -104,8 +106,8 @@ Download/install the following:
 
 6. Wait for the project to fully load (this can take up to 30 mins).
    1. Go to Edit -> Project Settings -> Graphics -> Built-in Shader Settings -> Deferred and change Custom Shaders to Built-in Shader.
-   2. Search for portal_wood, open the prefab, click on Particle System in the Hierarchy to the left and check if the particles/effects looks good.
-   3. While in portal_wood, click the parent and check if all components are intact and there's no missing scripts.
+   2. Search for portal_wood, open the prefab, click on Particle System in the Hierarchy to the left and check if the particles/effects look good.
+   3. While in portal_wood, click the parent and check if all components are intact and there are no missing scripts.
 
 7. Click Window and then open AssetBundleBrowser, click the first bundle and then ctrl+A to select all, now delete and wait for it to finish. Depending on your system it might take a little bit and then it will do another import session like when you first opened the rip.
     * If you don't have AssetBundleBrowser, go to the [Unity Technologies GitHub page for it](https://github.com/Unity-Technologies/AssetBundles-Browser) and follow the instructions under **Installation**.
@@ -115,7 +117,7 @@ Download/install the following:
 9. This step is optional and not needed if your prefabs already have components and only for advanced users who want to do a full repair and know which options to pick. If your prefabs have missing scripts, make a new RIP instead as that will be much faster.
     1.  Install NG Script Recovery via Package Manager from the [Unity Asset Store](https://assetstore.unity.com/packages/tools/utilities/ng-missing-script-recovery-102272)
     2.  Open NG Script Recovery from the inspector where the missing script is, or from the menu Window -> NG Tools -> NG Missing Script Recovery
-    3.  In the Project tab select "Prefab", "Asset", "GameObject in Scenes"and "Scenes". Hit the Scan button.
+    3.  In the Project tab select "Prefab", "Asset", "GameObject in Scenes" and "Scenes". Hit the Scan button.
     4.  Hit "Start Recovery" to perform an automatic recovery.
     5.  You may see a pop-up asking you to import TMP Essentials. Click "Import TMP Essentials" and close the pop-up.
     6.  Finish the script recovery by manually picking the best match for any remaining broken object until the process is finished.
@@ -132,19 +134,20 @@ If you need further help you can join any of the modding Discords linked [here](
 
 ### Notes about Shaders 
 
-- Dummy shaders are editable and can be used with Shader Replacer but effects/particles looks broken in Unity.
+- Dummy shaders are editable and can be used with ShaderReplacer/Jotunn's Mocking System but effects/particles look broken in Unity.
 
-- Yaml shaders are not editable but effects/particles looks correct in Unity (you will need to recover them first).
+- Yaml shaders are not editable but effects/particles look correct in Unity. Use the ZIP found earlier in the guide. Once restored, you will not have to do this step again.
 
 ### What do I pick?
 
-- Pick Dummy if you want to use Valheims shaders with Shader Replacer and you do not care about effects/particles that looks broken (white/pink squares or other artifact looking graphics)
+- Pick Dummy if you want to use Valheim's Shaders with ShaderReplacer/Jotunn's Mocking System and you do not care about effects/particles that look broken (white/pink squares or other artifact looking graphics)
 
-- Pick Yaml if you want to have effects/particles that look correct and that you can use as reference when replacing them with standard, legacy, custom.
+- Pick Yaml if you want to have effects/particles that look correct and that you can use as reference when replacing them with standard, legacy, custom. This is crucial if you don't want to use ShaderReplacer/Jotunn's Mocking System but instead want to use Unity Shaders or your own.
 
 ### Notes on Setting up Graphics APIs
 
 If you are creating assets for the game you will want to make sure your build is compatible with Vulkan and OpenGL graphics. If you do not do this for your project then some items in the game *will* show up incorrectly, typically untextured bright pink/magenta, for some players and there will be related errors in Player.log.
+
 
 1. Open your unity development project.
 2. Go to Edit -> Project Settings.
