@@ -6,7 +6,7 @@
 - **Valheim Modding (ran by Pfhoenix)**  
   - [Discord Link](https://discord.gg/R5STtpnJc6)
 - **OdinPlus (Mod Authors, General Mod support & Tools)**  
-  - [Discord Link](https://discord.com/invite/KKHujtRGvB)
+  - [Discord Link](https://discord.gg/jkcJCq2sK5)
 - **Jötunn, the Valheim Library (Jötunn public modding API)**  
   - [Discord Link](https://discord.gg/DdUt6g7gyA)
 - **Valhalla Legends (General Mod Authors Community)**  
