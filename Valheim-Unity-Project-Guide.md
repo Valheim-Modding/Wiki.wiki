@@ -167,7 +167,7 @@ ERROR: Shader Unlit/Color shader is not supported on this GPU (none of subshader
 
 The [issue](https://unity.com/security/sept-2025-01) 
 
-You can install [Unity 6000.0.58f1](https://unity.com/releases/editor/whats-new/6000.0.58f1) to get rid of the warning shown in the Hub for all previous versions that had an exploit. If you don't want to update, you can completely ignore this warning as it does not affect you whatsoever.
+You can install [Unity 6000.0.58f2](https://unity.com/releases/editor/whats-new/6000.0.58f2) to get rid of the warning shown in the Hub for all previous versions that had an exploit. If you don't want to update, you can completely ignore this warning as it does not affect you whatsoever.
 
 When opening the RIP with this 6000.0.58f2 Unity will show a warning about Missing Editor. Ignore this and select 6000.0.58f2 under **INSTALLS** and then click **Open with 60000.058f2**. 
 
