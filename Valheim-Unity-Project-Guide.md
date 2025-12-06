@@ -32,8 +32,8 @@ Download/install the following:
     - Download the most recent version and extract it somewhere for later.
 4. [Unity Hub](https://unity3d.com/get-unity/download)
     - Click on **Download Unity Hub** and install it.
-5. [Unity 6000.0.46f1](https://unity.com/releases/editor/whats-new/6000.0.46f1)
-    - Click on the link in *Install this version with <ins>Unity Hub</ins>.*.
+5. [Unity 6000.0.46f1](https://unity.com/releases/editor/whats-new/6000.0.46f1) (To get rid of the Unity Hub Warning, [read this](https://github.com/Valheim-Modding/Wiki/wiki/Valheim-Unity-Project-Guide/_edit#note-on-the-unity-exploit-warning))
+    - Click on the link in *Install this version with <ins>Unity Hub</ins>*.
     - When installing Unity, you can uncheck all optional modules.
 
 ## Step 1: Rip Assets
@@ -163,6 +163,24 @@ Desired shader compiler platform 15 is not available in shader blob
 ERROR: Shader Unlit/Color shader is not supported on this GPU (none of subshaders/fallbacks are suitable)
 ```
 
+### Note on the Unity Exploit Warning
+
+The [issue](https://unity.com/security/sept-2025-01) 
+
+You can install [Unity 6000.0.58f1](https://unity.com/releases/editor/whats-new/6000.0.58f1) to get rid of the warning shown in the Hub for all previous versions that had an exploit. If you don't want to update, you can completely ignore this warning as it does not affect you whatsoever.
+
+When opening the RIP with this 6000.0.58f2 Unity will show a warning about Missing Editor. Ignore this and select 6000.0.58f2 under **INSTALLS** and then click **Open with 60000.058f2**. 
+
+![Unity Hub Warning](https://i.imgur.com/FiL4nPj.png)
+
+Confirm by clicking **Change version**.
+
+![Unity Hub Warning](https://i.imgur.com/ck1YNTv.png) 
+
+lastly click **Continue**
+
+![Unity Hub Warning](https://i.imgur.com/fDiTjKJ.png)
+
 ### Notes on Current Issues
 
 #### Common Errors
@@ -214,7 +232,6 @@ The purpose of the [Unity Asset Bundle Browser tool](https://github.com/Unity-Te
 
 
 ### Unity Project for Valheim Asset Development
-
 
 <table align="center"><tr></tr><tr><td><dl>
 <dt>:information_source: Note</dt><dd>
