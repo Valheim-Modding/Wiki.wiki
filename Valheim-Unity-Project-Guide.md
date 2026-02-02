@@ -32,7 +32,7 @@ Download/install the following:
     - Download the most recent version and extract it somewhere for later.
 4. [Unity Hub](https://unity3d.com/get-unity/download)
     - Click on **Download Unity Hub** and install it.
-5. [Unity 6000.0.46f1](https://unity.com/releases/editor/whats-new/6000.0.46f1) (To get rid of the Unity Hub Warning, [read this](https://github.com/Valheim-Modding/Wiki/wiki/Valheim-Unity-Project-Guide/_edit#note-on-the-unity-exploit-warning))
+5. [Unity 6000.0.61f1](https://unity.com/releases/editor/whats-new/6000.0.61f1)
     - Click on the link in *Install this version with <ins>Unity Hub</ins>*.
     - When installing Unity, you can uncheck all optional modules.
 
