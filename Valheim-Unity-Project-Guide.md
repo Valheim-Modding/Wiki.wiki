@@ -163,24 +163,6 @@ Desired shader compiler platform 15 is not available in shader blob
 ERROR: Shader Unlit/Color shader is not supported on this GPU (none of subshaders/fallbacks are suitable)
 ```
 
-### Note on the Unity Exploit Warning
-
-The [issue](https://unity.com/security/sept-2025-01) 
-
-You can install [Unity 6000.0.58f2](https://unity.com/releases/editor/whats-new/6000.0.58f2) to get rid of the warning shown in the Hub for all previous versions that had an exploit. If you don't want to update, you can completely ignore this warning as it does not affect you whatsoever.
-
-When opening the RIP with this 6000.0.58f2 Unity will show a warning about Missing Editor. Ignore this and select 6000.0.58f2 under **INSTALLS** and then click **Open with 60000.058f2**. 
-
-![Unity Hub Warning](https://i.imgur.com/FiL4nPj.png)
-
-Confirm by clicking **Change version**.
-
-![Unity Hub Warning](https://i.imgur.com/ck1YNTv.png) 
-
-lastly click **Continue**
-
-![Unity Hub Warning](https://i.imgur.com/fDiTjKJ.png)
-
 ### Notes on Current Issues
 
 #### Common Errors
