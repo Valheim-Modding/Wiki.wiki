@@ -99,6 +99,7 @@ Larger Mod Breaking updates:
 * 0.218.15 Ashlands Patch: May 14th, 2024
 * 0.219.13 Bog Witch Patch: October 29th, 2024
 * 0.220.3 Quality of Life Patch: March 4th, 2025
+* 0.221.10 Minor Optimizations & Content: February 2nd, 2026
 
 ### Identifying Which Mod Throws an Error
 
@@ -233,6 +234,21 @@ Localization.SetStartupLanguage ()
 Localization..ctor () 
 Localization.Initialize () 
 Localization.get_instance ()
+...
+```
+
+Another version of this error was seen after the 0.221.10 patch with mods using an embedded Localization Manager. The following patcher mod can be used as a temporary fix to prevent the issue from occurring until it is fixed in either the base game of the mods themselves: https://thunderstore.io/c/valheim/p/MSchmoecker/StartupHotfix/
+
+```log
+[Error  : Unity Log] NullReferenceException: Object reference not set to an instance of an object
+Stack trace:
+PlatformPrefs.TryGetPreferencesProvider (Splatform.IPreferencesProvider& preferencesProvider)
+PlatformPrefs.GetString (System.String name, System.String defaultValue)
+Localization.SetStartupLanguage ()
+Localization..ctor ()
+Localization.Initialize ()
+Localization.get_instance ()
+LocalizationManager.Localizer.Load ()
 ...
 ```
 
