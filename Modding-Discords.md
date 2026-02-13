@@ -72,6 +72,9 @@
 ## Modpack Discords
 - **Jewelheim/Relicheim (Majestic & friends)**  
   - [Discord Link](https://discord.gg/kABuTw4fFc)
+- **Midgard & Official Midgard Valheim Server (Ravenis)**  
+  - [Discord Link](https://discord.gg/T7jZ4tFPxQ)
+
 
 ## Mod Discords
 - **Journey to Valhalla, WillyBach's HD Valheim, BetterUI Reforged & Panoc's HD Overhaul**  
