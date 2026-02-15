@@ -40,7 +40,7 @@ Download/install the following:
 
 1. Run <kbd>AssetRipper</kbd> by launching the AssetRipper.GUI.Free.exe. It will open up a console window as well as a page in your browser. Click File -> Settings
 
-![Settings](https://i.imgur.com/jB6NGl8.png)
+![Settings](https://i.imgur.com/BzjLPWA.png)
 
 2. Use these settings.
 
@@ -48,13 +48,13 @@ Download/install the following:
 
 3. Go to *File* ⟶ *Open Folder*. Find your Valheim directory and select the top level "Valheim" folder.
 
-![Settings](https://i.imgur.com/ks17LmE.png)
+![Settings](https://i.imgur.com/s7fUuiQ.png)
 * If this error shows up you can ignore it.
 ![Ignore](https://i.imgur.com/0dU48R4.png)
 
 4. Once loaded, go to *Export* ⟶ *Export all Files* and select a new empty directory (*i.e. `ValheimRIP`*).
 
-![Settings](https://i.imgur.com/rqxJrlJ.png)
+![Settings](https://i.imgur.com/kffNTYR.png)
 
 5. Once loaded click *Select Folder* and then *Export Unity Project* and let it complete.
 
