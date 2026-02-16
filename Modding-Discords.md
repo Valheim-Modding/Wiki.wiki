@@ -11,8 +11,6 @@
   - [Discord Link](https://discord.gg/DdUt6g7gyA)
 - **Valhalla Legends (General Mod Authors Community)**  
   - [Discord Link](https://discord.gg/9x4y8YMCen)
-- **Valheim Modding Game Jam (Community for friendly mod competitions)**  
-  - [Discord Link](https://discord.gg/NCA9M8ZxhN)
 
 ## Author-Specific Discords
 - **Azumatt**  
