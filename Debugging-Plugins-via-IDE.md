@@ -7,9 +7,9 @@ This article is based upon [Debugging-Unity-Games](https://github.com/dnSpy/dnSp
 To be able to debug Valheim, the first step is to turn it into a Development Build. This enables IDEs to attach to it and follow code execution.
 
 * Follow the instructions required to apply [BepInEx to Valheim](https://valheim.thunderstore.io/package/denikson/BepInExPack_Valheim/).
-* Download [Unity 2022.3.50](https://unity.com/releases/editor/whats-new/2022.3.50) from the unity archive and install it.
+* Download Unity for the current version of Valheim (found in the BepInEx\LogOutput.log file after starting the game once) from [the unity archive](https://unity.com/releases/editor/archive) and install it.
 * Make a backup of your game. (or trust steam "Verify Integrity" option)
-* Navigate to `<unity-install-dir>\2022.3.50f1\Editor\Data\PlaybackEngines\windowsstandalonesupport\Variations\win64_player_development_mono`
+* Navigate to `<unity-install-dir>\<downloaded-version>\Editor\Data\PlaybackEngines\windowsstandalonesupport\Variations\win64_player_development_mono`
   * Make ensure that your path contains the correct version number.
 * Now copy the next resources:
   * Copy both `Data\Managed` and `Data\Resources` directories, placing them into `<valheim-install-dir>\valheim_Data` and overwriting all files.
