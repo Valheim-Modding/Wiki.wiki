@@ -45,8 +45,8 @@ Enable the following fields on **both** prefabs:
 
 This forces the dungeon interior to spawn at a deterministic position within the zone, avoiding zone crossover.
 
-When enabled, place the dungeon interior at a fixed offset, commonly:
-- `transform.position = (0, -32, 0)`
+When enabled, place the prefab with DungeonGenerator prefab at a fixed offset, commonly:
+- `transform.position = (0, 0, -32)`
 
 Since zones are 64x64, this positions the dungeon safely within the zone instead of relying on exterior placement randomness.
 
