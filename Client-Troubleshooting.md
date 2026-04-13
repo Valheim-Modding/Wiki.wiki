@@ -252,6 +252,21 @@ LocalizationManager.Localizer.Load ()
 ...
 ```
 
+```log
+[Error  : Unity Log] InvalidOperationException: Steamworks is not initialized.
+Stack trace:
+Steamworks.InteropHelp.TestIfAvailableClient ()
+Steamworks.SteamUtils.IsSteamRunningOnSteamDeck ()
+PlatformPrefs.MigratePlatformKeyIfNeeded (System.String key, System.String& prefixedKey)
+PlatformPrefs.TryGetStringFromPlayerPrefsMigrate (System.String name, System.String& value)
+PlatformPrefs.GetString (System.String name, System.String defaultValue)
+Localization.SetStartupLanguage ()
+Localization..ctor ()
+Localization.Initialize ()
+Localization.get_instance ()
+...
+```
+
 ### Other Known Issues
 
 #### Raids Do Not Spawn Enemies
