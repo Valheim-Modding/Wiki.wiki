@@ -1,21 +1,21 @@
 <table align="center"><tr></tr><tr><td><dl>
 <dt>:information_source: Note</dt><dd>
 
-*This is **NOT** a guide for modding. It is a guide for getting started on custom asset creation for Valheim.*
+*This is **NOT** a guide for modding. It is a guide for getting started with custom asset creation for Valheim.*
 
-This guide expects you to RIP using the YAML Shader Setting. If you plan on using ShaderReplacer or Jotunn's Mocking system, [read this quick](https://github.com/Valheim-Modding/Wiki/wiki/Valheim-Unity-Project-Guide#notes-about-shaders).
+This guide expects you to RIP using the YAML Shader Setting. If you plan on using ShaderReplacer or Jotunn's Mocking system, [read this quickly](https://github.com/Valheim-Modding/Wiki/wiki/Valheim-Unity-Project-Guide#notes-about-shaders).
 
-Carefully read the guide and follow every step in the same order as written in this guide.
+Carefully read the guide and follow every step in the same order as written.
 
 ## Before you start, what is your goal with the RIP?
 1. To browse assets and export textures, materials, meshes.
 2. To browse assets, view MonoBehaviours, components but not export anything.
 3. To export assets to a new project in order to create mod(s).
 
-If it's 1 and 2 you can skip step 7 and 8 and just open the project straight as it is.<br>
-If it's 3 you still want to follow step 7 and 8.
+If it's 1 or 2, you can skip steps 7 and 8 and just open the project as is.<br>
+If it's 3, you still want to follow steps 7 and 8.
 
-Step 9 depends on if you pick Yaml or Dummy.<br>
+Step 9 depends on whether you pick Yaml or Dummy.<br>
 Follow it if you pick Yaml and skip it if you pick Dummy.
 
 </dd></dl></td></tr></table>
@@ -26,19 +26,20 @@ Follow it if you pick Yaml and skip it if you pick Dummy.
 Download/install the following:
 
 1. [Git](https://github.com/git-guides/install-git)
-    - Choose the version for your machine. Here is a quick-link to the Windows download [Install Git on Windows](https://gitforwindows.org)
-    - Once Git is installed, reboot your machine and continue through this guide! Rebooting might not be needed in some cases, but it's advised to do so.
+    - Choose the version for your machine. Here is a quick link to the Windows download: [Install Git on Windows](https://gitforwindows.org)
+    - Once Git is installed, reboot your machine and continue through this guide! Rebooting might not be needed in some cases, but it's advised.
 2. [AssetRipper](https://github.com/AssetRipper/AssetRipper/releases/)
     - Download the most recent version and extract it somewhere for later.
 4. [Unity Hub](https://unity3d.com/get-unity/download)
     - Click on **Download Unity Hub** and install it.
-5. [Unity 6000.0.61f1](https://unity.com/releases/editor/whats-new/6000.0.61f1)
+5. [Unity 6000.0.74f1](https://unity.com/releases/editor/whats-new/6000.0.74f1)
     - Click on the link in *Install this version with <ins>Unity Hub</ins>*.
     - When installing Unity, you can uncheck all optional modules.
+    - Note: The reason we're not installing 6000.0.61f1 is that it's one of the many versions that has an issue with installing packages. You can choose a version higher than this and it will probably work just fine.
 
 ## Step 1: Rip Assets
 
-1. Run <kbd>AssetRipper</kbd> by launching the AssetRipper.GUI.Free.exe. It will open up a console window as well as a page in your browser. Click File -> Settings
+1. Run <kbd>AssetRipper</kbd> by launching AssetRipper.GUI.Free.exe. It will open a console window as well as a page in your browser. Click File -> Settings
 
 ![Settings](https://i.imgur.com/BzjLPWA.png)
 
@@ -46,24 +47,24 @@ Download/install the following:
 
 ![Settings](https://i.imgur.com/xDKcPIH.png)
 
-3. Go to *File* ⟶ *Open Folder*. Find your Valheim directory and select the top level "Valheim" folder.
+3. Go to *File* ⟶ *Open Folder*. Find your Valheim directory and select the top-level "Valheim" folder.
 
 ![Settings](https://i.imgur.com/s7fUuiQ.png)
-* If this error shows up you can ignore it.
+* If this error shows up, you can ignore it.
 ![Ignore](https://i.imgur.com/0dU48R4.png)
 
 4. Once loaded, go to *Export* ⟶ *Export all Files* and select a new empty directory (*i.e. `ValheimRIP`*).
 
 ![Settings](https://i.imgur.com/kffNTYR.png)
 
-5. Once loaded click *Select Folder* and then *Export Unity Project* and let it complete.
+5. Once loaded, click **Select Folder** and then **Export Unity Project** and let it complete.
 
 ![Settings](https://i.imgur.com/L1rJWOd.png)
 
 6. You will now have two folders inside your exported folder called AuxiliaryFiles and ExportedProject. Delete AuxiliaryFiles and rename ExportedProject to something like `ValheimRIP` and move it to its permanent location.
 
 7. Find the manifest.json in Packages located in the folder you exported to and add these values.
-   In case your manifest.json got corrupted you can copy-paste it from [HERE](https://pastebin.com/QLrvJMFq)
+   In case your manifest.json got corrupted, you can copy-paste it from [HERE](https://pastebin.com/QLrvJMFq)
    ```
    "com.unity.inputsystem": "1.14.2",
    "com.unity.ugui": "2.0.0"
@@ -94,9 +95,21 @@ Download/install the following:
 
 3. Find the folder where you moved `ValheimRIP` to.
 
-4. Select `ValheimRIP` folder and click **Open**. This will take up to 20-30 mins.
+4. Select `ValheimRIP` folder which will show you this warning. Select *6000.0.74f1* and then click **Open with 6000.0.74f1**. 
 
-5. If the *API Update Required* message box appears, click **I Made a Backup. Go Ahead!**.
+![Missing Editor](https://i.imgur.com/GRN0yrE.png)
+
+5. This will show you another warning. Click **Change version**. 
+
+![Change Editor version](https://i.imgur.com/vYX80DF.png)
+
+6. A third Window will open confirming that you want to continue. Click **Continue**.
+
+![Non-Matching Editor](https://i.imgur.com/NyQ7jPF.png)
+
+7. If the *Precompiled Assemblies Update Consent Request* shows up, click **Yes**.
+
+8. If the *API Update Required* message box appears, click **I Made a Backup. Go Ahead!**.
 
       <img width="291" alt="2022-08-04 02_09_59-API Update Required" src="https://user-images.githubusercontent.com/1966366/182809760-ab72995d-27a2-4fa9-a0d9-15edf4ed6d74.png">
 
@@ -104,31 +117,31 @@ Download/install the following:
 
    <img width="291" alt="2022-08-04 02_09_59-API Update Required" src="https://i.imgur.com/6qKXH5J.png">
 
-6. Wait for the project to fully load (this can take up to 30 mins).
+9. Wait for the project to fully load (this can take up to 30 minutes).
    1. Go to Edit -> Project Settings -> Graphics -> Built-in Shader Settings -> Deferred and change Custom Shaders to Built-in Shader.
-   2. Search for portal_wood, open the prefab, click on Particle System in the Hierarchy to the left and check if the particles/effects look good.
+   2. Search for portal_wood, open the prefab, click on Particle System in the Hierarchy to the left, and check if the particles/effects look good.
    3. While in portal_wood, click the parent and check if all components are intact and there are no missing scripts.
 
-7. Click Window and then open AssetBundleBrowser, click the first bundle and then ctrl+A to select all, now delete and wait for it to finish. Depending on your system it might take a little bit and then it will do another import session like when you first opened the rip.
+10. Click Window and then open AssetBundleBrowser, click the first bundle and then Ctrl+A to select all, now delete and wait for it to finish. Depending on your system, it might take a little bit and then it will do another import session like when you first opened the rip.
     * If you don't have AssetBundleBrowser, go to the [Unity Technologies GitHub page for it](https://github.com/Unity-Technologies/AssetBundles-Browser) and follow the instructions under **Installation**.
 
-8. You should now have a good rip you can work in. There will still be a few missing materials, scripts in scenes. These are not urgent to fix but you can if you want. For convenience you can put all missing materials to Standard. For fonts you can use any of the TMP ones. This step is only useful if you care about exploring scenes with working shaders, text and if you don't you can ignore this. It's possible to fully restore scenes and correct any shaders to match vanilla. That's however outside of the scope of this guide and you can join any modding Discord for help with that.
+11. You should now have a good rip you can work in. There will still be a few missing materials and scripts in scenes. These are not urgent to fix, but you can if you want. For convenience, you can set all missing materials to Standard. For fonts, you can use any of the TMP ones. This step is only useful if you care about exploring scenes with working shaders and text; if you don't, you can ignore this. It's possible to fully restore scenes and correct any shaders to match vanilla. That's, however, outside the scope of this guide, and you can join any modding Discord for help with that.
 
-9. This step is optional and not needed if your prefabs already have components and only for advanced users who want to do a full repair and know which options to pick. If your prefabs have missing scripts, make a new RIP instead as that will be much faster.
+12. This step is optional and not needed if your prefabs already have components; it's only for advanced users who want to do a full repair and know which options to pick. If your prefabs have missing scripts, make a new RIP instead, as that will be much faster.
     1.  Install NG Script Recovery via Package Manager from the [Unity Asset Store](https://assetstore.unity.com/packages/tools/utilities/ng-missing-script-recovery-102272)
     2.  Open NG Script Recovery from the inspector where the missing script is, or from the menu Window -> NG Tools -> NG Missing Script Recovery
-    3.  In the Project tab select "Prefab", "Asset", "GameObject in Scenes" and "Scenes". Hit the Scan button.
+    3.  In the Project tab, select "Prefab", "Asset", "GameObject in Scenes", and "Scenes". Hit the Scan button.
     4.  Hit "Start Recovery" to perform an automatic recovery.
-    5.  You may see a pop-up asking you to import TMP Essentials. Click "Import TMP Essentials" and close the pop-up.
-    6.  Finish the script recovery by manually picking the best match for any remaining broken object until the process is finished.
+    5.  You may see a pop-up asking you to import TMP Essentials. Click **Import TMP Essentials** and close the pop-up.
+    6.  Finish the script recovery by manually picking the best match for any remaining broken objects until the process is finished.
     
-10. [Optional] Create a copy of your `ValheimRIP` folder in the same directory. Rename the copy to something like `ValheimRIPCustom`. Your `ValheimRIP` folder will be used as a clean version of the ripped game assets and the `ValheimRIPCustom` version is where you will duplicate, create new, or edit existing assets.  
+13. [Optional] Create a copy of your `ValheimRIP` folder in the same directory. Rename the copy to something like `ValheimRIPCustom`. Your `ValheimRIP` folder will be used as a clean version of the ripped game assets and the `ValheimRIPCustom` version is where you will duplicate, create new, or edit existing assets.  
 
-11. [Optional] Create another copy of your `ValheimRIP` and call it `ValheimTemplate` and then delete the content of the Asset folder. You can then copy-paste this project for each mod you want to make. You then use `ValheimCustom` to export assets into your new clean project. This is beneficial as you only export what you need and not accidentally bring in the whole game from automatic references.
+14. [Optional] Create another copy of your `ValheimRIP` and call it `ValheimTemplate`, and then delete the content of the Asset folder. You can then copy-paste this project for each mod you want to make. You then use `ValheimCustom` to export assets into your new clean project. This is beneficial as you only export what you need and don't accidentally bring in the whole game from automatic references.
 
-12. [Optional] You can also download a fresh empty Unity 6 project with Valheim Project settings [HERE](https://github.com/CookiexMilk/ValheimTemplate). Download the folder "ValheimTemplate", rename it and open it in the Unity Hub.
+15. [Optional] You can also download a fresh empty Unity 6 project with Valheim Project settings [HERE](https://github.com/CookiexMilk/ValheimTemplate). Download the folder "ValheimTemplate", rename it, and open it in the Unity Hub.
 
-If you need further help you can join any of the modding Discords linked [here](https://github.com/Valheim-Modding/Wiki/wiki/Modding-Discords). 
+If you need further help, you can join any of the modding Discords linked [here](https://github.com/Valheim-Modding/Wiki/wiki/Modding-Discords). 
 
 🥳 That's it. Happy modding! Keep reading for more information.
 
@@ -136,17 +149,17 @@ If you need further help you can join any of the modding Discords linked [here](
 
 - Dummy shaders are editable and can be used with ShaderReplacer/Jotunn's Mocking System but effects/particles look broken in Unity.
 
-- Yaml shaders are not editable but effects/particles look correct in Unity. Use the ZIP found earlier in the guide. Once restored, you will not have to do this step again.
+- Yaml shaders are not editable, but effects/particles look correct in Unity. Use the ZIP found earlier in the guide. Once restored, you will not have to do this step again.
 
 ### What do I pick?
 
-- Pick Dummy if you want to use Valheim's Shaders with ShaderReplacer/Jotunn's Mocking System and you do not care about effects/particles that look broken (white/pink squares or other artifact looking graphics)
+- Pick Dummy if you want to use Valheim's Shaders with ShaderReplacer/Jotunn's Mocking System and you do not care about effects/particles that look broken (white/pink squares or other artifact-looking graphics)
 
-- Pick Yaml if you want to have effects/particles that look correct and that you can use as reference when replacing them with standard, legacy, custom. This is crucial if you don't want to use ShaderReplacer/Jotunn's Mocking System but instead want to use Unity Shaders or your own.
+- Pick Yaml if you want to have effects/particles that look correct and that you can use as reference when replacing them with standard, legacy, or custom shaders. This is crucial if you don't want to use ShaderReplacer/Jotunn's Mocking System but instead want to use Unity Shaders or your own.
 
 ### Notes on Setting up Graphics APIs
 
-If you are creating assets for the game you will want to make sure your build is compatible with Vulkan and OpenGL graphics. If you do not do this for your project then some items in the game *will* show up incorrectly, typically untextured bright pink/magenta, for some players and there will be related errors in Player.log.
+If you are creating assets for the game, you will want to make sure your build is compatible with Vulkan and OpenGL graphics. If you do not do this for your project, then some items in the game *will* show up incorrectly, typically untextured bright pink/magenta, for some players and there will be related errors in Player.log.
 
 
 1. Open your unity development project.
@@ -155,7 +168,6 @@ If you are creating assets for the game you will want to make sure your build is
    1. Uncheck "Auto Graphics API for Windows".
    2. Under "Graphics APIs for Windows" make sure both "Direct3D11" and "Vulkan" are added.
    3. Uncheck "Auto Graphics API for Linux".
-   4. Under "Graphics APIs for Linux" make sure both "OpenGLCore" and "Vulkan" are added.
 
 Error message example, showing missing OpenGL support:
 ```
