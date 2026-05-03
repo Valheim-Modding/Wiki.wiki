@@ -127,7 +127,7 @@ Download/install the following:
 10. Click Window and then open AssetBundleBrowser, click the first bundle and then Ctrl+A to select all, now delete and wait for it to finish. Depending on your system, it might take a little bit and then it will do another import session like when you first opened the rip.
     * If you don't have AssetBundleBrowser, go to the [Unity Technologies GitHub page for it](https://github.com/Unity-Technologies/AssetBundles-Browser) and follow the instructions under **Installation**.
 
-11. You should now have a good rip you can work in. There will still be a few missing materials and scripts in scenes. These are not urgent to fix, but you can if you want. For convenience, you can set all missing materials to Standard. For fonts, you can use any of the TMP ones. This step is only useful if you care about exploring scenes with working shaders and text; if you don't, you can ignore this. It's possible to fully restore scenes and correct any shaders to match vanilla. That's, however, outside the scope of this guide, and you can join any modding Discord for help with that.
+11. You should now have a good RIP you can work in. There will still be a few missing materials and scripts in scenes. These are not urgent to fix, but you can if you want. For convenience, you can set all missing materials to Standard. For fonts, you can use any of the TMP ones. This step is only useful if you care about exploring scenes with working shaders and text; if you don't, you can ignore this. It's possible to fully restore scenes and correct any shaders to match vanilla. That's, however, outside the scope of this guide, and you can join any modding Discord for help with that.
 
 12. This step is optional and not needed if your prefabs already have components; it's only for advanced users who want to do a full repair and know which options to pick. If your prefabs have missing scripts, make a new RIP instead, as that will be much faster.
     1.  Install NG Script Recovery via Package Manager from the [Unity Asset Store](https://assetstore.unity.com/packages/tools/utilities/ng-missing-script-recovery-102272)
@@ -155,9 +155,11 @@ If you need further help, you can join any of the modding Discords linked [here]
 
 ### What Should I Pick?
 
-- If you do not care about material accuracy or are only using them as a reference, you can choose this option. It does not produce any Binary Shader Warnings on startup, but will result in purple textures if you do not replace them.
+If you do not care about material accuracy, you can choose this option. It does not produce Binary Shader Warnings on startup, but materials will appear purple unless you replace them.
 
-- If you care about having accurate materials in your Unity RIP to use as a reference while experimenting with other shaders, this option is required. It will produce Binary Shader Warnings on startup if you do not replace them, and will also result in purple textures.
+- If you do not care about material accuracy or are only using them as a reference, you can choose this option. It does not produce any Binary Shader Warnings on startup, but will result in purple materials if you do not replace them.
+
+- If you care about having accurate materials in your Unity RIP to use as a reference while experimenting with other shaders, this option is required. It will produce Binary Shader Warnings on startup if you do not replace them, and will also result in purple materials.
 
 ### What Next?
 
