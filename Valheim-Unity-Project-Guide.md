@@ -45,7 +45,7 @@ Download/install the following:
 
 2. Use these settings.
 
-![Settings](https://i.imgur.com/gYygyYQ.png)
+![Settings](https://i.imgur.com/juJgQLP.png)
 
 3. Go to *File* ⟶ *Open Folder*. Find your Valheim directory and select the top-level "Valheim" folder.
 
