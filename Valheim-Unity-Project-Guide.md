@@ -3,7 +3,7 @@
 
 *This is **NOT** a guide for modding. It is a guide for getting started with custom asset creation for Valheim.*
 
-This guide expects you to RIP using the YAML Shader Setting. If you plan on using ShaderReplacer or Jotunn's Mocking system, [read this quickly](https://github.com/Valheim-Modding/Wiki/wiki/Valheim-Unity-Project-Guide#notes-about-shaders).
+In this guide we RIP using the Dummy Shader Setting. [Read about the differences here and what you should pick](https://github.com/Valheim-Modding/Wiki/wiki/Valheim-Unity-Project-Guide#notes-about-shaders).
 
 Carefully read the guide and follow every step in the same order as written.
 
@@ -45,7 +45,7 @@ Download/install the following:
 
 2. Use these settings.
 
-![Settings](https://i.imgur.com/xDKcPIH.png)
+![Settings](https://i.imgur.com/gYygyYQ.png)
 
 3. Go to *File* ⟶ *Open Folder*. Find your Valheim directory and select the top-level "Valheim" folder.
 
@@ -81,7 +81,7 @@ Download/install the following:
    UnityEngine.UI.dll
    ```
 
-9. Restoring shaders. 
+9. Restoring shaders (only do this step if you picked YAML)
     1. Download [Yaml shaders](https://github.com/Valheim-Modding/Wiki/blob/669899f0f41fa7074dc3648e211fc855c90c44d8/YamlShaders.zip).
     2. Copy the content of the zip into Assets/Shader and overwrite. 
 
@@ -145,17 +145,23 @@ If you need further help, you can join any of the modding Discords linked [here]
 
 🥳 That's it. Happy modding! Keep reading for more information.
 
-### Notes about Shaders 
+### Notes About Shaders
 
-- Dummy shaders are editable and can be used with ShaderReplacer/Jotunn's Mocking System but effects/particles look broken in Unity.
+- Dummy shaders are editable and can be used with ShaderReplacer/Jotunn's Mocking System, but effects and particles appear broken in Unity.
 
-- Yaml shaders are not editable, but effects/particles look correct in Unity. Use the ZIP found earlier in the guide. Once restored, you will not have to do this step again.
+- YAML shaders are not editable, but effects and particles display correctly in Unity. Use the ZIP provided earlier in the guide. Once restored, you will not need to repeat this step.
 
-### What do I pick?
+### What Should I Pick?
 
-- Pick Dummy if you want to use Valheim's Shaders with ShaderReplacer/Jotunn's Mocking System and you do not care about effects/particles that look broken (white/pink squares or other artifact-looking graphics)
+- If you do not care about material accuracy or are only using them as a reference, you can choose this option. It does not produce any Binary Shader Warnings on startup, but will result in purple textures if you do not replace them.
 
-- Pick Yaml if you want to have effects/particles that look correct and that you can use as reference when replacing them with standard, legacy, or custom shaders. This is crucial if you don't want to use ShaderReplacer/Jotunn's Mocking System but instead want to use Unity Shaders or your own.
+- If you care about having accurate materials in your Unity RIP to use as a reference while experimenting with other shaders, this option is required. It will produce Binary Shader Warnings on startup if you do not replace them, and will also result in purple textures.
+
+### What Next?
+
+- Regardless of which option you choose, you will need to replace the shaders to get working materials in your game. If you launch the game without replacing them, materials will appear purple. YAML shaders will also spam Binary Shader Warnings on each startup, which can be annoying, while Dummy shaders do not.
+
+- There are several ways to replace materials. You can switch them to Standard or experiment with other Unity shaders. Custom assets often come with their own materials. If you want to use Vanilla materials, you will need to use ShaderReplacer or Jotunn's Mocking System.
 
 ### Notes on Setting up Graphics APIs
 
