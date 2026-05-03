@@ -109,6 +109,8 @@ Download/install the following:
 
 7. If the *Precompiled Assemblies Update Consent Request* shows up, click **Yes**.
 
+![Precompiled Assemblies Request](https://i.imgur.com/Monguuk.png)
+
 8. If the *API Update Required* message box appears, click **I Made a Backup. Go Ahead!**.
 
       <img width="291" alt="2022-08-04 02_09_59-API Update Required" src="https://user-images.githubusercontent.com/1966366/182809760-ab72995d-27a2-4fa9-a0d9-15edf4ed6d74.png">
