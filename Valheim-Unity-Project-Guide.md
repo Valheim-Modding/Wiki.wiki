@@ -155,11 +155,10 @@ If you need further help, you can join any of the modding Discords linked [here]
 
 ### What Should I Pick?
 
-If you do not care about material accuracy, you can choose this option. It does not produce Binary Shader Warnings on startup, but materials will appear purple unless you replace them.
 
-- If you do not care about material accuracy or are only using them as a reference, you can choose this option. It does not produce any Binary Shader Warnings on startup, but will result in purple materials if you do not replace them.
+- Dummy If you do not care about material accuracy or are only using them as a reference, you can choose this option. It does not produce any Binary Shader Warnings on startup, but will result in purple materials if you do not replace them.
 
-- If you care about having accurate materials in your Unity RIP to use as a reference while experimenting with other shaders, this option is required. It will produce Binary Shader Warnings on startup if you do not replace them, and will also result in purple materials.
+- YAML If you care about having accurate materials in your Unity RIP to use as a reference while experimenting with other shaders, this option is required. It will produce Binary Shader Warnings on startup if you do not replace them, and will also result in purple materials.
 
 ### What Next?
 
