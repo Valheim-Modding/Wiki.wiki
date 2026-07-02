@@ -8,7 +8,7 @@ There are two primary ways to attach weapons and armor in Valheim, the use of an
     1. [Setup](#skinned_mesh_setup)
     2. [Rigging and Adjusting](#skinned_mesh_rigging_and_adjusting)
     3. [Exporting to .fbx](#skinned_mesh_export_to_fbx)
-3. [Particle effects on Skinned Mesh weapons](#Particle_Effects_on_Skinned_Mesh_items)
+3. [Particle effects on Skinned Mesh weapons](#particle_effects_on_skinned_mesh_items)
 
 ## Simple attach <a name="simple_attach"></a>
 
