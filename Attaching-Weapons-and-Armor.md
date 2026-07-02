@@ -8,6 +8,7 @@ There are two primary ways to attach weapons and armor in Valheim, the use of an
     1. [Setup](#skinned_mesh_setup)
     2. [Rigging and Adjusting](#skinned_mesh_rigging_and_adjusting)
     3. [Exporting to .fbx](#skinned_mesh_export_to_fbx)
+3. [Particle effects on Skinned Mesh weapons](#Particle_Effects_on_Skinned_Mesh_items)
 
 ## Simple attach <a name="simple_attach"></a>
 
@@ -98,7 +99,8 @@ Unpack this completely to make changes to it in unity and add it to your item. T
 
 ![added_to_game_object](https://i.imgur.com/54ApN9J.png)
 
+### Particle Effects on Skinned Mesh items
+If you are adding a particle system in unity to a skinned mesh system, you will need to set the particle system to use the `skinned mesh renderer` under `shape`
 
 Notes:
 * Using Child of and mirroring the size of the parent object will not prevent you from scaling the weapons themselves- and will put the selected object exactly on the attachment point (but likely won't be the right rotation etc), you can still resize the object & rotate/move it etc as needed.
-* If you are adding a particle system in unity to a skinned mesh system, you will need to set the particle system to use the `skinned mesh renderer` under `shape`
