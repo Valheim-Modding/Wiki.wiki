@@ -32,7 +32,7 @@ Download/install the following:
     - Download the most recent version and extract it somewhere for later.
 4. [Unity Hub](https://unity3d.com/get-unity/download)
     - Click on Download Unity Hub and install it.
-5. [Unity 6000.0.74f1](https://unity.com/releases/editor/whats-new/6000.0.74f1)
+5. [Unity 6000.0.74f1](https://unity.com/releases/editor/whats-new/6000.0.75f1)
     - Click on the link in Install this version with Unity Hub.
     - When installing Unity, you can uncheck all optional modules.
     - Note: The reason we're not installing 6000.0.61f1 is that it's one of the many versions that has an issue with installing packages. You can choose a version higher than this and it will probably work just fine.
@@ -66,19 +66,15 @@ If this error shows up, you can ignore it.
 6. You will now have two folders inside your exported folder called AuxiliaryFiles and ExportedProject. Delete AuxiliaryFiles and rename ExportedProject to something like `ValheimRIP` and move it to its permanent location.
 
 7. Find the manifest.json in Packages located in the folder you exported to and add these values.
-   In case your manifest.json got corrupted, you can copy-paste it from [HERE](https://pastebin.com/QLrvJMFq)
+   In case your manifest.json got corrupted, you can copy-paste it from [HERE](https://pastebin.com/s9bZ48Wc)
    ```
-   "com.unity.inputsystem": "1.14.2",
    "com.unity.ugui": "2.0.0"
    ```
 
-![manifest.json](https://i.imgur.com/ryOM7F3.png)
-
+![manifest.json](https://i.imgur.com/dB0xxJJ.png)
 
 8. Delete these files + their META files in Assets/Plugins. **It is very important you do this before opening your project.**
    ```
-   Unity.InputSystem.dll, 
-   Unity.InputSystem.ForUI.dll
    Unity.TextMeshPro.dll
    UnityEngine.UI.dll
    ```
