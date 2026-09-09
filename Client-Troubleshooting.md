@@ -100,6 +100,7 @@ Larger Mod Breaking updates:
 * 0.219.13 Bog Witch Patch: October 29th, 2024
 * 0.220.3 Quality of Life Patch: March 4th, 2025
 * 0.221.10 Minor Optimizations & Content: February 2nd, 2026
+* 1.0.7 Deep North: September 9th, 2026
 
 ### Identifying Which Mod Throws an Error
 
