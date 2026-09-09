@@ -32,10 +32,9 @@ Download/install the following:
     - Download the most recent version and extract it somewhere for later.
 4. [Unity Hub](https://unity3d.com/get-unity/download)
     - Click on Download Unity Hub and install it.
-5. [Unity 6000.0.74f1](https://unity.com/releases/editor/whats-new/6000.0.75f1)
+5. [Unity 6000.0.75f1](https://unity.com/releases/editor/whats-new/6000.0.75f1)
     - Click on the link in Install this version with Unity Hub.
     - When installing Unity, you can uncheck all optional modules.
-    - Note: The reason we're not installing 6000.0.61f1 is that it's one of the many versions that has an issue with installing packages. You can choose a version higher than this and it will probably work just fine.
 
 ## Step 1: Rip Assets
 
