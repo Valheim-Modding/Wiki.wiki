@@ -24,6 +24,9 @@ Yes the old pack still loads. However, there was an update to the pack made for 
 
 Maybe? Achievements are blocked when you are cheating with devcommands, but they also appear blocked when starting the game modded. There will likely be changes to how this work or mods to help get by this. Wait for more information.
 
+You can play modded and get achievements (cheats are still disabled). The following mods add support for that.
+- [Achievement Enabler Thunderstore](https://thunderstore.io/c/valheim/p/MidnightMods/AchievementEnabler/) & [Achievement Enabler Nexus](https://www.nexusmods.com/valheim/mods/3609)
+
 ### Do I still need Sears Catalog?
 
 Nope! The game update now includes this feature and some other nice QOL changes. Fancy that.
