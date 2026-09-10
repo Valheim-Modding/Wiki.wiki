@@ -92,7 +92,7 @@ If this error shows up, you can ignore it.
 
 3. Find the folder where you moved `ValheimRIP` to.
 
-4. Select `ValheimRIP` folder which will show you this warning. Select 6000.0.74f1 and then click Open with 6000.0.74f1. 
+4. Select `ValheimRIP` folder which will show you this warning. Select 6000.0.75f1 and then click Open with 6000.0.75f1. 
 
 ![Missing Editor](https://i.imgur.com/GRN0yrE.png)
 
