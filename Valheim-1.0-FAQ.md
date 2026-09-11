@@ -30,3 +30,7 @@ You can play modded and get achievements (cheats are still disabled). The follow
 ### Do I still need Sears Catalog?
 
 Nope! The game update now includes this feature and some other nice QOL changes. Fancy that.
+
+### Where can I find Azumatt, Smoothbrain, and Odin's Plus mods!?!?!? What's Hexium?
+
+These mod updates can be found on [Hexium](https://valheim.hexium.gg/), a new mod hosting site. The Gale mod manager can pull from both Thunderstore and Hexium if you are looking for one. Find the downlaod on either mod site or their [website](https://galemodmanager.com/).
