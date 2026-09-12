@@ -24,6 +24,8 @@ Yes the old pack still loads. However, there was an update to the pack made for 
 
 Maybe? Achievements are blocked when you are cheating with devcommands, but they also appear blocked when starting the game modded. There will likely be changes to how this work or mods to help get by this. Wait for more information.
 
+Hot patch 1.0.12 added a new console command in vanilla to enable achievements on cheated characters ``yesiuseddevcommandsbutiwantmyachievementsanyway``.
+
 You can play modded and get achievements (cheats are still disabled). The following mods add support for that.
 - [Achievement Enabler Thunderstore](https://thunderstore.io/c/valheim/p/MidnightMods/AchievementEnabler/) & [Achievement Enabler Nexus](https://www.nexusmods.com/valheim/mods/3609)
 
