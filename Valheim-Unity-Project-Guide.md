@@ -56,7 +56,7 @@ If this error shows up, you can ignore it.
 
 4. Once loaded, go to Export ⟶ Export all Files and select a new empty directory (i.e. `ValheimRIP`).
 
-![Settings](https://i.imgur.com/kffNTYR.png)
+![Settings](https://i.imgur.com/0jWj5zh.png)
 
 5. Once loaded, click Select Folder and then Export Unity Project and let it complete.
 
@@ -92,23 +92,13 @@ If this error shows up, you can ignore it.
 
 3. Find the folder where you moved `ValheimRIP` to.
 
-4. Select `ValheimRIP` folder which will show you this warning. Select 6000.0.75f1 and then click Open with 6000.0.75f1. 
+4. Select `ValheimRIP` folder
 
-![Missing Editor](https://i.imgur.com/GRN0yrE.png)
-
-5. This will show you another warning. Click Change version. 
-
-![Change Editor version](https://i.imgur.com/vYX80DF.png)
-
-6. A third Window will open confirming that you want to continue. Click Continue.
-
-![Non-Matching Editor](https://i.imgur.com/NyQ7jPF.png)
-
-7. If the Precompiled Assemblies Update Consent Request shows up, click Yes.
+5. If the Precompiled Assemblies Update Consent Request shows up, click Yes.
 
 ![Precompiled Assemblies Request](https://i.imgur.com/Monguuk.png)
 
-8. If the API Update Required message box appears, click I Made a Backup. Go Ahead!.
+6. If the API Update Required message box appears, click I Made a Backup. Go Ahead!.
 
       <img width="291" alt="2022-08-04 02_09_59-API Update Required" src="https://user-images.githubusercontent.com/1966366/182809760-ab72995d-27a2-4fa9-a0d9-15edf4ed6d74.png">
 
@@ -116,18 +106,18 @@ If this error shows up, you can ignore it.
 
    <img width="291" alt="2022-08-04 02_09_59-API Update Required" src="https://i.imgur.com/6qKXH5J.png">
 
-9. Wait for the project to fully load (this can take up to 30 minutes).
-1. Go to Edit → Project Settings → Graphics → Built-in Shader Settings → Deferred and change Custom Shaders to Built-in Shader.
-2. Go to Edit → Project Settings → Player → Other Settings → Rendering → Color Space and change Gamma to Linear. This is the color space Valheim uses.
-3. Search for `portal_wood`, open the prefab, click Particle System in the Hierarchy on the left, and check that the particles/effects look correct. Note: The particles/effects will only look correct if you used the YAML shaders. If you used the dummy shaders, you'll see white squares, but the portal material itself should still look correct.
-4. While `portal_wood` is still open, select the parent object and verify that all components are present and there are no missing scripts.
+7. Wait for the project to fully load (this can take up to 30 minutes).
+8. Go to Edit → Project Settings → Graphics → Built-in Shader Settings → Deferred and change Custom Shaders to Built-in Shader.
+9. Go to Edit → Project Settings → Player → Other Settings → Rendering → Color Space and change Gamma to Linear. This is the color space Valheim uses.
+10. Search for `portal_wood`, open the prefab, click Particle System in the Hierarchy on the left, and check that the particles/effects look correct. Note: The particles/effects will only look correct if you used the YAML shaders. If you used the dummy shaders, you'll see white squares, but the portal material itself should still look correct.
+11. While `portal_wood` is still open, select the parent object and verify that all components are present and there are no missing scripts.
 
-10. Click Window and then open AssetBundleBrowser, click the first bundle and then Ctrl+A to select all, now delete and wait for it to finish. Depending on your system, it might take a little bit and then it will do another import session like when you first opened the rip.
+11. Click Window and then open AssetBundleBrowser, click the first bundle and then Ctrl+A to select all, now delete and wait for it to finish. Depending on your system, it might take a little bit and then it will do another import session like when you first opened the rip.
     * If you don't have AssetBundleBrowser, go to the [Unity Technologies GitHub page for it](https://github.com/Unity-Technologies/AssetBundles-Browser) and follow the instructions under Installation.
 
-11. You should now have a good RIP you can work in. There will still be a few missing materials and scripts in scenes. These are not urgent to fix, but you can if you want. For convenience, you can set all missing materials to Standard. For fonts, you can use any of the TMP ones. This step is only useful if you care about exploring scenes with working shaders and text; if you don't, you can ignore this. It's possible to fully restore scenes and correct any shaders to match vanilla. That's, however, outside the scope of this guide, and you can join any modding Discord for help with that.
+12. You should now have a good RIP you can work in. There will still be a few missing materials and scripts in scenes. These are not urgent to fix, but you can if you want. For convenience, you can set all missing materials to Standard. For fonts, you can use any of the TMP ones. This step is only useful if you care about exploring scenes with working shaders and text; if you don't, you can ignore this. It's possible to fully restore scenes and correct any shaders to match vanilla. That's, however, outside the scope of this guide, and you can join any modding Discord for help with that.
 
-12. This step is optional and not needed if your prefabs already have components; it's only for advanced users who want to do a full repair and know which options to pick. If your prefabs have missing scripts, make a new RIP instead, as that will be much faster.
+13. This step is optional and not needed if your prefabs already have components; it's only for advanced users who want to do a full repair and know which options to pick. If your prefabs have missing scripts, make a new RIP instead, as that will be much faster.
     1.  Install NG Script Recovery via Package Manager from the [Unity Asset Store](https://assetstore.unity.com/packages/tools/utilities/ng-missing-script-recovery-102272)
     2.  Open NG Script Recovery from the inspector where the missing script is, or from the menu Window -> NG Tools -> NG Missing Script Recovery
     3.  In the Project tab, select "Prefab", "Asset", "GameObject in Scenes", and "Scenes". Hit the Scan button.
@@ -135,11 +125,11 @@ If this error shows up, you can ignore it.
     5.  You may see a pop-up asking you to import TMP Essentials. Click Import TMP Essentials and close the pop-up.
     6.  Finish the script recovery by manually picking the best match for any remaining broken objects until the process is finished.
     
-13. [Optional] Create a copy of your `ValheimRIP` folder in the same directory. Rename the copy to something like `ValheimRIPCustom`. Your `ValheimRIP` folder will be used as a clean version of the ripped game assets and the `ValheimRIPCustom` version is where you will duplicate, create new, or edit existing assets.  
+14. [Optional] Create a copy of your `ValheimRIP` folder in the same directory. Rename the copy to something like `ValheimRIPCustom`. Your `ValheimRIP` folder will be used as a clean version of the ripped game assets and the `ValheimRIPCustom` version is where you will duplicate, create new, or edit existing assets.  
 
-14. [Optional] Create another copy of your `ValheimRIP` and call it `ValheimTemplate`, and then delete the content of the Asset folder. You can then copy-paste this project for each mod you want to make. You then use `ValheimCustom` to export assets into your new clean project. This is beneficial as you only export what you need and don't accidentally bring in the whole game from automatic references. **Note:** You can either delete the Plugins/Scripts when cleaning the Assets folder and then bring them back when exporting the asset, or keep them intact and remember to **untick them during export**. If you import them a second time, you will get compilation errors.
+15. [Optional] Create another copy of your `ValheimRIP` and call it `ValheimTemplate`, and then delete the content of the Asset folder. You can then copy-paste this project for each mod you want to make. You then use `ValheimCustom` to export assets into your new clean project. This is beneficial as you only export what you need and don't accidentally bring in the whole game from automatic references. **Note:** You can either delete the Plugins/Scripts when cleaning the Assets folder and then bring them back when exporting the asset, or keep them intact and remember to **untick them during export**. If you import them a second time, you will get compilation errors.
 
-15. [Optional] You can also download a fresh empty Unity 6 project with Valheim Project settings [HERE](https://github.com/CookiexMilk/ValheimTemplate). Download the folder "ValheimTemplate", rename it, and open it in the Unity Hub.
+16. [Optional] You can also download a fresh empty Unity 6 project with Valheim Project settings [HERE](https://github.com/CookiexMilk/ValheimTemplate). Download the folder "ValheimTemplate", rename it, and open it in the Unity Hub.
 
 If you need further help, you can join any of the modding Discords linked [here](https://github.com/Valheim-Modding/Wiki/wiki/Modding-Discords). 
 
@@ -152,7 +142,6 @@ If you need further help, you can join any of the modding Discords linked [here]
 - YAML shaders are not editable, but effects and particles display correctly in Unity. Use the ZIP provided earlier in the guide. Once restored, you will not need to repeat this step.
 
 ### What Should I Pick?
-
 
 - Dummy If you do not care about material accuracy or are only using them as a reference, you can choose this option. It does not produce any Binary Shader Warnings on startup, but will result in purple materials if you do not replace them.
 
