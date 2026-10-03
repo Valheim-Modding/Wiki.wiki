@@ -106,6 +106,10 @@ paste the following code into that file
 
 and shader replacer will be working for you :D 
 
+# Troubleshooting Custom/Piece material gotcha: _RippleDistance
+
+When adjacent submeshes use different Vanilla Custom/Piece materials, also compare their vertex-deformation properties as well as their visual properties. In one of my custom pieces, logwall used _RippleDistance 0.05 while an adjacent metal material used 0. The wood vertices were displaced but not the metal vertices, opening the seam between the submeshes. The gap looked like transparency/reflection artifacts because the objects behind it became visible. Disabling the wood deformation for that piece fixed the issue. Helps especially when mixing Vanilla materials on touching submeshes.
+
 
 https://github.com/sbtoonz/ShaderReplacer
 
