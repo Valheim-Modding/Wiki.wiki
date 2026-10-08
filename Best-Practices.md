@@ -275,7 +275,7 @@ There is no officially supported way to enforce BepInEx configurations in a mult
 * [Jotunn](https://valheim-modding.github.io/Jotunn/tutorials/config.html): External library users install separately as a mod dependency.
   * Benefits: You do not have to update or support this external package.
   * Drawbacks: You do not have personal control over this code, and must work with the Jotunn team to add content.
-* [ServeSync](https://github.com/blaxxun-boop/ServerSync): Internal library you bundle inside your mod, requiring no external dependency installs.
+* [ServerSync](https://github.com/blaxxun-boop/ServerSync): Internal library you bundle inside your mod, requiring no external dependency installs.
   * Benefits: You can easily customize this code if needed for your solution.
   * Drawbacks: No automatic updates, you must recompile and publish mod updates to use newer versions of this package.
 
