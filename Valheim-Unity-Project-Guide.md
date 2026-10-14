@@ -42,7 +42,7 @@ Download/install the following:
 
 ![Settings](https://i.imgur.com/BzjLPWA.png)
 
-2. Use these settings.
+2. Use these settings. (If you picked YAML shaders, switch the shader export format to YAML.)
 
 ![Settings](https://i.imgur.com/juJgQLP.png)
 
