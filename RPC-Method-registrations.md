@@ -12,7 +12,7 @@
 | RPC_DropItemByName | RPC_DropItemByName | long, string | ZNetView | 603557262 |
 | RPC_RequestOwn | RPC_RequestOwn | long | ZNetView | 1299689241 |
 | RPC_SetPose | RPC_SetPose | long, int | ZNetView | 275123317 |
-| RPC_SetVisualItem | RPC_SetVisualItem | long, int, string, int | ZNetView | -1266941411 |
+| RPC_SetVisualItem | RPC_SetVisualItem | long, int, int, int | ZNetView | -1266941411 |
 
 **BaseAI**
 | Name | Method | Params | Registers to | Hash |
@@ -57,21 +57,27 @@
 | ChatMessage | RPC_ChatMessage | Vector3, int, UserInfo, string | ZRoutedRpc | -1182660091 |
 | RPC_TeleportPlayer | RPC_TeleportPlayer | long, Vector3, Quaternion, bool | ZRoutedRpc | 376962408 |
 
+**CinematicsManager**
+| Name | Method | Params | Registers to | Hash |
+|-|-|-|-|-|
+| RPC_SetDreamCinematic | RPC_SetDreamCinematic | long, string | ZRoutedRpc | -1957798086 |
+
 **Container**
 | Name | Method | Params | Registers to | Hash |
 |-|-|-|-|-|
-| OpenRespons | RPC_OpenRespons | long, bool | ZNetView | -1556840686 |
+| RPC_Discovered | RPC_Discovered | long, int | ZNetView | 1566429772 |
+| RPC_OpenResponse | RPC_OpenResponse | long, bool | ZNetView | -2112340523 |
+| RPC_RequestOpen | RPC_RequestOpen | long, long | ZNetView | -416437113 |
 | RPC_RequestStack | RPC_RequestStack | long, long | ZNetView | 1299871265 |
+| RPC_RequestTakeAll | RPC_RequestTakeAll | long, long | ZNetView | 1453265301 |
 | RPC_StackResponse | RPC_StackResponse | long, bool | ZNetView | 1337043795 |
-| RequestOpen | RPC_RequestOpen | long, long | ZNetView | 1597961445 |
-| RequestTakeAll | RPC_RequestTakeAll | long, long | ZNetView | -2049692829 |
-| TakeAllRespons | RPC_TakeAllRespons | long, bool | ZNetView | 231924060 |
+| RPC_TakeAllResponse | RPC_TakeAllResponse | long, bool | ZNetView | -553825005 |
 
 **CookingStation**
 | Name | Method | Params | Registers to | Hash |
 |-|-|-|-|-|
 | RPC_AddFuel | RPC_AddFuel | long | ZNetView | 921705801 |
-| RPC_AddItem | RPC_AddItem | long, string | ZNetView | -550269838 |
+| RPC_AddItem | RPC_AddItem | long, string, bool | ZNetView | -550269838 |
 | RPC_RemoveDoneItem | RPC_RemoveDoneItem | long, Vector3, int | ZNetView | -186956375 |
 | RPC_SetSlotVisual | RPC_SetSlotVisual | long, int, string | ZNetView | -39709906 |
 
@@ -101,7 +107,7 @@
 **Fermenter**
 | Name | Method | Params | Registers to | Hash |
 |-|-|-|-|-|
-| RPC_AddItem | RPC_AddItem | long, string | ZNetView | -550269838 |
+| RPC_AddItem | RPC_AddItem | long, int, bool | ZNetView | -550269838 |
 | RPC_Tap | RPC_Tap | long | ZNetView | -1127040921 |
 
 **Fireplace**
@@ -131,10 +137,11 @@
 **Game**
 | Name | Method | Params | Registers to | Hash |
 |-|-|-|-|-|
-| Ping | RPC_Ping | long, float | ZRoutedRpc | -2000246286 |
-| Pong | RPC_Pong | long, float | ZRoutedRpc | -1717921284 |
 | RPC_DiscoverClosestLocation | RPC_DiscoverClosestLocation | string, Vector3, string, int, bool, bool | ZRoutedRpc | 1636194569 |
 | RPC_DiscoverLocationResponse | RPC_DiscoverLocationResponse | string, int, Vector3, bool | ZRoutedRpc | 880899615 |
+| RPC_Ping | RPC_Ping | long, float | ZRoutedRpc | 889405022 |
+| RPC_Pong | RPC_Pong | long, float | ZRoutedRpc | 2092610388 |
+| RPC_RegisterKill | RPC_RegisterKill | string, int, int, int, bool | ZRoutedRpc | -2010711031 |
 | RPC_SetConnection | RPC_SetConnection | long, ZDOID, ZDOID | ZRoutedRpc | 459281666 |
 | SleepStart | SleepStart | long | ZRoutedRpc | 1187504791 |
 | SleepStop | SleepStop | long | ZRoutedRpc | -543064489 |
@@ -160,7 +167,12 @@
 | RPC_DropItem | RPC_DropItem | long | ZNetView | 382179752 |
 | RPC_RequestOwn | RPC_RequestOwn | long | ZNetView | 1299689241 |
 | RPC_UpdateVisual | RPC_UpdateVisual | long | ZNetView | 1259754651 |
-| SetVisualItem | RPC_SetVisualItem | string, int, int, int | ZRoutedRpc | -1825792877 |
+| SetVisualItem | RPC_SetVisualItem | int, int, int, int | ZNetView | -1825792877 |
+
+**Leviathan**
+| Name | Method | Params | Registers to | Hash |
+|-|-|-|-|-|
+| RPC_Left | RPC_Left | long | ZNetView | -1664557435 |
 
 **MapTable**
 | Name | Method | Params | Registers to | Hash |
@@ -205,12 +217,25 @@
 |-|-|-|-|-|
 | RPC_PlayMusic | RPC_PlayMusic | long | ZNetView | 1979490119 |
 
+**ObjectSwitcher**
+| Name | Method | Params | Registers to | Hash |
+|-|-|-|-|-|
+| RPC_StateChanged | RPC_StateChanged | long, int | ZNetView | -123555881 |
+
 **OfferingBowl**
 | Name | Method | Params | Registers to | Hash |
 |-|-|-|-|-|
 | RPC_BossSpawnInitiated | RPC_BossSpawnInitiated | long | ZNetView | -723198385 |
 | RPC_RemoveBossSpawnInventoryItems | RPC_RemoveBossSpawnInventoryItems | long | ZNetView | -1210235358 |
 | RPC_SpawnBoss | RPC_SpawnBoss | long, Vector3, bool | ZNetView | -74007424 |
+
+**PersistentEventSystem** (needs revising)
+| Name | Method | Params | Registers to | Hash |
+|-|-|-|-|-|
+| PersistentEventSystem.s_requestActiveEventsList | RPC_RequestActiveEventsList | long | ZRoutedRpc |  |
+| PersistentEventSystem.s_requestStartEvent | RPC_RequestStartEvent | long, int | ZRoutedRpc |  |
+| PersistentEventSystem.s_requestStopEvent | RPC_RequestStopEvent | long, int | ZRoutedRpc |  |
+| PersistentEventSystem.s_updateClientEventsList | RPC_UpdateClientEventsList | long, string | ZRoutedRpc |  |
 
 **Pickable**
 | Name | Method | Params | Registers to | Hash |
@@ -274,7 +299,7 @@
 **SEMan**
 | Name | Method | Params | Registers to | Hash |
 |-|-|-|-|-|
-| RPC_AddStatusEffect | RPC_AddStatusEffect | int, bool, int, float | ZRoutedRpc | 1933708674 |
+| RPC_AddStatusEffect | RPC_AddStatusEffect | int, bool, int, float, int | ZNetView | 1933708674 |
 
 **ShieldGenerator**
 | Name | Method | Params | Registers to | Hash |
@@ -303,7 +328,7 @@
 | Name | Method | Params | Registers to | Hash |
 |-|-|-|-|-|
 | RPC_AddFuel | RPC_AddFuel | long | ZNetView | 921705801 |
-| RPC_AddOre | RPC_AddOre | long, string | ZNetView | -1898098249 |
+| RPC_AddOre | RPC_AddOre | long, string, bool | ZNetView | -1898098249 |
 | RPC_EmptyProcessed | RPC_EmptyProcessed | long | ZNetView | 1356554581 |
 
 **Talker**
@@ -329,7 +354,7 @@
 **TerrainComp**
 | Name | Method | Params | Registers to | Hash |
 |-|-|-|-|-|
-| ApplyOperation | RPC_ApplyOperation | long, ZPackage | ZNetView | 1344636125 |
+| RPC_ApplyOperation | RPC_ApplyOperation | long, ZPackage | ZNetView | 1077891207 |
 
 **Trap**
 | Name | Method | Params | Registers to | Hash |
@@ -375,6 +400,7 @@
 | RPC_HealthChanged | RPC_HealthChanged | long, float | ZNetView | -257317232 |
 | RPC_Remove | RPC_Remove | long, bool | ZNetView | -796692490 |
 | RPC_Repair | RPC_Repair | long | ZNetView | -500812309 |
+| RPC_SetSnow | RPC_SetSnow | long, float | ZNetView | -1626988055 |
 
 **ZDOMan**
 | Name | Method | Params | Registers to | Hash |
@@ -390,19 +416,24 @@
 | Ban | RPC_Ban | ZRpc, string | ZRpc | 696030461 |
 | CharacterID | RPC_CharacterID | ZRpc, ZDOID | ZRpc | 1191884308 |
 | ClientHandshake | RPC_ClientHandshake | ZRpc, bool, string | ZRpc | 1021693670 |
-| Disconnect | RPC_Disconnect |  | ZNetView | 838896224 |
+| Disconnect | RPC_Disconnect |  | ZRpc | 838896224 |
 | Error | RPC_Error | ZRpc, int | ZRpc | 22442200 |
+| HistoricalPlayerList | RPC_HistoricalPlayerList | ZRpc, ZPackage | ZRpc | -689344979 |
 | Kick | RPC_Kick | ZRpc, string | ZRpc | 325352240 |
-| Kicked | RPC_Kicked |  | ZNetView | 197523735 |
+| Kicked | RPC_Kicked |  | ZRpc | 197523735 |
 | NetTime | RPC_NetTime | ZRpc, double | ZRpc | -2045981424 |
 | PeerInfo | RPC_PeerInfo | ZRpc, ZPackage | ZRpc | -725574882 |
+| PlayerID | RPC_PlayerID | ZRpc, long | ZRpc | 893431990 |
 | PlayerList | RPC_PlayerList | ZRpc, ZPackage | ZRpc | -265949079 |
-| PrintBanned | RPC_PrintBanned |  | ZNetView | -1263364653 |
+| PrintBanned | RPC_PrintBanned |  | ZRpc | -1263364653 |
+| RPC_PeerRealtimeMultiplaying | RPC_PeerRealtimeMultiplaying | ZRpc, bool | ZRpc | -90319274 |
 | RPC_RemoteCommand | RPC_RemoteCommand | ZRpc, string | ZRpc | -1495989695 |
+| RPC_RequestValidSimulationDistance | RPC_RequestValidSimulationDistance | ZRpc, ZPackage | ZRpc | 1604025657 |
+| RPC_ValidatedSimulationDistance | RPC_ValidatedSimulationDistance | ZRpc, ZPackage | ZRpc | -789755080 |
 | RemotePrint | RPC_RemotePrint | ZRpc, string | ZRpc | -23454927 |
-| Save | RPC_Save |  | ZNetView | -1966746939 |
-| SavePlayerProfile | RPC_SavePlayerProfile |  | ZNetView | -615634339 |
-| ServerHandshake | RPC_ServerHandshake |  | ZNetView | 1233642074 |
+| Save | RPC_Save |  | ZRpc | -1966746939 |
+| SavePlayerProfile | RPC_SavePlayerProfile |  | ZRpc | -615634339 |
+| ServerHandshake | RPC_ServerHandshake | ZRpc, string | ZRpc | 1233642074 |
 | ServerSyncedPlayerData | RPC_ServerSyncedPlayerData | ZRpc, ZPackage | ZRpc | 542500494 |
 | Unban | RPC_Unban | ZRpc, string | ZRpc | -508691474 |
 
@@ -429,4 +460,4 @@
 |-|-|-|-|-|
 | SetTrigger | RPC_SetTrigger | long, string | ZNetView | 531685242 |
 
-Automatically generated by avl-rpc-wiki-gen Valheim v0.221.12
+Automatically generated by avl-rpc-wiki-gen Valheim v1.0.20
