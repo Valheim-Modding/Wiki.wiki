@@ -191,7 +191,7 @@ The [documentation for Harmony basics](https://harmony.pardeike.net/articles/bas
 
 ### BepInEx Configuration
 
-BepInEx has a built in feature to provide configurations for your mod that the user can customize. It is recommend to use this feature over a custom solution since most mod users already understand how this feature works. You will also have more options for using community tools. Here is a link to the [official documentation](https://docs.bepinex.dev/articles/user_guide/configuration.html).
+BepInEx has a built in feature to provide configurations for your mod that the user can customize. It is recommended to use this feature over a custom solution since most mod users already understand how this feature works. You will also have more options for using community tools. Here is a link to the [official documentation](https://docs.bepinex.dev/articles/user_guide/configuration.html).
 
 Many people use the official BepInEx configuration manager to change their mod configurations from in-game. It is important to consider this when designing your mod. Users also like the ability to make live changes to configuration files and see that data update live and saved when they shut down the game. Here is a basic example of a plugin using configurations with these extra features:
 
@@ -266,6 +266,23 @@ namespace MyBepInExPlugin
 }
 ```
 
+Alternatively, if you use Jotunn, rather than setting up a file watcher yourself, you can use the [ConfigFileWatcher](https://valheim-modding.github.io/Jotunn/api/Jotunn.Utils.ConfigFileWatcher.html) class provided by Jotunn instead, as shown in the example below. The `ConfigFileWatcher` class from Jotunn also implements the suggested delay on reloading configuration files that is mentioned in the [Advanced Practices and Tools](https://github.com/Valheim-Modding/Wiki/wiki/Advanced-Practices-and-Tools) section.
+
+```cs
+// Create config file watcher as a method within the main plugin class
+private void CreateConfigWatcher()
+{
+    // Create config file watcher
+    ConfigFileWatcher configFileWatcher = new(Config, reloadDelay: 1000);  // set delay before a subsequent reload can trigger in ms
+
+    // Subscribe to the event that fires whenever the config is reloaded.
+    configFileWatcher.OnConfigFileReloaded += () =>
+    {
+        // code to call a method goes here
+    };
+}
+```
+
 See more tips for configurations in [Advanced Practices and Tools](https://github.com/Valheim-Modding/Wiki/wiki/Advanced-Practices-and-Tools).
 
 #### Configuration Syncing
@@ -319,4 +336,3 @@ foreach (GameObject item in ObjectDB.instance.m_items)
 Always check the underlying types on your components before using these operators! If unsure it is safe to just avoid using them while working with Unity.
 
 Read more about this issue [on github](https://github.com/JetBrains/resharper-unity/wiki/Possible-unintended-bypass-of-lifetime-check-of-underlying-Unity-engine-object).
-
