@@ -6,7 +6,7 @@ This page contains content and links to community made tools and guides that can
 
 ### BepInEx Configuration Files
 
-By default BepInEx configurations files are generated with the sections in alphabetical order. One way around this can be to number your sections such as "1 - General", "2 - Advanced", etc. ComfyMods has another solution outlined in this [example](https://github.com/redseiko/ComfyMods/blob/main/EulersRuler/ComfyLib/Extensions/ConfigFileExtensions.cs).
+By default BepInEx configurations files are generated with the sections in alphabetical order. One way around this can be to number your sections such as "1 - General", "2 - Advanced", etc. ComfyMods has another solution outlined in this [example](https://github.com/redseiko/ComfyMods/blob/main/EulersRuler/ComfyLib/Extensions/ConfigFileExtensions.cs). Jotunn itself also provides the extension method [BindConfigInOrder](https://valheim-modding.github.io/Jotunn/api/Jotunn.Extensions.ConfigFileExtensions.BindConfigInOrder.html#Jotunn_Extensions_ConfigFileExtensions_BindConfigInOrder__1_BepInEx_Configuration_ConfigFile_System_String_System_String___0_System_String_System_Boolean_System_Boolean_System_Boolean_BepInEx_Configuration_AcceptableValueBase_System_Action_BepInEx_Configuration_ConfigEntryBase__ConfigurationManagerAttributes_), which provides the optional argument `sectionOrder` which controls whether your config section names are automatically numbered and the optional argument `settingOrder` which controls whether the settings within a section are ordered based on the order they were bound in.
 
 ### FileSystemWatcher and Configuration Reloading
 
