@@ -69,6 +69,7 @@ If you would like instead to use a mod to do this for you there are different op
 
 - [Achievement Enabler Thunderstore](https://thunderstore.io/c/Valheim/p/MidnightMods/AchievementEnabler/) & [Achievement Enabler Nexus](https://www.nexusmods.com/Valheim/mods/3609)
 - Unshamed by Azumatt
+- [VentureValheim's Version](https://thunderstore.io/c/valheim/p/VentureValheim/YesIModButWantAchievementsAnyways/) which still disables when cheats are used (good for people who do a lot of mod testing and still want to earn their achievements through normal play)
 
 ### Where can I find Azumatt, Smoothbrain, and Odin's Plus mods!?!?!? What's Hexium?
 
