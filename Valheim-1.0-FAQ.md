@@ -74,6 +74,9 @@ If you would like instead to use a mod to do this for you there are different op
 ### Where can I find Azumatt, Smoothbrain, and Odin's Plus mods!?!?!? What's Hexium?
 
 These mod updates can be found on [Hexium](https://Valheim.hexium.gg/), a new mod hosting site. The Gale mod manager can pull from both Thunderstore and Hexium if you are looking for one. Find the download at any of these valid locations: 
+
 [Gale's Github](https://github.com/Kesomannen/gale/releases/tag/1.23.3)
+
 [Hexium's Website](https://hexium.gg/mod-manager)
-[Thunderstore's Website] (https://thunderstore.io/c/valheim/p/Kesomannen/GaleModManager/)
+
+[Thunderstore's Website](https://thunderstore.io/c/valheim/p/Kesomannen/GaleModManager/)
