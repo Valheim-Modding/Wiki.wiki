@@ -107,6 +107,28 @@ If this error shows up, you can ignore it.
    <img width="291" alt="2022-08-04 02_09_59-API Update Required" src="https://i.imgur.com/6qKXH5J.png">
 
 7. Wait for the project to fully load (this can take up to 30 minutes).
+<details>
+   <summary>If the project opens in safe mode with errors, click here for troubleshooting.</summary>
+If you have errors like either of the following:
+<img alt="image" src="https://github.com/user-attachments/assets/e7918928-469f-488b-bbea-714862772c7c" />
+
+You will need to take a few manual steps to resolve them. These errors are due to the ripped project containing copies of existing modules that are already installed through the package manager AND valheim assemblies defining a global attribute 'DisplayName' which collides with the unity core definition.
+
+To resolve, you should delete plugins that have the same assembly name (in this example `Assets/Plugins/Unity.AI.Navigation.dll` & `Assets/Plugins/Unity.Timeline.dll`)
+
+Next, you will need to resolve the attribute collision. This can be done by selecting the following assemblies in unity:
+```
+assembly_utils.dll
+assembly_valheim.dll
+assembly_guiutils.dll
+assembly_googleanalytics.dll
+assembly-CSharp.dll
+```
+In the Inspector, untick Auto Reference, then click Apply.
+
+You project should now compile cleanly. Proceed to step 8.
+</details>
+
 8. Go to Edit → Project Settings → Graphics → Built-in Shader Settings → Deferred and change Custom Shaders to Built-in Shader.
 9. Go to Edit → Project Settings → Player → Other Settings → Rendering → Color Space and change Gamma to Linear. This is the color space Valheim uses.
 10. Search for `portal_wood`, open the prefab, click Particle System in the Hierarchy on the left, and check that the particles/effects look correct. Note: The particles/effects will only look correct if you used the YAML shaders. If you used the dummy shaders, you'll see white squares, but the portal material itself should still look correct.
