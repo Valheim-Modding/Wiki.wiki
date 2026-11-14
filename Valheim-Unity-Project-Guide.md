@@ -3,20 +3,14 @@
 
 *This is **NOT** a guide for modding. It is a guide for getting started with custom asset creation for Valheim.*
 
-In this guide we RIP using the Dummy Shader Setting. [Read about the differences here and what you should pick](https://github.com/Valheim-Modding/Wiki/wiki/Valheim-Unity-Project-Guide#notes-about-shaders).
+This guide uses Dummy shaders. The extra steps for YAML are marked. [Read about the differences here and what you should pick](https://github.com/Valheim-Modding/Wiki/wiki/Valheim-Unity-Project-Guide#notes-about-shaders).
 
 Carefully read the guide and follow every step in the same order as written.
 
-## Before you start, what is your goal with the RIP?
-1. To browse assets and export textures, materials, meshes.
-2. To browse assets, view MonoBehaviours, components but not export anything.
-3. To export assets to a new project in order to create mod(s).
+## Want it done for you?
+This guide is the manual way to rip the game. If you want it done for you, use [Valheim Ripper](https://github.com/CookiexMilk/ValheimRipper). It does the same steps by itself: rips the game, fixes the shaders, swaps in Unity's packages, clears the asset bundle names, sets the graphics APIs and opens the project in Unity when it's done.
 
-If it's 1 or 2, you can skip steps 7 and 8 and just open the project as is.<br>
-If it's 3, you still want to follow steps 7 and 8.
-
-Step 9 depends on whether you pick Yaml or Dummy.<br>
-Follow it if you pick Yaml and skip it if you pick Dummy.
+Download it from [Releases](https://github.com/CookiexMilk/ValheimRipper/releases).
 
 </dd></dl></td></tr></table>
 
@@ -30,9 +24,9 @@ Download/install the following:
     - Once Git is installed, reboot your machine and continue through this guide! Rebooting might not be needed in some cases, but it's advised.
 2. [AssetRipper](https://github.com/AssetRipper/AssetRipper/releases/)
     - Download the most recent version and extract it somewhere for later.
-4. [Unity Hub](https://unity3d.com/get-unity/download)
+3. [Unity Hub](https://unity3d.com/get-unity/download)
     - Click on Download Unity Hub and install it.
-5. [Unity 6000.0.75f1](https://unity.com/releases/editor/whats-new/6000.0.75f1)
+4. [Unity 6000.0.75f1](https://unity.com/releases/editor/whats-new/6000.0.75f1)
     - Click on the link in Install this version with Unity Hub.
     - When installing Unity, you can uncheck all optional modules.
 
@@ -106,40 +100,19 @@ If this error shows up, you can ignore it.
 
    <img width="291" alt="2022-08-04 02_09_59-API Update Required" src="https://i.imgur.com/6qKXH5J.png">
 
-7. Wait for the project to fully load (this can take up to 30 minutes).
-<details>
-   <summary>If the project opens in safe mode with errors, click here for troubleshooting.</summary>
-If you have errors like either of the following:
-<img alt="image" src="https://github.com/user-attachments/assets/e7918928-469f-488b-bbea-714862772c7c" />
+7. Wait for the project to fully load (this can take up to 30 minutes). If it opens in Safe Mode, see [Troubleshooting](#troubleshooting).
 
-You will need to take a few manual steps to resolve them. These errors are due to the ripped project containing copies of existing modules that are already installed through the package manager AND valheim assemblies defining a global attribute 'DisplayName' which collides with the unity core definition.
-
-To resolve, you should delete plugins that have the same assembly name (in this example `Assets/Plugins/Unity.AI.Navigation.dll` & `Assets/Plugins/Unity.Timeline.dll`)
-
-Next, you will need to resolve the attribute collision. This can be done by selecting the following assemblies in unity:
-```
-assembly_utils.dll
-assembly_valheim.dll
-assembly_guiutils.dll
-assembly_googleanalytics.dll
-assembly-CSharp.dll
-```
-In the Inspector, untick Auto Reference, then click Apply.
-
-You project should now compile cleanly. Proceed to step 8.
-</details>
-
-8. Go to Edit → Project Settings → Graphics → Built-in Shader Settings → Deferred and change Custom Shaders to Built-in Shader.
-9. Go to Edit → Project Settings → Player → Other Settings → Rendering → Color Space and change Gamma to Linear. This is the color space Valheim uses.
+8. If you picked Dummy, go to Edit → Project Settings → Graphics → Built-in Shader Settings → Deferred and change Custom Shaders to Built-in Shader. With YAML, leave it as it is.
+9. Go to Edit → Project Settings → Player → Other Settings → Rendering → Color Space and make sure it says Linear. AssetRipper 2.x sets it already. If it says Gamma, change it to Linear. This is the color space Valheim uses.
 10. Search for `portal_wood`, open the prefab, click Particle System in the Hierarchy on the left, and check that the particles/effects look correct. Note: The particles/effects will only look correct if you used the YAML shaders. If you used the dummy shaders, you'll see white squares, but the portal material itself should still look correct.
 11. While `portal_wood` is still open, select the parent object and verify that all components are present and there are no missing scripts.
 
-11. Click Window and then open AssetBundleBrowser, click the first bundle and then Ctrl+A to select all, now delete and wait for it to finish. Depending on your system, it might take a little bit and then it will do another import session like when you first opened the rip.
+12. Click Window and then open AssetBundleBrowser, click the first bundle and then Ctrl+A to select all, now delete and wait for it to finish. Depending on your system, it might take a little bit and then it will do another import session like when you first opened the rip.
     * If you don't have AssetBundleBrowser, go to the [Unity Technologies GitHub page for it](https://github.com/Unity-Technologies/AssetBundles-Browser) and follow the instructions under Installation.
 
-12. You should now have a good RIP you can work in. There will still be a few missing materials and scripts in scenes. These are not urgent to fix, but you can if you want. For convenience, you can set all missing materials to Standard. For fonts, you can use any of the TMP ones. This step is only useful if you care about exploring scenes with working shaders and text; if you don't, you can ignore this. It's possible to fully restore scenes and correct any shaders to match vanilla. That's, however, outside the scope of this guide, and you can join any modding Discord for help with that.
+13. You now have a RIP you can work in. A manual rip doesn't fix everything: some materials and shaders won't look right, TextMeshPro text loses its components (see the next step) and some scenes have missing scripts. For convenience, you can set the broken materials to Standard and use any of the TMP fonts. If you want a fully working rip with all materials and shaders working, use [Valheim Ripper](https://github.com/CookiexMilk/ValheimRipper) from the top of this guide. If you also want the game playable in the editor with mods, ask in any of the [modding Discords](https://github.com/Valheim-Modding/Wiki/wiki/Modding-Discords) or the Discord linked in Valheim Ripper.
 
-13. This step is optional and not needed if your prefabs already have components; it's only for advanced users who want to do a full repair and know which options to pick. If your prefabs have missing scripts, make a new RIP instead, as that will be much faster.
+14. After step 8 in Step 1, the UI and TextMeshPro components in the rip lose their scripts, because the rip points them at the DLLs you deleted. Everything else keeps its components. If you need those UI prefabs, NG Script Recovery can reconnect them (Valheim Ripper does this for you):
     1.  Install NG Script Recovery via Package Manager from the [Unity Asset Store](https://assetstore.unity.com/packages/tools/utilities/ng-missing-script-recovery-102272)
     2.  Open NG Script Recovery from the inspector where the missing script is, or from the menu Window -> NG Tools -> NG Missing Script Recovery
     3.  In the Project tab, select "Prefab", "Asset", "GameObject in Scenes", and "Scenes". Hit the Scan button.
@@ -147,11 +120,11 @@ You project should now compile cleanly. Proceed to step 8.
     5.  You may see a pop-up asking you to import TMP Essentials. Click Import TMP Essentials and close the pop-up.
     6.  Finish the script recovery by manually picking the best match for any remaining broken objects until the process is finished.
     
-14. [Optional] Create a copy of your `ValheimRIP` folder in the same directory. Rename the copy to something like `ValheimRIPCustom`. Your `ValheimRIP` folder will be used as a clean version of the ripped game assets and the `ValheimRIPCustom` version is where you will duplicate, create new, or edit existing assets.  
+15. [Optional] Create a copy of your `ValheimRIP` folder in the same directory. Rename the copy to something like `ValheimRIPCustom`. Your `ValheimRIP` folder will be used as a clean version of the ripped game assets and the `ValheimRIPCustom` version is where you will duplicate, create new, or edit existing assets.  
 
-15. [Optional] Create another copy of your `ValheimRIP` and call it `ValheimTemplate`, and then delete the content of the Asset folder. You can then copy-paste this project for each mod you want to make. You then use `ValheimCustom` to export assets into your new clean project. This is beneficial as you only export what you need and don't accidentally bring in the whole game from automatic references. **Note:** You can either delete the Plugins/Scripts when cleaning the Assets folder and then bring them back when exporting the asset, or keep them intact and remember to **untick them during export**. If you import them a second time, you will get compilation errors.
+16. [Optional] Create another copy of your `ValheimRIP` and call it `ValheimTemplate`, and then delete the content of the Asset folder. You can then copy-paste this project for each mod you want to make. You then use `ValheimRIPCustom` to export assets into your new clean project. This is beneficial as you only export what you need and don't accidentally bring in the whole game from automatic references. **Note:** You can either delete the Plugins/Scripts when cleaning the Assets folder and then bring them back when exporting the asset, or keep them intact and remember to **untick them during export**. If you import them a second time, you will get compilation errors.
 
-16. [Optional] You can also download a fresh empty Unity 6 project with Valheim Project settings [HERE](https://github.com/CookiexMilk/ValheimTemplate). Download the folder "ValheimTemplate", rename it, and open it in the Unity Hub.
+17. [Optional] You can also download a fresh empty Unity 6 project with Valheim Project settings [HERE](https://github.com/CookiexMilk/ValheimTemplate). Download the folder "ValheimTemplate", rename it, and open it in the Unity Hub. [Valheim Ripper](https://github.com/CookiexMilk/ValheimRipper) can also make one for you from your rip: turn on **Make a template project**.
 
 If you need further help, you can join any of the modding Discords linked [here](https://github.com/Valheim-Modding/Wiki/wiki/Modding-Discords). 
 
@@ -186,6 +159,7 @@ If you are creating assets for the game, you will want to make sure your build i
    1. Uncheck "Auto Graphics API for Windows".
    2. Under "Graphics APIs for Windows" make sure both "Direct3D11" and "Vulkan" are added.
    3. Uncheck "Auto Graphics API for Linux".
+   4. Under "Graphics APIs for Linux" make sure both "OpenGLCore" and "Vulkan" are added.
 
 Error message example, showing missing OpenGL support:
 ```
@@ -193,19 +167,15 @@ Desired shader compiler platform 15 is not available in shader blob
 ERROR: Shader Unlit/Color shader is not supported on this GPU (none of subshaders/fallbacks are suitable)
 ```
 
-### Notes on Current Issues
+### Troubleshooting
 
-#### Common Errors
-These common error logs can be ignored for now.
+#### The project opens in Safe Mode with errors
+A normal rip with AssetRipper 2.x opens without errors. These errors only show up if Unity packages the game already ships as DLLs get installed anyway, like Timeline, AI Navigation, Input System or Burst:
 
-> Destroy may not be called from edit mode! Use DestroyImmediate instead.  
-Destroying an object in edit mode destroys it permanently.
+<img alt="image" src="https://github.com/user-attachments/assets/e7918928-469f-488b-bbea-714862772c7c" />
 
-> Assertion failed on expression: 'CurrentThreadIsMainThread()'
-
-#### Common Issues
-- Mouse does not get locked to the playtest window.
-- Some UI elements like the stamina bar don't disappear or will flash.
+1. If it says a plugin has the same filename as an Assembly Definition File, the project has both the package and the game's copy of it in `Assets/Plugins` (for example `Unity.Timeline.dll` or `Unity.AI.Navigation.dll`). Uninstall that package in the Package Manager.
+2. If it's about `Menu`, `Console` or `DisplayName`, Valheim's DLLs clash with the package. Select the game's own DLLs in `Assets/Plugins` (all the `assembly_*.dll` files and `Assembly-CSharp.dll`), untick Auto Reference in the Inspector and click Apply. Your own scripts that use Valheim classes then need an assembly definition that references those DLLs.
 
 <details><summary>
 
