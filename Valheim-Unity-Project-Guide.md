@@ -7,13 +7,21 @@ This guide uses Dummy shaders. The extra steps for YAML are marked. [Read about 
 
 Carefully read the guide and follow every step in the same order as written.
 
-## Want it done for you?
-This guide is the manual way to rip the game. If you want it done for you, use [Valheim Ripper](https://github.com/CookiexMilk/ValheimRipper). It does the same steps by itself: rips the game, fixes the shaders, swaps in Unity's packages, clears the asset bundle names, sets the graphics APIs and opens the project in Unity when it's done.
-
-Download it from [Releases](https://github.com/CookiexMilk/ValheimRipper/releases).
+This guide covers the manual way to rip the game. If you want to use an automated tool, see [Valheim Ripper](https://github.com/CookiexMilk/ValheimRipper).
 
 </dd></dl></td></tr></table>
 
+
+## Before you start, what is your goal with the RIP?
+1. To browse assets and export textures, materials, meshes.
+2. To browse assets, view MonoBehaviours, components but not export anything.
+3. To export assets to a new project in order to create mod(s).
+
+If it's 1 or 2, you can skip steps 7 and 8 and just open the project as is.<br>
+If it's 3, you still want to follow steps 7 and 8.
+
+Step 9 depends on whether you pick [Yaml or Dummy](https://github.com/Valheim-Modding/Wiki/wiki/Valheim-Unity-Project-Guide#notes-about-shaders).<br>
+Follow it if you pick Yaml and skip it if you pick Dummy.
 
 ## Prerequisites
 
@@ -110,9 +118,9 @@ If this error shows up, you can ignore it.
 12. Click Window and then open AssetBundleBrowser, click the first bundle and then Ctrl+A to select all, now delete and wait for it to finish. Depending on your system, it might take a little bit and then it will do another import session like when you first opened the rip.
     * If you don't have AssetBundleBrowser, go to the [Unity Technologies GitHub page for it](https://github.com/Unity-Technologies/AssetBundles-Browser) and follow the instructions under Installation.
 
-13. You now have a RIP you can work in. A manual rip doesn't fix everything: some materials and shaders won't look right, TextMeshPro text loses its components (see the next step) and some scenes have missing scripts. For convenience, you can set the broken materials to Standard and use any of the TMP fonts. If you want a fully working rip with all materials and shaders working, use [Valheim Ripper](https://github.com/CookiexMilk/ValheimRipper) from the top of this guide. If you also want the game playable in the editor with mods, ask in any of the [modding Discords](https://github.com/Valheim-Modding/Wiki/wiki/Modding-Discords) or the Discord linked in Valheim Ripper.
+13. You should now have a good RIP you can work in. There will still be a few missing materials and scripts in scenes. These are not urgent to fix, but you can if you want. For convenience, you can set all missing materials to Standard. For fonts, you can use any of the TMP ones. This step is only useful if you care about exploring scenes with working shaders and text; if you don't, you can ignore this. It's possible to fully restore scenes and correct any shaders to match vanilla. That's, however, outside the scope of this guide, and you can join any modding Discord for help with that.
 
-14. After step 8 in Step 1, the UI and TextMeshPro components in the rip lose their scripts, because the rip points them at the DLLs you deleted. Everything else keeps its components. If you need those UI prefabs, NG Script Recovery can reconnect them (Valheim Ripper does this for you):
+14. After step 8 in Step 1, the UI and TextMeshPro components in the rip lose their scripts, because the rip points them at the DLLs you deleted. Everything else keeps its components. If you need those UI prefabs, NG Script Recovery can reconnect them:
     1.  Install NG Script Recovery via Package Manager from the [Unity Asset Store](https://assetstore.unity.com/packages/tools/utilities/ng-missing-script-recovery-102272)
     2.  Open NG Script Recovery from the inspector where the missing script is, or from the menu Window -> NG Tools -> NG Missing Script Recovery
     3.  In the Project tab, select "Prefab", "Asset", "GameObject in Scenes", and "Scenes". Hit the Scan button.
@@ -124,7 +132,7 @@ If this error shows up, you can ignore it.
 
 16. [Optional] Create another copy of your `ValheimRIP` and call it `ValheimTemplate`, and then delete the content of the Asset folder. You can then copy-paste this project for each mod you want to make. You then use `ValheimRIPCustom` to export assets into your new clean project. This is beneficial as you only export what you need and don't accidentally bring in the whole game from automatic references. **Note:** You can either delete the Plugins/Scripts when cleaning the Assets folder and then bring them back when exporting the asset, or keep them intact and remember to **untick them during export**. If you import them a second time, you will get compilation errors.
 
-17. [Optional] You can also download a fresh empty Unity 6 project with Valheim Project settings [HERE](https://github.com/CookiexMilk/ValheimTemplate). Download the folder "ValheimTemplate", rename it, and open it in the Unity Hub. [Valheim Ripper](https://github.com/CookiexMilk/ValheimRipper) can also make one for you from your rip: turn on **Make a template project**.
+17. [Optional] You can also download a fresh empty Unity 6 project with Valheim Project settings [HERE](https://github.com/CookiexMilk/ValheimTemplate). Download the folder "ValheimTemplate", rename it, and open it in the Unity Hub.
 
 If you need further help, you can join any of the modding Discords linked [here](https://github.com/Valheim-Modding/Wiki/wiki/Modding-Discords). 
 
