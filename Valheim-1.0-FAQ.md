@@ -32,7 +32,7 @@ No! These are libraries to read and write .yml and .json files respectively. Man
 
 ### Can I update an old mod and publish a fix?
 
-Sometimes. Please chest the license for the mod before taking someone's work. If you cannot find a github with the source code the mod is likely non-permissible and cannot be used to create your own mod. If you CAN find a github and there is no listed license then the mod is also considered closed source and non-permissible. If they do have a license you will need to read it to understand how the code and assets are allowed to be used.
+Sometimes. Please check the license for the mod before taking someone's work. If you cannot find a github with the source code the mod is likely non-permissible and cannot be used to create your own mod. If you CAN find a github and there is no listed license then the mod is also considered closed source and non-permissible. If they do have a license you will need to read it to understand how the code and assets are allowed to be used.
 
 It is always courteous to first reach out to the author and ask if you can update their mod. Many authors may have their code as open source to encourage collaboration, but do not appreciate re-uploads of their packages - especially around large game updates requiring extra time to fix all of their mods.
 
