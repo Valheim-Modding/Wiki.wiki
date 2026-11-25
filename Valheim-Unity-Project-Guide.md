@@ -11,18 +11,6 @@ This guide covers the manual way to rip the game. If you want to use an automate
 
 </dd></dl></td></tr></table>
 
-
-## Before you start, what is your goal with the RIP?
-1. To browse assets and export textures, materials, meshes.
-2. To browse assets, view MonoBehaviours, components but not export anything.
-3. To export assets to a new project in order to create mod(s).
-
-If it's 1 or 2, you can skip steps 7 and 8 and just open the project as is.<br>
-If it's 3, you still want to follow steps 7 and 8.
-
-Step 9 depends on whether you pick [Yaml or Dummy](https://github.com/Valheim-Modding/Wiki/wiki/Valheim-Unity-Project-Guide#notes-about-shaders).<br>
-Follow it if you pick Yaml and skip it if you pick Dummy.
-
 ## Prerequisites
 
 Download/install the following:
@@ -34,7 +22,7 @@ Download/install the following:
     - Download the most recent version and extract it somewhere for later.
 3. [Unity Hub](https://unity3d.com/get-unity/download)
     - Click on Download Unity Hub and install it.
-4. [Unity 6000.0.75f1](https://unity.com/releases/editor/whats-new/6000.0.75f1)
+4. [Unity 6000.0.85f2](https://unity.com/releases/editor/whats-new/6000.0.85f2)
     - Click on the link in Install this version with Unity Hub.
     - When installing Unity, you can uncheck all optional modules.
 
